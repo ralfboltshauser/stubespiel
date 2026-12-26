@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/next'
 import { notFound } from 'next/navigation'
 import localFont from 'next/font/local'
 import type { Metadata } from 'next'
@@ -23,5 +24,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 export default async function Layout({params,children}: Props & {children: React.ReactNode}) {
   const {lang} = await params
-  return <html lang={lang === 'de' ? 'de-CH' : lang} className={heading.variable+' '+body.variable}><body>{children}</body></html>
+  return <html lang={lang === 'de' ? 'de-CH' : lang} className={heading.variable+' '+body.variable}>
+    <body>
+      {children}
+      <Analytics />
+    </body>
+  </html>
 }
