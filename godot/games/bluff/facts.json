@@ -1,0 +1,1978 @@
+[
+ {
+  "q": "Der Kot von Wombats hat eine ungewöhnliche Form: Er sieht aus wie kleine ___.",
+  "answer": "Würfel",
+  "alts": [
+   "quader",
+   "kuben",
+   "wuerfeli"
+  ],
+  "decoys": [
+   "Sterne",
+   "Herzen",
+   "Brezeln"
+  ],
+  "info": "Für die Erklärung gab es 2019 den Ig-Nobelpreis für Physik.",
+  "source": "https://en.wikipedia.org/wiki/Wombat"
+ },
+ {
+  "q": "Das Nationaltier von Schottland ist das ___.",
+  "answer": "Einhorn",
+  "alts": [],
+  "decoys": [
+   "Hochlandrind",
+   "Schaf",
+   "Ungeheuer von Loch Ness"
+  ],
+  "info": "Im britischen Wappen steht das Einhorn neben dem Löwen Englands.",
+  "source": "https://en.wikipedia.org/wiki/National_symbols_of_Scotland"
+ },
+ {
+  "q": "Das Logo des Lollipops Chupa Chups wurde entworfen von ___.",
+  "answer": "Salvador Dalí",
+  "alts": [
+   "dali"
+  ],
+  "decoys": [
+   "Pablo Picasso",
+   "einem Schulkind",
+   "Walt Disney"
+  ],
+  "info": "Der spanische Künstler zeichnete es 1969.",
+  "source": "https://en.wikipedia.org/wiki/Chupa_Chups"
+ },
+ {
+  "q": "1932 schickte Australien Soldaten mit Maschinengewehren gegen ___.",
+  "answer": "Emus",
+  "alts": [
+   "emu",
+   "strausse",
+   "laufvoegel"
+  ],
+  "decoys": [
+   "Kängurus",
+   "Kaninchen",
+   "Heuschrecken"
+  ],
+  "info": "Die grossen Laufvögel hatten den Bauern die Felder verwüstet.",
+  "source": "https://en.wikipedia.org/wiki/Emu_War"
+ },
+ {
+  "q": "Nintendo gab es schon 1889. Damals stellte die Firma ___ her.",
+  "answer": "Spielkarten",
+  "alts": [
+   "karten",
+   "jasskarten"
+  ],
+  "decoys": [
+   "Regenschirme",
+   "Reiskocher",
+   "Taschenuhren"
+  ],
+  "info": "Videospiele kamen erst in den 1970er-Jahren dazu.",
+  "source": "https://de.wikipedia.org/wiki/Nintendo"
+ },
+ {
+  "q": "Luftpolsterfolie zum Knallen war 1957 eigentlich gedacht als ___.",
+  "answer": "Tapete",
+  "alts": [
+   "tapeten",
+   "wandtapete"
+  ],
+  "decoys": [
+   "Badematte",
+   "Duschvorhang",
+   "Kinderspielzeug"
+  ],
+  "info": "Zwei Erfinder wollten eine Tapete mit 3D-Struktur machen.",
+  "source": "https://en.wikipedia.org/wiki/Bubble_wrap"
+ },
+ {
+  "q": "Play-Doh-Knete wurde in den 1930ern zuerst verkauft als ___.",
+  "answer": "Tapetenreiniger",
+  "alts": [
+   "tapetenputzmittel",
+   "reinigungsmittel",
+   "putzmittel"
+  ],
+  "decoys": [
+   "Kaugummi",
+   "Fensterkitt",
+   "Backteig"
+  ],
+  "info": "Damit rieb man Kohlenruss von den Wänden.",
+  "source": "https://en.wikipedia.org/wiki/Play-Doh"
+ },
+ {
+  "q": "Fast alle Leute im Ort Whittier in Alaska wohnen ___.",
+  "answer": "im selben Haus",
+  "alts": [
+   "in einem haus",
+   "in einem einzigen haus",
+   "im gleichen haus",
+   "in einem gebaeude",
+   "im gleichen gebaeude",
+   "in einem hochhaus",
+   "im selben gebaeude"
+  ],
+  "decoys": [
+   "auf Hausbooten",
+   "in Iglus",
+   "unter der Erde"
+  ],
+  "info": "Das Hochhaus Begich Towers ist eine Stadt unter einem Dach.",
+  "source": "https://en.wikipedia.org/wiki/Whittier,_Alaska"
+ },
+ {
+  "q": "In Talkeetna in Alaska war rund 20 Jahre lang Ehren-Bürgermeister: ___.",
+  "answer": "eine Katze",
+  "alts": [
+   "katze",
+   "ein kater",
+   "kater",
+   "kater stubbs"
+  ],
+  "decoys": [
+   "ein Elch",
+   "ein Schlittenhund",
+   "ein Schneemann"
+  ],
+  "info": "Kater Stubbs hatte das Amt von 1997 bis 2017.",
+  "source": "https://en.wikipedia.org/wiki/Stubbs_(cat)"
+ },
+ {
+  "q": "Ein hoher Offizier der norwegischen Königsgarde ist ___.",
+  "answer": "ein Pinguin",
+  "alts": [
+   "pinguin",
+   "koenigspinguin",
+   "ein koenigspinguin"
+  ],
+  "decoys": [
+   "ein Rentier",
+   "ein Eisbär",
+   "ein Papagei"
+  ],
+  "info": "Nils Olav lebt im Zoo von Edinburgh.",
+  "source": "https://en.wikipedia.org/wiki/Nils_Olav"
+ },
+ {
+  "q": "Die erste Computermaus aus den 1960er-Jahren hatte ein Gehäuse aus ___.",
+  "answer": "Holz",
+  "alts": [],
+  "decoys": [
+   "Seife",
+   "Leder",
+   "Porzellan"
+  ],
+  "info": "Entwickelt wurde sie von Douglas Engelbart und Bill English.",
+  "source": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
+ },
+ {
+  "q": "Der erste Artikel, der je mit Strichcode an einer Ladenkasse gescannt wurde: eine Packung ___.",
+  "answer": "Kaugummi",
+  "alts": [
+   "kaugummis",
+   "chewing gum"
+  ],
+  "decoys": [
+   "Zigaretten",
+   "Rasierklingen",
+   "Cornflakes"
+  ],
+  "info": "Das war in einem Supermarkt in Ohio.",
+  "source": "https://en.wikipedia.org/wiki/Universal_Product_Code"
+ },
+ {
+  "q": "Die allererste Webcam der Welt filmte ___.",
+  "answer": "eine Kaffeemaschine",
+  "alts": [
+   "kaffeemaschine",
+   "einen kaffeekrug",
+   "eine kaffeekanne"
+  ],
+  "decoys": [
+   "einen Goldfisch",
+   "einen Parkplatz",
+   "eine Eingangstür"
+  ],
+  "info": "Forscher in Cambridge wollten sehen, ob noch Kaffee da ist.",
+  "source": "https://de.wikipedia.org/wiki/Trojan-Room-Kaffeemaschine"
+ },
+ {
+  "q": "Der kürzeste Linienflug der Welt führt in Schottland von Insel zu Insel. Er dauert laut Flugplan nur ___.",
+  "answer": "anderthalb Minuten",
+  "alts": [
+   "1.5 minuten",
+   "1 5 minuten",
+   "eineinhalb minuten",
+   "90 sekunden",
+   "2 minuten",
+   "zwei minuten",
+   "1 minute",
+   "eine minute"
+  ],
+  "decoys": [
+   "sieben Minuten",
+   "fünf Minuten",
+   "zwölf Minuten"
+  ],
+  "info": "Von Westray nach Papa Westray. In der Luft ist man oft nur eine Minute.",
+  "source": "https://en.wikipedia.org/wiki/Westray_to_Papa_Westray_flight"
+ },
+ {
+  "q": "2007 verliefen sich 171 Schweizer Soldaten und marschierten versehentlich ein in ___.",
+  "answer": "Liechtenstein",
+  "alts": [
+   "fuerstentum liechtenstein"
+  ],
+  "decoys": [
+   "Österreich",
+   "ein Nonnenkloster",
+   "Italien"
+  ],
+  "info": "Sie hatten im schlechten Wetter die falsche Abzweigung genommen.",
+  "source": "https://en.wikipedia.org/wiki/Liechtenstein–Switzerland_relations"
+ },
+ {
+  "q": "Katzen können etwas nicht schmecken, und zwar ___.",
+  "answer": "Süsses",
+  "alts": [
+   "zucker",
+   "suess",
+   "suessigkeiten",
+   "suesse sachen"
+  ],
+  "decoys": [
+   "Salz",
+   "Bitteres",
+   "Milch"
+  ],
+  "info": "Ihnen fehlt der Geschmackssinn für Süss.",
+  "source": "https://en.wikipedia.org/wiki/Cat"
+ },
+ {
+  "q": "Schmetterlinge schmecken mit ihren ___.",
+  "answer": "Füssen",
+  "alts": [
+   "beinen",
+   "fuesse",
+   "beine"
+  ],
+  "decoys": [
+   "Flügeln",
+   "Fühlern",
+   "Augen"
+  ],
+  "info": "So merken sie, ob ein Blatt für ihre Raupen taugt.",
+  "source": "https://en.wikipedia.org/wiki/Butterfly"
+ },
+ {
+  "q": "Von 1900 bis 1920 war eine olympische Disziplin das ___.",
+  "answer": "Seilziehen",
+  "alts": [
+   "tauziehen"
+  ],
+  "decoys": [
+   "Sackhüpfen",
+   "Eierlaufen",
+   "Armdrücken"
+  ],
+  "info": "Danach wurde das olympische Programm gekürzt.",
+  "source": "https://en.wikipedia.org/wiki/Tug_of_war_at_the_Summer_Olympics"
+ },
+ {
+  "q": "Früher gab es an Olympischen Spielen auch Medaillen für ___.",
+  "answer": "Kunst",
+  "alts": [
+   "malerei",
+   "musik",
+   "literatur",
+   "architektur",
+   "bildhauerei",
+   "kunstwerke"
+  ],
+  "decoys": [
+   "Kochen",
+   "Schach",
+   "Zauberei"
+  ],
+  "info": "Es gab Medaillen für Architektur, Literatur, Musik, Malerei und Bildhauerei.",
+  "source": "https://en.wikipedia.org/wiki/Art_competitions_at_the_Summer_Olympics"
+ },
+ {
+  "q": "In Graubünden war bis 1925 etwas verboten: ___.",
+  "answer": "Autofahren",
+  "alts": [
+   "autos",
+   "auto fahren",
+   "das auto",
+   "das autofahren",
+   "autos fahren",
+   "das auto fahren"
+  ],
+  "decoys": [
+   "Skifahren",
+   "Tanzen am Sonntag",
+   "Kaffee trinken"
+  ],
+  "info": "Es brauchte mehrere Volksabstimmungen, bis Autos erlaubt waren.",
+  "source": "https://blog.nationalmuseum.ch/en/2024/06/graubuenden-the-canton-that-said-no-to-the-motorcar/"
+ },
+ {
+  "q": "1474 wurde in Basel ein Hahn vor Gericht gestellt. Man warf ihm vor, er habe ___.",
+  "answer": "ein Ei gelegt",
+  "alts": [
+   "ei gelegt",
+   "eier gelegt",
+   "ein ei"
+  ],
+  "decoys": [
+   "zu früh gekräht",
+   "den Bischof gepickt",
+   "Brot gestohlen"
+  ],
+  "info": "Die Leute fürchteten, daraus schlüpfe ein Ungeheuer.",
+  "source": "https://en.wikipedia.org/wiki/Animal_trial"
+ },
+ {
+  "q": "In Island ist das Telefonbuch sortiert nach ___.",
+  "answer": "Vornamen",
+  "alts": [
+   "vorname",
+   "dem vornamen",
+   "den vornamen"
+  ],
+  "decoys": [
+   "Berufen",
+   "Strassen",
+   "Alter"
+  ],
+  "info": "Die meisten Leute dort haben gar keinen Familiennamen.",
+  "source": "https://en.wikipedia.org/wiki/Icelandic_name"
+ },
+ {
+  "q": "Bis zum 1. März 1989 war in Island verboten: ___.",
+  "answer": "Bier",
+  "alts": [
+   "starkes bier",
+   "bier trinken"
+  ],
+  "decoys": [
+   "Fernsehen",
+   "Hunde",
+   "Lakritze"
+  ],
+  "info": "Den 1. März feiert man dort bis heute als Tag des Bieres.",
+  "source": "https://en.wikipedia.org/wiki/Prohibition_in_Iceland"
+ },
+ {
+  "q": "In Sonkajärvi in Finnland gibt es seit 1992 eine Weltmeisterschaft im ___.",
+  "answer": "Frauentragen",
+  "alts": [
+   "frauen tragen",
+   "ehefrauentragen",
+   "frauentraegen"
+  ],
+  "decoys": [
+   "Saunasitzen",
+   "Gummistiefelwerfen",
+   "Schweigen"
+  ],
+  "info": "Besonders erfolgreich ist die sogenannte estnische Technik.",
+  "source": "https://de.wikipedia.org/wiki/Frauentragen"
+ },
+ {
+  "q": "Am Cooper's Hill in England rennen Leute jedes Jahr einen steilen Hügel hinunter, hinter ___ her.",
+  "answer": "einem Käselaib",
+  "alts": [
+   "kaese",
+   "einem kaese",
+   "kaeselaib",
+   "einem kaeserad",
+   "kaeserad"
+  ],
+  "decoys": [
+   "einem Schwein",
+   "einem Bierfass",
+   "einem Autoreifen"
+  ],
+  "info": "Wer zuerst unten ist, gewinnt den Käse.",
+  "source": "https://en.wikipedia.org/wiki/Cooper's_Hill_Cheese-Rolling_and_Wake"
+ },
+ {
+  "q": "In Wales gibt es einen berühmten Wettkampf im Schnorcheln, und zwar in einem ___.",
+  "answer": "Moor",
+  "alts": [
+   "sumpf",
+   "moorgraben",
+   "moorloch",
+   "torfmoor"
+  ],
+  "decoys": [
+   "Brunnen",
+   "Bierfass",
+   "Schwimmbad voll Tee"
+  ],
+  "info": "Geschwommen wird in einem Graben, der ins Torfmoor gestochen ist.",
+  "source": "https://en.wikipedia.org/wiki/Bog_snorkelling"
+ },
+ {
+  "q": "Am 23. Dezember schnitzen Leute in Oaxaca (Mexiko) Figuren aus ___.",
+  "answer": "Radieschen",
+  "alts": [
+   "rettich",
+   "rettichen",
+   "radiesli"
+  ],
+  "decoys": [
+   "Seife",
+   "Schokolade",
+   "Kürbissen"
+  ],
+  "info": "Die Nacht der Radieschen ist ein richtiger Wettbewerb.",
+  "source": "https://en.wikipedia.org/wiki/Night_of_the_Radishes"
+ },
+ {
+  "q": "An der Fasnacht in Ivrea (Italien) bewerfen sich die Leute mit ___.",
+  "answer": "Orangen",
+  "alts": [
+   "orange"
+  ],
+  "decoys": [
+   "Spaghetti",
+   "Mehl",
+   "rohen Eiern"
+  ],
+  "info": "Manche Teams stehen auf Wagen, die anderen kämpfen zu Fuss.",
+  "source": "https://en.wikipedia.org/wiki/Battle_of_the_Oranges"
+ },
+ {
+  "q": "In Japan ist ein beliebtes Weihnachtsessen ___.",
+  "answer": "Poulet von KFC",
+  "alts": [
+   "kfc",
+   "poulet",
+   "kentucky fried chicken",
+   "frittiertes poulet",
+   "chicken",
+   "fried chicken",
+   "haehnchen",
+   "huehnchen"
+  ],
+  "decoys": [
+   "Fondue",
+   "Pizza Hawaii",
+   "Fischstäbchen"
+  ],
+  "info": "Das begann mit einer Werbekampagne in den 1970er-Jahren.",
+  "source": "https://en.wikipedia.org/wiki/Observance_of_Christmas_by_country"
+ },
+ {
+  "q": "In der schwedischen Stadt Gävle steht jeden Advent ein riesiger ___ aus Stroh.",
+  "answer": "Ziegenbock",
+  "alts": [
+   "bock",
+   "geissbock",
+   "ziege",
+   "geiss",
+   "julbock"
+  ],
+  "decoys": [
+   "Elch",
+   "Weihnachtsmann",
+   "Schlitten"
+  ],
+  "info": "In den meisten Jahren zündet ihn leider jemand an.",
+  "source": "https://en.wikipedia.org/wiki/Gävle_goat"
+ },
+ {
+  "q": "Eine ukrainische Legende sagt: Am Christbaum bringt Glück ___.",
+  "answer": "ein Spinnennetz",
+  "alts": [
+   "spinnennetz",
+   "spinnweben",
+   "spinnennetze",
+   "eine spinne",
+   "spinne",
+   "spinnen"
+  ],
+  "decoys": [
+   "eine Knoblauchzehe",
+   "ein Hufeisen",
+   "ein rohes Ei"
+  ],
+  "info": "Darum hängt man dort Schmuck in Form von kleinen Spinnen auf.",
+  "source": "https://en.wikipedia.org/wiki/Legend_of_the_Christmas_Spider"
+ },
+ {
+  "q": "In Spanien isst man in der Silvesternacht zu jedem Glockenschlag ___.",
+  "answer": "eine Traube",
+  "alts": [
+   "traube",
+   "trauben",
+   "weintraube",
+   "eine weintraube",
+   "zwoelf trauben"
+  ],
+  "decoys": [
+   "eine Olive",
+   "ein Marzipan",
+   "eine Mandel"
+  ],
+  "info": "Zwölf Schläge, zwölf Trauben: Das bringt ein Jahr lang Glück.",
+  "source": "https://en.wikipedia.org/wiki/Twelve_Grapes"
+ },
+ {
+  "q": "In Dänemark zerschlägt man in der Silvesternacht vor der Tür von Freunden ___.",
+  "answer": "Geschirr",
+  "alts": [
+   "teller",
+   "altes geschirr",
+   "alte teller",
+   "porzellan"
+  ],
+  "decoys": [
+   "rohe Eier",
+   "Christbaumkugeln",
+   "Eiszapfen"
+  ],
+  "info": "So dankt man für die Freundschaft und wünscht ein gutes neues Jahr.",
+  "source": "https://www.history.co.uk/articles/strange-international-new-years-eve-traditions"
+ },
+ {
+  "q": "Italienerinnen und Italiener tragen an Silvester traditionell ___.",
+  "answer": "rote Unterwäsche",
+  "alts": [
+   "unterwaesche",
+   "rote unterhosen",
+   "rote unterhose",
+   "rote waesche"
+  ],
+  "decoys": [
+   "zwei verschiedene Socken",
+   "einen Löffel im Schuh",
+   "ein Lorbeerblatt"
+  ],
+  "info": "In Chile trägt man an Silvester übrigens gelbe Unterwäsche.",
+  "source": "https://en.wikipedia.org/wiki/New_Year's_Eve"
+ },
+ {
+  "q": "Wer in Chile im neuen Jahr viel reisen will, läuft an Silvester durch die Strassen mit ___.",
+  "answer": "einem Koffer",
+  "alts": [
+   "koffer",
+   "leerem koffer",
+   "einem leeren koffer"
+  ],
+  "decoys": [
+   "einem Globus",
+   "einem Paddel",
+   "Flügeln am Rücken"
+  ],
+  "info": "Ein kleiner Spaziergang mit Koffer, damit das Fernweh in Erfüllung geht.",
+  "source": "https://en.wikipedia.org/wiki/New_Year's_Eve"
+ },
+ {
+  "q": "In Japan läuten die Tempelglocken zum neuen Jahr genau ___.",
+  "answer": "108 Mal",
+  "alts": [
+   "108",
+   "108 male",
+   "hundertacht mal"
+  ],
+  "decoys": [
+   "12 Mal",
+   "24 Mal",
+   "365 Mal"
+  ],
+  "info": "Jeder Schlag steht für eine menschliche Schwäche.",
+  "source": "https://en.wikipedia.org/wiki/Joya_no_Kane"
+ },
+ {
+  "q": "In Urnäsch in Appenzell Ausserrhoden feiert man Silvester zweimal: am 31. Dezember und am ___.",
+  "answer": "13. Januar",
+  "alts": [
+   "13 januar",
+   "13.1.",
+   "13.1",
+   "dreizehnter januar"
+  ],
+  "decoys": [
+   "6. Januar",
+   "1. August",
+   "29. Februar"
+  ],
+  "info": "So fiel Silvester nach dem alten julianischen Kalender.",
+  "source": "https://houseofswitzerland.org/swissstories/society/urnaschs-magical-double-new-years-eve"
+ },
+ {
+  "q": "2011 gab es in Samoa einen Tag überhaupt nicht: ___.",
+  "answer": "den 30. Dezember",
+  "alts": [
+   "30. dezember",
+   "30 dezember",
+   "der 30. dezember"
+  ],
+  "decoys": [
+   "Heiligabend",
+   "den 1. April",
+   "den 29. Februar"
+  ],
+  "info": "Das Land wechselte auf die andere Seite der Datumsgrenze.",
+  "source": "https://de.wikipedia.org/wiki/Samoa"
+ },
+ {
+  "q": "Butler James stolpert in «Dinner for One» über den Tigerkopf. Und zwar ___.",
+  "answer": "11 Mal",
+  "alts": [
+   "11",
+   "elf mal",
+   "elfmal"
+  ],
+  "decoys": [
+   "7 Mal",
+   "18 Mal",
+   "4 Mal"
+  ],
+  "info": "Einmal geht er auch elegant daran vorbei und staunt selber.",
+  "source": "https://de.wikipedia.org/wiki/Dinner_for_One"
+ },
+ {
+  "q": "Der Entdecker des Planeten Uranus wollte ihn eigentlich benennen nach ___.",
+  "answer": "König Georg",
+  "alts": [
+   "georg",
+   "georg iii",
+   "koenig georg iii",
+   "dem koenig",
+   "koenig george",
+   "george"
+  ],
+  "decoys": [
+   "seiner Frau",
+   "seinem Hund",
+   "dem Papst"
+  ],
+  "info": "Wilhelm Herschel nannte ihn Georgsstern, für den englischen König.",
+  "source": "https://en.wikipedia.org/wiki/Uranus"
+ },
+ {
+  "q": "1930 schlug den Namen für den Himmelskörper Pluto als Erste vor: ___.",
+  "answer": "ein Schulmädchen",
+  "alts": [
+   "ein maedchen",
+   "maedchen",
+   "schulmaedchen",
+   "ein kind",
+   "eine schuelerin",
+   "schuelerin",
+   "elfjaehriges maedchen",
+   "ein elfjaehriges maedchen"
+  ],
+  "decoys": [
+   "eine Königin",
+   "eine Wahrsagerin",
+   "Walt Disneys Frau"
+  ],
+  "info": "Venetia Burney aus England war damals elf Jahre alt.",
+  "source": "https://en.wikipedia.org/wiki/Venetia_Burney"
+ },
+ {
+  "q": "Buzz Aldrin war der zweite Mensch auf dem Mond. Seine Mutter hiess mit Mädchennamen ___.",
+  "answer": "Moon",
+  "alts": [
+   "mond"
+  ],
+  "decoys": [
+   "Star",
+   "Armstrong",
+   "Rocket"
+  ],
+  "info": "Moon heisst auf Deutsch Mond. Marion Moon war ihr Name.",
+  "source": "https://en.wikipedia.org/wiki/Buzz_Aldrin"
+ },
+ {
+  "q": "Zurück vom Mond mussten die Astronauten von Apollo 11 etwas unterschreiben: ___.",
+  "answer": "ein Zollformular",
+  "alts": [
+   "zollformular",
+   "zollerklaerung",
+   "eine zollerklaerung",
+   "zollpapiere",
+   "ein zollpapier"
+  ],
+  "decoys": [
+   "eine Parkbusse",
+   "einen Mietvertrag",
+   "ein Kochbuch"
+  ],
+  "info": "Deklariert wurden Mondgestein und Mondstaub.",
+  "source": "https://www.space.com/7044-moon-apollo-astronauts-customs.html"
+ },
+ {
+  "q": "Koalas haben etwas, das man kaum von dem eines Menschen unterscheiden kann: ___.",
+  "answer": "Fingerabdrücke",
+  "alts": [
+   "fingerabdruck",
+   "ihre fingerabdruecke",
+   "den fingerabdruck"
+  ],
+  "decoys": [
+   "Schnarchen",
+   "Milchzähne",
+   "Ohrläppchen"
+  ],
+  "info": "Selbst unter dem Elektronenmikroskop ist es schwierig.",
+  "source": "https://en.wikipedia.org/wiki/Fingerprint"
+ },
+ {
+  "q": "Unter dem weissen Fell hat der Eisbär ___ Haut.",
+  "answer": "schwarze",
+  "alts": [
+   "schwarz"
+  ],
+  "decoys": [
+   "hellblaue",
+   "rosarote",
+   "gestreifte"
+  ],
+  "info": "Auch das Fell ist nicht wirklich weiss, die Haare sind durchsichtig.",
+  "source": "https://en.wikipedia.org/wiki/Polar_bear"
+ },
+ {
+  "q": "Das Faultier klettert nur etwa einmal pro Woche vom Baum. Es muss dann ___.",
+  "answer": "aufs WC",
+  "alts": [
+   "auf die toilette",
+   "aufs klo",
+   "kacken",
+   "sein geschaeft machen",
+   "scheissen",
+   "wc"
+  ],
+  "decoys": [
+   "etwas trinken",
+   "sich waschen",
+   "Kinder abholen"
+  ],
+  "info": "Es gräbt sogar ein Loch und deckt es nachher zu.",
+  "source": "https://en.wikipedia.org/wiki/Sloth"
+ },
+ {
+  "q": "Unter UV-Licht macht das Schnabeltier etwas Erstaunliches: Es ___.",
+  "answer": "leuchtet",
+  "alts": [
+   "leuchtet gruen",
+   "leuchtet blau",
+   "glueht",
+   "leuchtet blaugruen"
+  ],
+  "decoys": [
+   "schläft ein",
+   "wird unsichtbar",
+   "niest"
+  ],
+  "info": "Sein Fell schimmert dann blaugrün.",
+  "source": "https://en.wikipedia.org/wiki/Platypus"
+ },
+ {
+  "q": "Ratten machen etwas, wenn man sie kitzelt: Sie ___.",
+  "answer": "lachen",
+  "alts": [
+   "kichern",
+   "lacht"
+  ],
+  "decoys": [
+   "schnurren",
+   "fallen um",
+   "rülpsen"
+  ],
+  "info": "Es klingt so hoch, dass Menschen es nicht hören können.",
+  "source": "https://en.wikipedia.org/wiki/Laughter_in_animals"
+ },
+ {
+  "q": "Das Frisbee hat seinen Namen von einer ___.",
+  "answer": "Bäckerei",
+  "alts": [
+   "kuchenbaeckerei",
+   "kuchenfabrik",
+   "konditorei",
+   "kuchenfirma"
+  ],
+  "decoys": [
+   "Hunderasse",
+   "Flugzeugfirma",
+   "Pfannensorte"
+  ],
+  "info": "Studenten warfen die Kuchenformen der Frisbie Pie Company.",
+  "source": "https://en.wikipedia.org/wiki/Frisbee"
+ },
+ {
+  "q": "Ein Schweizer erfand das Cellophan. Auf die Idee brachte ihn verschütteter Wein auf ___.",
+  "answer": "einem Tischtuch",
+  "alts": [
+   "tischtuch",
+   "einer tischdecke",
+   "tischdecke"
+  ],
+  "decoys": [
+   "einer Krawatte",
+   "einem Hochzeitskleid",
+   "einem Kirchenbuch"
+  ],
+  "info": "Jacques Brandenberger wollte einen Stoff, der Flüssigkeit abweist.",
+  "source": "https://en.wikipedia.org/wiki/Cellophane"
+ },
+ {
+  "q": "Bis 1996 hatte die Schweizer Armee eine Truppe von rund 30'000 ___.",
+  "answer": "Brieftauben",
+  "alts": [
+   "tauben"
+  ],
+  "decoys": [
+   "Eseln",
+   "Bernhardinern",
+   "Skilehrern"
+  ],
+  "info": "Der Dienst wurde schon 1917 gegründet.",
+  "source": "https://de.wikipedia.org/wiki/Brieftaube"
+ },
+ {
+  "q": "An der Landsgemeinde in Appenzell können Männer als Stimmausweis vorzeigen: ___.",
+  "answer": "einen Degen",
+  "alts": [
+   "degen",
+   "saebel",
+   "einen saebel",
+   "schwert",
+   "ein schwert",
+   "seitengewehr",
+   "ein seitengewehr",
+   "einen dolch"
+  ],
+  "decoys": [
+   "ihren Ohrring",
+   "eine Tabakpfeife",
+   "einen Kuhschwanz"
+  ],
+  "info": "Oft wird der Degen in der Familie vererbt.",
+  "source": "https://de.wikipedia.org/wiki/Landsgemeinde"
+ },
+ {
+  "q": "Im Jahr 563 gab es am Genfersee ___.",
+  "answer": "einen Tsunami",
+  "alts": [
+   "tsunami",
+   "eine flutwelle",
+   "flutwelle"
+  ],
+  "decoys": [
+   "einen Vulkanausbruch",
+   "eine Seeschlacht",
+   "einen Wal"
+  ],
+  "info": "Ein riesiger Bergsturz löste die Welle aus.",
+  "source": "https://en.wikipedia.org/wiki/Tauredunum_event"
+ },
+ {
+  "q": "Die Zahl 40 im Namen des Sprays WD-40 steht für ___.",
+  "answer": "den 40. Versuch",
+  "alts": [
+   "40. versuch",
+   "40 versuch",
+   "40 versuche",
+   "40 versuche",
+   "vierzigster versuch",
+   "die 40. formel",
+   "40. formel"
+  ],
+  "decoys": [
+   "40 Grad Hitze",
+   "den Preis von 40 Cent",
+   "40 Zutaten"
+  ],
+  "info": "Erst Rezept Nummer 40 hat funktioniert.",
+  "source": "https://en.wikipedia.org/wiki/WD-40"
+ },
+ {
+  "q": "Auf der norwegischen Inselgruppe Spitzbergen darf man nicht halten: ___.",
+  "answer": "Katzen",
+  "alts": [
+   "katze",
+   "eine katze"
+  ],
+  "decoys": [
+   "Hunde",
+   "Goldfische",
+   "Wellensittiche"
+  ],
+  "info": "Auf Svalbard brüten viele Vögel am Boden.",
+  "source": "https://mattilsynet.no/en/animals/traveling-with-dogs-domestic-birds-rabbits-and-rodents-to-Svalbard"
+ },
+ {
+  "q": "Der britische König darf alle freien, unmarkierten ___ auf offenen Gewässern für sich beanspruchen.",
+  "answer": "Schwäne",
+  "alts": [
+   "schwaene",
+   "schwan",
+   "hoeckerschwaene"
+  ],
+  "decoys": [
+   "Ruderboote",
+   "Lachse",
+   "Enten"
+  ],
+  "info": "Auf der Themse werden sie jedes Jahr gezählt.",
+  "source": "https://www.royal.uk/swans"
+ },
+ {
+  "q": "Als erster Temposünder am Steuer gilt ein Engländer. Er fuhr 1896 rund ___.",
+  "answer": "13 km/h",
+  "alts": [
+   "13",
+   "13 kmh",
+   "13 stundenkilometer"
+  ],
+  "decoys": [
+   "45 km/h",
+   "60 km/h",
+   "28 km/h"
+  ],
+  "info": "Erlaubt waren in Ortschaften nur 2 Meilen pro Stunde.",
+  "source": "https://en.wikipedia.org/wiki/Speed_limit"
+ },
+ {
+  "q": "1783 flogen drei Tiere im Heissluftballon: eine Ente, ein Hahn und ___.",
+  "answer": "ein Schaf",
+  "alts": [
+   "schaf",
+   "schaaf"
+  ],
+  "decoys": [
+   "ein Affe",
+   "ein Dackel",
+   "ein Schwein"
+  ],
+  "info": "Das Schaf hiess Montauciel, also «Steig zum Himmel».",
+  "source": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
+ },
+ {
+  "q": "Die Bancomaten im Vatikan kann man bedienen auf ___.",
+  "answer": "Lateinisch",
+  "alts": [
+   "latein"
+  ],
+  "decoys": [
+   "Altgriechisch",
+   "Hebräisch",
+   "Esperanto"
+  ],
+  "info": "Es sind vielleicht die einzigen der Welt.",
+  "source": "https://en.wikipedia.org/wiki/Vatican_City"
+ },
+ {
+  "q": "Im Königreich Bhutan kam erst 1999 etwas ins Land: ___.",
+  "answer": "das Fernsehen",
+  "alts": [
+   "fernsehen",
+   "tv",
+   "fernseher",
+   "der fernseher",
+   "das internet",
+   "internet"
+  ],
+  "decoys": [
+   "der Käse",
+   "das Fahrrad",
+   "die Zahnbürste"
+  ],
+  "info": "Bis dahin war es verboten, ebenso wie das Internet.",
+  "source": "https://en.wikipedia.org/wiki/Bhutan"
+ },
+ {
+  "q": "Die italienische Bank Credem nimmt als Pfand für Kredite ___ an.",
+  "answer": "Parmesan",
+  "alts": [
+   "kaese",
+   "parmesankaese",
+   "parmesanlaibe",
+   "kaeselaibe",
+   "parmigiano"
+  ],
+  "decoys": [
+   "Rotwein",
+   "Olivenöl",
+   "Fussballtrikots"
+  ],
+  "info": "Die Käselaibe liegen in klimatisierten Lagerhäusern der Bank.",
+  "source": "https://en.wikipedia.org/wiki/Credito_Emiliano"
+ },
+ {
+  "q": "In der kanadischen Provinz Québec gibt es eine Notreserve an ___.",
+  "answer": "Ahornsirup",
+  "alts": [
+   "sirup"
+  ],
+  "decoys": [
+   "Schneeschaufeln",
+   "Eishockeypucks",
+   "Biberfellen"
+  ],
+  "info": "So bleiben Preis und Angebot auch in schlechten Jahren stabil.",
+  "source": "https://en.wikipedia.org/wiki/Quebec_Maple_Syrup_Producers"
+ },
+ {
+  "q": "Die Schweiz hat Vorräte für den Notfall. Dazu gehört auch ___.",
+  "answer": "Kaffee",
+  "alts": [
+   "kaffeebohnen",
+   "rohkaffee"
+  ],
+  "decoys": [
+   "Raclettekäse",
+   "Kirsch",
+   "Jasskarten"
+  ],
+  "info": "Das Pflichtlager soll für rund drei Monate reichen.",
+  "source": "https://de.wikipedia.org/wiki/Pflichtlager"
+ },
+ {
+  "q": "1957 zeigte das britische Fernsehen eine Tessiner Familie bei der Ernte von ___.",
+  "answer": "Spaghetti",
+  "alts": [
+   "spaghettis",
+   "teigwaren",
+   "pasta",
+   "nudeln"
+  ],
+  "decoys": [
+   "Schokolade",
+   "Käse",
+   "Plastikblumen"
+  ],
+  "info": "Ein Aprilscherz! Zuschauer fragten, wie man Spaghettibäume zieht.",
+  "source": "https://en.wikipedia.org/wiki/Spaghetti-tree_hoax"
+ },
+ {
+  "q": "In Burgdorf reiften Käselaibe mit Musik. In der Degustation am besten war der Käse mit ___.",
+  "answer": "Hip-Hop",
+  "alts": [
+   "hip hop",
+   "hiphop",
+   "rap"
+  ],
+  "decoys": [
+   "Mozart",
+   "Jodel",
+   "Heavy Metal"
+  ],
+  "info": "Neun Laibe bekamen monatelang rund um die Uhr Musik.",
+  "source": "https://www.swissinfo.ch/eng/society/sonochemistry_cheese-exposed-to-hip-hop-tastes-better-finds-swiss-experiment/44824418"
+ },
+ {
+  "q": "Die Notizbücher der Forscherin Marie Curie sind bis heute ___.",
+  "answer": "radioaktiv",
+  "alts": [
+   "verstrahlt"
+  ],
+  "decoys": [
+   "verschollen",
+   "in Geheimschrift",
+   "im Weltall"
+  ],
+  "info": "Das bleiben sie noch weit über tausend Jahre.",
+  "source": "https://en.wikipedia.org/wiki/Marie_Curie"
+ },
+ {
+  "q": "Vor der Küste von Susami (Japan) steht unter Wasser ___.",
+  "answer": "ein Briefkasten",
+  "alts": [
+   "briefkasten",
+   "ein postkasten",
+   "postkasten"
+  ],
+  "decoys": [
+   "ein Billardtisch",
+   "ein Snackautomat",
+   "eine Telefonkabine"
+  ],
+  "info": "Er gehört offiziell zur japanischen Post.",
+  "source": "https://en.wikipedia.org/wiki/Susami"
+ },
+ {
+  "q": "Pferde können etwas überhaupt nicht: ___.",
+  "answer": "erbrechen",
+  "alts": [
+   "sich uebergeben",
+   "kotzen",
+   "uebergeben"
+  ],
+  "decoys": [
+   "rückwärts gehen",
+   "gähnen",
+   "träumen"
+  ],
+  "info": "Darum sind Bauchschmerzen für sie so gefährlich.",
+  "source": "https://en.wikipedia.org/wiki/Horse"
+ },
+ {
+  "q": "Am Gipfel des Matterhorns liegt Gestein, das ursprünglich kommt aus ___.",
+  "answer": "Afrika",
+  "alts": [
+   "der afrikanischen platte"
+  ],
+  "decoys": [
+   "Skandinavien",
+   "dem Weltall",
+   "Amerika"
+  ],
+  "info": "Die Kontinente stiessen zusammen und bildeten die Alpen.",
+  "source": "https://en.wikipedia.org/wiki/Matterhorn"
+ },
+ {
+  "q": "Ein Krake hat gleich drei ___.",
+  "answer": "Herzen",
+  "alts": [
+   "herz"
+  ],
+  "decoys": [
+   "Mägen",
+   "Münder",
+   "Zungen"
+  ],
+  "info": "Zwei davon pumpen das Blut nur durch die Kiemen.",
+  "source": "https://en.wikipedia.org/wiki/Octopus"
+ },
+ {
+  "q": "Seeotter halten sich beim Schlafen im Wasser manchmal ___.",
+  "answer": "an den Pfoten",
+  "alts": [
+   "haenden",
+   "haende",
+   "den haenden",
+   "haendchen",
+   "pfoten",
+   "pfoetchen",
+   "an der hand",
+   "gegenseitig fest"
+  ],
+  "decoys": [
+   "an einem Fisch",
+   "die Nase zu",
+   "an Booten"
+  ],
+  "info": "So treibt keiner davon, während er träumt.",
+  "source": "https://en.wikipedia.org/wiki/Sea_otter"
+ },
+ {
+  "q": "Botanisch gesehen ist die Banane ___.",
+  "answer": "eine Beere",
+  "alts": [
+   "beere"
+  ],
+  "decoys": [
+   "ein Gras",
+   "eine Nuss",
+   "ein Gemüse"
+  ],
+  "info": "Die Erdbeere dagegen ist botanisch gar keine Beere.",
+  "source": "https://en.wikipedia.org/wiki/Banana"
+ },
+ {
+  "q": "In den 1830er-Jahren verkaufte man in Amerika Tomatenextrakt als ___.",
+  "answer": "Medizin",
+  "alts": [
+   "medikament",
+   "arznei",
+   "heilmittel",
+   "medikamente",
+   "hustensirup"
+  ],
+  "decoys": [
+   "Haarfarbe",
+   "Holzpolitur",
+   "Lippenstift"
+  ],
+  "info": "Es gab ihn als Tomatenpille, gegen alles Mögliche.",
+  "source": "https://www.atlasobscura.com/articles/tomato-pill"
+ },
+ {
+  "q": "An heissen Sommertagen wird der Eiffelturm ein paar Zentimeter ___.",
+  "answer": "höher",
+  "alts": [
+   "groesser",
+   "laenger"
+  ],
+  "decoys": [
+   "dicker",
+   "kürzer",
+   "tiefer im Boden"
+  ],
+  "info": "Eisen dehnt sich in der Wärme aus.",
+  "source": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+ },
+ {
+  "q": "Nach Stückzahl ist der grösste Reifenhersteller der Welt ___.",
+  "answer": "Lego",
+  "alts": [],
+  "decoys": [
+   "Playmobil",
+   "die Migros",
+   "der Vatikan"
+  ],
+  "info": "Die Reifen sind allerdings nur für Spielzeugautos.",
+  "source": "https://www.guinnessworldrecords.com/world-records/100909-largest-tyre-manufacture-per-annum"
+ },
+ {
+  "q": "In Finnland gibt es seit dem Jahr 2000 eine Meisterschaft im Weitwurf von ___.",
+  "answer": "Handys",
+  "alts": [
+   "handy",
+   "natels",
+   "natel",
+   "mobiltelefone",
+   "mobiltelefonen",
+   "telefonen",
+   "handies"
+  ],
+  "decoys": [
+   "Fischstäbchen",
+   "Schwiegermüttern aus Stroh",
+   "Saunatüchern"
+  ],
+  "info": "Es gibt sogar Punkte für den schönsten Wurf.",
+  "source": "https://en.wikipedia.org/wiki/Mobile_phone_throwing"
+ },
+ {
+  "q": "Im finnischen Oulu gibt es jedes Jahr eine Weltmeisterschaft im Spielen von ___.",
+  "answer": "Luftgitarre",
+  "alts": [
+   "luftgitarren",
+   "air guitar",
+   "unsichtbaren gitarren"
+  ],
+  "decoys": [
+   "Kuhglocken",
+   "Kochtöpfen",
+   "Blockflöte mit der Nase"
+  ],
+  "info": "Gespielt wird mit viel Gefühl und ganz ohne Gitarre.",
+  "source": "https://en.wikipedia.org/wiki/Air_Guitar_World_Championships"
+ },
+ {
+  "q": "In der Schweiz darf man es nicht allein halten, weil es sonst einsam ist: das ___.",
+  "answer": "Meerschweinchen",
+  "alts": [
+   "meersaeuli",
+   "meerschwein",
+   "meerschweindli"
+  ],
+  "decoys": [
+   "Huhn",
+   "Schaf",
+   "Murmeltier"
+  ],
+  "info": "Gesellige Tiere brauchen bei uns von Gesetzes wegen Gesellschaft.",
+  "source": "https://en.wikipedia.org/wiki/Guinea_pig"
+ },
+ {
+  "q": "Im Matterhorn auf der Toblerone-Packung versteckte sich jahrelang ___.",
+  "answer": "ein Bär",
+  "alts": [
+   "baer",
+   "ein baerli",
+   "der berner baer"
+  ],
+  "decoys": [
+   "ein Steinbock",
+   "Wilhelm Tell",
+   "ein Jodler"
+  ],
+  "info": "Toblerone kommt aus Bern, der Stadt mit dem Bären.",
+  "source": "https://en.wikipedia.org/wiki/Toblerone"
+ },
+ {
+  "q": "Auf die Idee zum Klettverschluss kam ein Schweizer nach einem Spaziergang mit ___.",
+  "answer": "seinem Hund",
+  "alts": [
+   "hund",
+   "dem hund",
+   "einem hund"
+  ],
+  "decoys": [
+   "seiner Schwiegermutter",
+   "einem Schaf",
+   "neuen Wollsocken"
+  ],
+  "info": "Im Hundefell klebten Kletten. Die schaute er unter dem Mikroskop an.",
+  "source": "https://en.wikipedia.org/wiki/George_de_Mestral"
+ },
+ {
+  "q": "Die drei Töne vom Postautohorn stammen aus ___.",
+  "answer": "einer Oper",
+  "alts": [
+   "oper",
+   "wilhelm tell",
+   "der oper wilhelm tell",
+   "rossinis wilhelm tell",
+   "einer oper von rossini"
+  ],
+  "decoys": [
+   "einem Kinderlied",
+   "einem Jodel",
+   "der Nationalhymne"
+  ],
+  "info": "Rossini schrieb sie für «Wilhelm Tell».",
+  "source": "https://www.postauto.ch/de/dreiklanghorn"
+ },
+ {
+  "q": "Damit niemand sie findet, tarnte die Schweizer Armee Bunker als ___.",
+  "answer": "gewöhnliche Häuser",
+  "alts": [
+   "haeuser",
+   "chalets",
+   "ein chalet",
+   "wohnhaeuser",
+   "villen",
+   "scheunen",
+   "staelle",
+   "haus",
+   "ferienhaeuser",
+   "einfamilienhaeuser"
+  ],
+  "decoys": [
+   "riesige Käselaibe",
+   "Kapellen",
+   "Schneemänner"
+  ],
+  "info": "Manche hatten sogar aufgemalte Fenster und Vorhänge.",
+  "source": "https://www.srf.ch/kultur/gesellschaft-religion/gemalte-vorhaenge-falsche-idylle-bunker-in-der-schweiz"
+ },
+ {
+  "q": "Damit sie im dunklen Winter besser sehen, werden Rentieraugen im Winter ___.",
+  "answer": "blau",
+  "alts": [
+   "dunkelblau",
+   "blaue"
+  ],
+  "decoys": [
+   "rot",
+   "weiss",
+   "doppelt so gross"
+  ],
+  "info": "Im Sommer schimmern sie golden.",
+  "source": "https://en.wikipedia.org/wiki/Reindeer"
+ },
+ {
+  "q": "Bei den Seepferdchen werden die Kleinen geboren ___.",
+  "answer": "vom Vater",
+  "alts": [
+   "vater",
+   "papi",
+   "vom papi",
+   "maennchen",
+   "vom maennchen",
+   "vom papa",
+   "dem vater"
+  ],
+  "decoys": [
+   "im Galopp",
+   "an Vollmond",
+   "in einer Muschel"
+  ],
+  "info": "Der Papi trägt die Eier in einer Bauchtasche aus.",
+  "source": "https://en.wikipedia.org/wiki/Seahorse"
+ },
+ {
+  "q": "Er ist riesig und stark, aber eines kann ein Elefant nicht: ___.",
+  "answer": "hüpfen",
+  "alts": [
+   "springen",
+   "huepfe",
+   "hopsen",
+   "in die luft springen"
+  ],
+  "decoys": [
+   "schwimmen",
+   "niesen",
+   "rückwärts gehen"
+  ],
+  "info": "Schwimmen kann er dafür sehr gut, mit dem Rüssel als Schnorchel.",
+  "source": "https://en.wikipedia.org/wiki/Elephant"
+ },
+ {
+  "q": "Eines kann ein Krokodil nicht: ___.",
+  "answer": "die Zunge herausstrecken",
+  "alts": [
+   "zunge rausstrecken",
+   "die zunge rausstrecken",
+   "zunge herausstrecken"
+  ],
+  "decoys": [
+   "rückwärts schwimmen",
+   "gähnen",
+   "links abbiegen"
+  ],
+  "info": "Eine Haut hält die Zunge unten im Maul fest.",
+  "source": "https://en.wikipedia.org/wiki/Crocodile"
+ },
+ {
+  "q": "Beim Vogel Strauss ist ein Auge grösser als ___.",
+  "answer": "sein Gehirn",
+  "alts": [
+   "gehirn",
+   "hirn",
+   "sein hirn",
+   "das gehirn",
+   "das hirn"
+  ],
+  "decoys": [
+   "sein Schnabel",
+   "sein Ei",
+   "sein Fuss"
+  ],
+  "info": "Dafür sieht er sehr weit.",
+  "source": "https://www.guinnessworldrecords.com/world-records/516757-largest-eyes-for-a-bird"
+ },
+ {
+  "q": "Beim Nestbau klauen Adeliepinguine einander gern ___.",
+  "answer": "Steine",
+  "alts": [
+   "stein",
+   "kieselsteine",
+   "kiesel",
+   "steinchen",
+   "kieselstein"
+  ],
+  "decoys": [
+   "Fische",
+   "Federn",
+   "Eiswürfel"
+  ],
+  "info": "Mit vielen Steinen bleibt das Nest trocken.",
+  "source": "https://polarjournal.net/adelie-penguins-the-stone-thieves/"
+ },
+ {
+  "q": "1963 schickte Frankreich ins Weltall: ___.",
+  "answer": "eine Katze",
+  "alts": [
+   "katze",
+   "felicette",
+   "buesi",
+   "ein buesi"
+  ],
+  "decoys": [
+   "ein Croissant",
+   "einen Frosch",
+   "eine Weinflasche"
+  ],
+  "info": "Félicette kam lebend zurück und hat heute in Strassburg ein Denkmal.",
+  "source": "https://en.wikipedia.org/wiki/Félicette"
+ },
+ {
+  "q": "Die ersten Tiere, die um den Mond flogen, waren 1968 zwei ___.",
+  "answer": "Schildkröten",
+  "alts": [
+   "schildkroete",
+   "landschildkroeten"
+  ],
+  "decoys": [
+   "Hühner",
+   "Laubfrösche",
+   "Dackel"
+  ],
+  "info": "Die Russen schickten sie los, und sie kamen lebend zurück.",
+  "source": "https://en.wikipedia.org/wiki/Zond_5"
+ },
+ {
+  "q": "Der Astronaut Alan Shepard machte 1971 auf dem Mond etwas Sportliches: Er spielte ___.",
+  "answer": "Golf",
+  "alts": [
+   "minigolf"
+  ],
+  "decoys": [
+   "Federball",
+   "Boccia",
+   "Pingpong"
+  ],
+  "info": "Den Schläger hatte er selber gebastelt und mitgenommen.",
+  "source": "https://en.wikipedia.org/wiki/Alan_Shepard"
+ },
+ {
+  "q": "1965 spielten Astronauten das erste Lied im Weltall. Es war ___.",
+  "answer": "Jingle Bells",
+  "alts": [],
+  "decoys": [
+   "Stille Nacht",
+   "Happy Birthday",
+   "Alle meine Entchen"
+  ],
+  "info": "Sie meldeten zuerst, sie hätten den Samichlaus im Schlitten gesehen.",
+  "source": "https://en.wikipedia.org/wiki/Gemini_6A"
+ },
+ {
+  "q": "In Caracas in Venezuela gibt es den Brauch, vor Weihnachten in die Frühmesse zu fahren auf ___.",
+  "answer": "Rollschuhen",
+  "alts": [
+   "rollschuhe",
+   "rollerskates",
+   "inlineskates",
+   "rollerblades"
+  ],
+  "decoys": [
+   "Stelzen",
+   "Eseln",
+   "Socken"
+  ],
+  "info": "Manche Strassen wurden dafür extra gesperrt.",
+  "source": "https://www.atlasobscura.com/articles/las-patinatas-christmas-venezuela"
+ },
+ {
+  "q": "Die riesige isländische Weihnachtskatze frisst alle, die an Weihnachten nichts bekommen haben, nämlich keine ___.",
+  "answer": "neuen Kleider",
+  "alts": [
+   "kleider",
+   "socken",
+   "neue kleider",
+   "neuen socken",
+   "neue socken",
+   "kleidung",
+   "neue kleidung"
+  ],
+  "decoys": [
+   "Guetzli",
+   "Besuche",
+   "Schokolade"
+  ],
+  "info": "Darum schenkt man sich in Island sicherheitshalber Socken.",
+  "source": "https://en.wikipedia.org/wiki/Yule_cat"
+ },
+ {
+  "q": "Einer der 13 isländischen Weihnachtskerle ärgert nachts alle: Er knallt mit ___.",
+  "answer": "den Türen",
+  "alts": [
+   "tueren",
+   "der tuer",
+   "tuer"
+  ],
+  "decoys": [
+   "den Zähnen",
+   "einer Peitsche",
+   "den Pfannendeckeln"
+  ],
+  "info": "Ein anderer klaut Würste und einer schleckt Löffel ab.",
+  "source": "https://en.wikipedia.org/wiki/Yule_Lads"
+ },
+ {
+  "q": "In Katalonien steht in der Weihnachtskrippe oft auch einer, der gerade ___.",
+  "answer": "sein Geschäft macht",
+  "alts": [
+   "kackt",
+   "aufs wc geht",
+   "auf dem wc sitzt",
+   "scheisst",
+   "kacken muss",
+   "muss",
+   "sein geschaeft verrichtet",
+   "aufs klo geht",
+   "auf dem klo ist"
+  ],
+  "decoys": [
+   "die Kuh melkt",
+   "ein Selfie macht",
+   "einschläft"
+  ],
+  "info": "Der «Caganer» soll Glück fürs neue Jahr bringen.",
+  "source": "https://en.wikipedia.org/wiki/Caganer"
+ },
+ {
+  "q": "Die Stadt Christchurch in Neuseeland bezahlte jahrelang einen offiziellen ___.",
+  "answer": "Zauberer",
+  "alts": [
+   "magier",
+   "hexer",
+   "stadtzauberer"
+  ],
+  "decoys": [
+   "Drachen",
+   "Schlafwandler",
+   "Witzeerzähler"
+  ],
+  "info": "Er trug einen spitzen Hut und machte auch Regentänze.",
+  "source": "https://en.wikipedia.org/wiki/Wizard_of_New_Zealand"
+ },
+ {
+  "q": "Auf der japanischen Insel Okunoshima leben Hunderte zahme ___.",
+  "answer": "Kaninchen",
+  "alts": [
+   "hasen",
+   "haesli",
+   "chueneli",
+   "hase"
+  ],
+  "decoys": [
+   "Pinguine",
+   "Enten",
+   "Meerschweinchen"
+  ],
+  "info": "Besucher werden regelrecht umzingelt.",
+  "source": "https://en.wikipedia.org/wiki/Ōkunoshima"
+ },
+ {
+  "q": "An einem Strand auf den Bahamas schwimmen im Meer wilde ___.",
+  "answer": "Schweine",
+  "alts": [
+   "schwein",
+   "saeuli",
+   "sauen",
+   "saeue",
+   "ferkel"
+  ],
+  "decoys": [
+   "Ziegen",
+   "Kühe",
+   "Hühner"
+  ],
+  "info": "Der Ort heisst darum Pig Beach.",
+  "source": "https://en.wikipedia.org/wiki/Pig_Beach"
+ },
+ {
+  "q": "In Marokko klettern gern auf die Arganbäume: ___.",
+  "answer": "Ziegen",
+  "alts": [
+   "geissen",
+   "ziege",
+   "geiss"
+  ],
+  "decoys": [
+   "Kamele",
+   "Schulkinder",
+   "Hunde"
+  ],
+  "info": "Sie lieben die Früchte und klettern bis hoch in die Äste.",
+  "source": "https://en.wikipedia.org/wiki/Argania"
+ },
+ {
+  "q": "Im Tower von London müssen immer mindestens sechs wohnen, sonst geht laut Legende das Königreich unter: ___.",
+  "answer": "Raben",
+  "alts": [
+   "rabe",
+   "kraehen",
+   "kolkraben"
+  ],
+  "decoys": [
+   "Dackel",
+   "Geister",
+   "Köche"
+  ],
+  "info": "Eine Person im Tower ist nur für die Raben da.",
+  "source": "https://en.wikipedia.org/wiki/Ravens_of_the_Tower_of_London"
+ },
+ {
+  "q": "Die Wasserglace am Stängel erfand 1905 aus Versehen ___.",
+  "answer": "ein Kind",
+  "alts": [
+   "kind",
+   "ein bub",
+   "bub",
+   "junge",
+   "ein junge",
+   "elfjaehriger",
+   "ein elfjaehriger",
+   "ein elfjaehriger bub",
+   "ein schulkind",
+   "ein kleiner bub"
+  ],
+  "decoys": [
+   "ein Samichlaus",
+   "ein Zahnarzt",
+   "ein Pfarrer"
+  ],
+  "info": "Der Elfjährige liess seinen Sirup über Nacht draussen stehen.",
+  "source": "https://en.wikipedia.org/wiki/Popsicle_(brand)"
+ },
+ {
+  "q": "Die erste Maschine für luftige Zuckerwatte erfand 1897 ausgerechnet ___.",
+  "answer": "ein Zahnarzt",
+  "alts": [
+   "zahnarzt",
+   "ein dentist",
+   "dentist"
+  ],
+  "decoys": [
+   "ein Coiffeur",
+   "ein Schafhirt",
+   "ein Matratzenmacher"
+  ],
+  "info": "Ein Zuckerbäcker half ihm. Süss für beide Berufe!",
+  "source": "https://en.wikipedia.org/wiki/Cotton_candy"
+ },
+ {
+  "q": "Schuhe mit hohen Absätzen trugen in Europa zuerst ___.",
+  "answer": "Männer",
+  "alts": [
+   "maenner",
+   "der adel",
+   "adlige maenner",
+   "koenige",
+   "soldaten",
+   "reiter",
+   "herren"
+  ],
+  "decoys": [
+   "Nonnen",
+   "Bergführer",
+   "Zwerge"
+  ],
+  "info": "Vorbild waren persische Reiter, die so besser im Steigbügel standen.",
+  "source": "https://en.wikipedia.org/wiki/High-heeled_shoe"
+ },
+ {
+  "q": "Die Funktechnik Bluetooth ist benannt nach ___.",
+  "answer": "einem Wikingerkönig",
+  "alts": [
+   "koenig",
+   "einem koenig",
+   "wikinger",
+   "einem wikinger",
+   "harald blauzahn",
+   "koenig blauzahn",
+   "koenig harald",
+   "blauzahn",
+   "daenischer koenig",
+   "einem daenischen koenig"
+  ],
+  "decoys": [
+   "einem blauen Wal",
+   "einem Zahnarzt",
+   "einem Schlumpf"
+  ],
+  "info": "Harald Blauzahn einte Dänemark, so wie Bluetooth die Geräte.",
+  "source": "https://en.wikipedia.org/wiki/Bluetooth"
+ },
+ {
+  "q": "In Italien heisst das Zeichen @ übersetzt ___.",
+  "answer": "Schnecke",
+  "alts": [
+   "schnaegg",
+   "schneck",
+   "schneckli",
+   "chiocciola"
+  ],
+  "decoys": [
+   "Brezel",
+   "Spaghetti",
+   "Ohrläppchen"
+  ],
+  "info": "In den Niederlanden sagt man «Affenschwänzchen».",
+  "source": "https://en.wikipedia.org/wiki/At_sign"
+ },
+ {
+  "q": "In der Stadt Lopburi in Thailand gibt es jedes Jahr ein riesiges Festbuffet für ___.",
+  "answer": "Affen",
+  "alts": [
+   "affe",
+   "die affen",
+   "wilde affen",
+   "makaken"
+  ],
+  "decoys": [
+   "Elefanten",
+   "Schwiegermütter",
+   "Geister"
+  ],
+  "info": "Sie bekommen Berge von Früchten, schön angerichtet.",
+  "source": "https://en.wikipedia.org/wiki/Lopburi"
+ },
+ {
+  "q": "In einem englischen Pub erfanden Gäste in den 1970ern einen neuen Sport: Ringen mit ___.",
+  "answer": "den Zehen",
+  "alts": [
+   "zehen",
+   "fuessen",
+   "den fuessen",
+   "dem grossen zeh",
+   "zeh",
+   "den grossen zehen"
+  ],
+  "decoys": [
+   "Regenschirmen",
+   "den Ohren",
+   "nassen Socken"
+  ],
+  "info": "Es gibt sogar eine Weltmeisterschaft. Schuhe sind verboten.",
+  "source": "https://en.wikipedia.org/wiki/Toe_wrestling"
+ },
+ {
+  "q": "Im englischen Dorf Willaston gibt es seit 1980 eine Weltmeisterschaft im Hervorlocken von ___.",
+  "answer": "Regenwürmern",
+  "alts": [
+   "wuermern",
+   "wuermer",
+   "regenwuermer",
+   "wurm"
+  ],
+  "decoys": [
+   "Katzen",
+   "Maulwürfen",
+   "Schnecken"
+  ],
+  "info": "Die Leute rütteln dafür mit Gabeln im Boden.",
+  "source": "https://en.wikipedia.org/wiki/Worm_charming"
+ },
+ {
+  "q": "2013 zeigte das norwegische Fernsehen acht Stunden lang live ___.",
+  "answer": "ein Kaminfeuer",
+  "alts": [
+   "feuer",
+   "kaminfeuer",
+   "ein feuer",
+   "ein cheminee",
+   "cheminee",
+   "cheminéefeuer",
+   "brennendes holz",
+   "brennholz",
+   "ein cheminéefeuer"
+  ],
+  "decoys": [
+   "eine schlafende Kuh",
+   "einen leeren Parkplatz",
+   "eine Pfanne Suppe"
+  ],
+  "info": "Viele beschwerten sich, das Holz sei falsch gestapelt.",
+  "source": "https://en.wikipedia.org/wiki/Slow_television"
+ },
+ {
+  "q": "Kanada und Dänemark stritten jahrelang um eine Insel. Die Soldaten hinterliessen einander jeweils ___.",
+  "answer": "eine Flasche Schnaps",
+  "alts": [
+   "schnaps",
+   "whisky",
+   "eine flasche whisky",
+   "alkohol",
+   "whiskey",
+   "flaschen schnaps",
+   "eine flasche",
+   "eine schnapsflasche"
+  ],
+  "decoys": [
+   "böse Gedichte",
+   "einen Schneemann",
+   "alte Unterhosen"
+  ],
+  "info": "2022 teilten sie die Insel friedlich auf.",
+  "source": "https://en.wikipedia.org/wiki/Hans_Island"
+ },
+ {
+  "q": "Bei Kamelrennen in Katar sitzen als Reiter auf den Kamelen kleine ___.",
+  "answer": "Roboter",
+  "alts": [
+   "robotor",
+   "roboterli"
+  ],
+  "decoys": [
+   "Affen",
+   "Schaufensterpuppen",
+   "Teddybären"
+  ],
+  "info": "Der Besitzer fährt im Auto nebenher und steuert mit.",
+  "source": "https://en.wikipedia.org/wiki/Camel_racing"
+ },
+ {
+  "q": "Delfine rufen einander mit ___.",
+  "answer": "ihrem Namen",
+  "alts": [
+   "namen",
+   "dem namen",
+   "eigenen namen",
+   "vornamen",
+   "einem namen"
+  ],
+  "decoys": [
+   "Klopfzeichen",
+   "Schluckauf",
+   "Schwanzklatschen"
+  ],
+  "info": "Jeder hat seinen eigenen Pfiff, und die anderen machen ihn nach.",
+  "source": "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin"
+ },
+ {
+  "q": "Der Kolibri ist der einzige Vogel, der richtig gut ___.",
+  "answer": "rückwärts fliegen kann",
+  "alts": [
+   "rueckwaerts fliegt",
+   "rueckwaerts fliegen",
+   "rueckwaerts"
+  ],
+  "decoys": [
+   "pfeifen kann",
+   "tauchen kann",
+   "auf dem Rücken schlafen kann"
+  ],
+  "info": "Dabei schlägt er Dutzende Male pro Sekunde mit den Flügeln.",
+  "source": "https://en.wikipedia.org/wiki/Hummingbird"
+ },
+ {
+  "q": "Einige Schildkröten können unter Wasser atmen durch ___.",
+  "answer": "den Po",
+  "alts": [
+   "hintern",
+   "den hintern",
+   "after",
+   "popo",
+   "den popo",
+   "fuedli",
+   "das fuedli",
+   "arsch",
+   "fudi",
+   "den after",
+   "po"
+  ],
+  "decoys": [
+   "die Ohren",
+   "den Panzer",
+   "einen Schilfhalm"
+  ],
+  "info": "So hält es die Fitzroy-Schildkröte bis zu drei Wochen unten aus.",
+  "source": "https://en.wikipedia.org/wiki/Fitzroy_River_turtle"
+ },
+ {
+  "q": "In Solothurn hängt an einer Hauswand eine Uhr. Ihr Zifferblatt hat nur ___.",
+  "answer": "elf Stunden",
+  "alts": [
+   "11",
+   "11 stunden",
+   "elf",
+   "stunden bis elf"
+  ],
+  "decoys": [
+   "gerade Zahlen",
+   "die Znünizeit",
+   "halbe Stunden"
+  ],
+  "info": "Elf ist die Lieblingszahl der Stadt. Es gibt dort auch elf alte Brunnen.",
+  "source": "https://www.solothurn-city.ch/en/attractions/11i-clock-05a09f55fe"
+ },
+ {
+  "q": "Heringe verständigen sich in der Nacht vermutlich mit ___.",
+  "answer": "Fürzen",
+  "alts": [
+   "furzen",
+   "pupsen",
+   "fuerze",
+   "furz",
+   "pupse",
+   "blaehungen",
+   "pups",
+   "winden"
+  ],
+  "decoys": [
+   "Blinzeln",
+   "Zähneklappern",
+   "Morsezeichen"
+  ],
+  "info": "Für die Entdeckung gab es 2004 den Ig-Nobelpreis.",
+  "source": "https://www.nature.com/news/2004/040927/full/news040927-19.html"
+ }
+]

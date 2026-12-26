@@ -1,0 +1,10 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "tasks": {
+    "dev": { "cache": false, "persistent": true },
+    "build": { "outputs": ["dist/**", ".next/**", "!.next/cache/**"] },
+    "test": { "outputs": [] },
+    "@stube/tv#build": { "cache": false, "env": ["GODOT"] },
+    "@stube/tv#test": { "dependsOn": ["build"], "cache": false, "env": ["GODOT"] }
+  }
+}

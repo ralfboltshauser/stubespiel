@@ -1,0 +1,12 @@
+import { NextRequest, NextResponse } from 'next/server'
+import { language, joinUrl } from './config'
+export function proxy(request: NextRequest) {
+  const url = request.nextUrl
+  const browser = request.headers.get('accept-language')?.split(',').map(s => language(s.trim().split(';')[0])).find(Boolean)
+  const lang = language(url.searchParams.get('lang')) || language(request.cookies.get('stube.lang')?.value) || browser || 'de'
+  const room = joinUrl(lang, url.searchParams.get('r') ?? '')
+  const response = NextResponse.redirect(room || new URL('/' + lang, url))
+  response.headers.set('Cache-Control', 'private, no-store')
+  return response
+}
+export const config = { matcher: ['/', '/landing'] }

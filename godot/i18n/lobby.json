@@ -1,0 +1,13 @@
+{
+  "Das Los entscheidet …": ["Picking a game …", "Tirage au sort …", "Sorteggio in corso …", "Sorteando el juego …"],
+  "Ohne Internet": ["No internet", "Pas d’Internet", "Senza Internet", "Sin internet"],
+  "Verbindung klappt noch nicht, neuer Versuch …": ["Couldn’t connect. Trying again …", "Connexion impossible. Nouvel essai …", "Connessione fallita. Riprovo …", "Sin conexión. Reintentando …"],
+  "Verbindung wird aufgebaut …": ["Connecting …", "Connexion en cours …", "Connessione in corso …", "Conectando …"],
+  "Scanne den Code mit der Handy-Kamera": ["Scan the code with your phone’s camera", "Scanne le code avec ton téléphone", "Inquadra il codice con il telefono", "Escanea el código con tu móvil"],
+  "%s wählt am Handy das Spiel": ["%s is picking a game on their phone", "%s choisit le jeu sur son téléphone", "%s sceglie il gioco sul telefono", "%s elige el juego en su móvil"],
+  "Ton": ["Sound", "Son", "Audio", "Sonido"],
+  "Musik": ["Music", "Musique", "Musica", "Música"],
+  "Effekte": ["Effects", "Effets", "Effetti", "Efectos"],
+  "aus": ["off", "muet", "muto", "mudo"],
+  "Pfeiltasten: wählen und ändern   ·   M: Musik aus   ·   S: schliessen": ["Arrows: select and adjust   ·   M: mute music   ·   S: close", "Flèches : choisir et régler   ·   M : couper la musique   ·   S : fermer", "Frecce: scegli e regola   ·   M: disattiva la musica   ·   S: chiudi", "Flechas: elegir y ajustar   ·   M: silenciar música   ·   S: cerrar"]
+}

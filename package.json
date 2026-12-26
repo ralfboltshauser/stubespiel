@@ -1,0 +1,28 @@
+{
+  "name": "stubespiel",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "npm@11.6.2",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "workspaces": [
+    "controller",
+    "web",
+    "godot"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --filter=@stube/web --filter=stubespiel-controller",
+    "tv": "npm run dev -w @stube/tv",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "check": "turbo run test build",
+    "package:mac": "bash scripts/package-mac.sh",
+    "deploy": "node scripts/deploy.mjs",
+    "release": "bash scripts/release.sh",
+    "version:game": "node scripts/version.mjs"
+  },
+  "devDependencies": {
+    "turbo": "2.11.17"
+  }
+}

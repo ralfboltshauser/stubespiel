@@ -1,0 +1,7 @@
+{
+  "framework": "vite",
+  "regions": ["fra1"],
+  "redirects": [
+    { "source": "/landing", "destination": "https://stubespiel.ralfboltshauser.com", "permanent": false }
+  ]
+}

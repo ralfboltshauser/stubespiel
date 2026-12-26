@@ -1,0 +1,29 @@
+name: Check Stubespiel
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check -- --filter=@stube/web --filter=stubespiel-controller
+      - run: python3 tests/catalogs.py
+      - run: python3 scripts/site-data.py && git diff --exit-code web
+  tv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: chickensoft-games/setup-godot@669df51f7f4c210f0b1d58fde5dd0a1b0f031c63
+        with:
+          version: 4.6.2
+          path: godot-engine
+          use-dotnet: false
+          include-templates: false
+      - run: GODOT=godot bash scripts/godot.sh import
+      - run: GODOT=godot bash scripts/godot.sh test

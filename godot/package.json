@@ -1,0 +1,9 @@
+{
+  "name": "@stube/tv",
+  "private": true,
+  "scripts": {
+    "dev": "cd .. && ./Stubespiel.command",
+    "build": "cd .. && bash scripts/godot.sh import",
+    "test": "cd .. && bash scripts/godot.sh test"
+  }
+}

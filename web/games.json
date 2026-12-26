@@ -1,0 +1,407 @@
+[
+  {
+    "id": "wer_isch_s",
+    "kind": "party",
+    "min": 3,
+    "title": [
+      "Wer isch's?",
+      "Who Was It?",
+      "C’était qui ?",
+      "Chi è stato?",
+      "¿Quién fue?"
+    ],
+    "desc": [
+      "Alle schreiben, ihr ratet wer's war",
+      "Guess who wrote each answer",
+      "Devinez qui a écrit quoi",
+      "Indovinate chi ha scritto cosa",
+      "Adivinad quién escribió cada respuesta"
+    ]
+  },
+  {
+    "id": "herdentrieb",
+    "kind": "party",
+    "min": 3,
+    "title": [
+      "Herdentrieb",
+      "Herd Instinct",
+      "Esprit de troupeau",
+      "Istinto di gregge",
+      "Instinto de rebaño"
+    ],
+    "desc": [
+      "Denk wie die Mehrheit",
+      "Think like the crowd",
+      "Pense comme les autres",
+      "Pensa come gli altri",
+      "Piensa como la mayoría"
+    ]
+  },
+  {
+    "id": "kritzelpost",
+    "kind": "party",
+    "min": 3,
+    "title": [
+      "Kritzelpost",
+      "Doodle Chain",
+      "Dessins en chaîne",
+      "Disegni a catena",
+      "Dibujos en cadena"
+    ],
+    "desc": [
+      "Zeichnen, raten, staunen",
+      "Draw, guess, and see what happens",
+      "Dessine, devine et laisse-toi surprendre",
+      "Disegna, indovina e lasciati stupire",
+      "Dibuja, adivina y sorpréndete"
+    ]
+  },
+  {
+    "id": "eisstock",
+    "kind": "sport",
+    "min": 1,
+    "title": [
+      "Eisstock",
+      "Ice Stock",
+      "Eisstock",
+      "Eisstock",
+      "Eisstock"
+    ],
+    "desc": [
+      "Schwing dein Handy, triff das Haus",
+      "Swing your phone and aim for the rings",
+      "Balance ton téléphone et vise la cible",
+      "Oscilla il telefono e mira al bersaglio",
+      "Balancea el móvil y apunta a la diana"
+    ],
+    "photo": true
+  },
+  {
+    "id": "schlitteln",
+    "kind": "sport",
+    "min": 1,
+    "title": [
+      "Schlitteln",
+      "Sled Race",
+      "Course de luge",
+      "Gara di slitte",
+      "Carrera de trineos"
+    ],
+    "desc": [
+      "Den Berg hinunter, schubsen erlaubt!",
+      "Race downhill. Bumping allowed!",
+      "Dévale la pente. On peut pousser !",
+      "Giù per la pista. Spinte ammesse!",
+      "¡Cuesta abajo y con empujones!"
+    ],
+    "photo": true
+  },
+  {
+    "id": "skispringen",
+    "kind": "sport",
+    "min": 1,
+    "title": [
+      "Skispringen",
+      "Ski Jump",
+      "Saut à ski",
+      "Salto con gli sci",
+      "Salto de esquí"
+    ],
+    "desc": [
+      "Abspringen, fliegen, sauber landen",
+      "Take off, soar and stick the landing",
+      "Saute, vole et réussis ton atterrissage",
+      "Salta, vola e atterra con stile",
+      "Salta, vuela y aterriza con estilo"
+    ]
+  },
+  {
+    "id": "chilbi",
+    "kind": "sport",
+    "min": 1,
+    "title": [
+      "Chilbi",
+      "Tin Can Toss",
+      "Chamboule-tout",
+      "Tiro ai barattoli",
+      "Tiro a las latas"
+    ],
+    "desc": [
+      "Wirf mit dem Handy die Büchsen um",
+      "Use your phone to knock down the cans",
+      "Fais tomber les boîtes avec ton téléphone",
+      "Abbatti i barattoli con il telefono",
+      "Derriba las latas con el móvil"
+    ]
+  },
+  {
+    "id": "eisfischen",
+    "kind": "sport",
+    "min": 1,
+    "title": [
+      "Eisfischen",
+      "Ice Fishing",
+      "Pêche sur glace",
+      "Pesca sul ghiaccio",
+      "Pesca en hielo"
+    ],
+    "desc": [
+      "Warte auf den Grossen, dann zack!",
+      "Wait for the big one, then pull!",
+      "Attends le gros poisson, puis tire !",
+      "Aspetta il pesce grosso, poi tira!",
+      "¡Espera al pez gordo y tira!"
+    ]
+  },
+  {
+    "id": "hoeher_tiefer",
+    "kind": "party",
+    "min": 2,
+    "title": [
+      "Höher oder tiefer",
+      "Higher or Lower",
+      "Plus ou moins",
+      "Più o meno",
+      "Más o menos"
+    ],
+    "desc": [
+      "Mehr oder weniger? Schnell tippen lohnt sich",
+      "More or less? Tap fast for extra points",
+      "Plus ou moins ? Réponds vite pour marquer plus",
+      "Più o meno? Rispondi in fretta per più punti",
+      "¿Más o menos? Responde rápido y suma puntos"
+    ],
+    "photo": true
+  },
+  {
+    "id": "bluff",
+    "kind": "party",
+    "min": 3,
+    "title": [
+      "Bluff",
+      "Bluff",
+      "Bluff",
+      "Bluff",
+      "Farol"
+    ],
+    "desc": [
+      "Erfinde Antworten, finde die Wahrheit",
+      "Make up answers and spot the truth",
+      "Invente des réponses et trouve la vérité",
+      "Inventa risposte e scopri la verità",
+      "Inventa respuestas y descubre la verdad"
+    ]
+  },
+  {
+    "id": "schwindler",
+    "kind": "party",
+    "min": 3,
+    "title": [
+      "Schwindler",
+      "The Impostor",
+      "L’imposteur",
+      "L’impostore",
+      "El impostor"
+    ],
+    "desc": [
+      "Eine Person kennt die Aufgabe nicht. Wer?",
+      "One person missed the instructions. Who?",
+      "Qui ne connaît pas la consigne ?",
+      "Chi non sa cosa fare?",
+      "¿Quién no sabe qué hay que hacer?"
+    ]
+  },
+  {
+    "id": "schoggi",
+    "kind": "sport",
+    "min": 2,
+    "title": [
+      "Heissi Schoggi",
+      "Hot Chocolate",
+      "Chocolat chaud",
+      "Cioccolata calda",
+      "Chocolate caliente"
+    ],
+    "desc": [
+      "Dein Handy ist eine volle Tasse. Nichts verschütten!",
+      "Your phone is a full mug. Don’t spill it!",
+      "Ton téléphone est une tasse pleine. Ne renverse rien !",
+      "Il telefono è una tazza piena. Non rovesciarla!",
+      "Tu móvil es una taza llena. ¡Que no se derrame!"
+    ],
+    "photo": true
+  },
+  {
+    "id": "rueckwaerts",
+    "kind": "party",
+    "min": 3,
+    "title": [
+      "Rückwärts-Jodler",
+      "Backwards Yodel",
+      "Yodel à l’envers",
+      "Jodel al contrario",
+      "Canto al revés"
+    ],
+    "desc": [
+      "Sing rückwärts, die anderen raten das Lied",
+      "Sing backwards and let the others guess the tune",
+      "Chante à l’envers, les autres devinent la chanson",
+      "Canta al contrario, gli altri indovinano la canzone",
+      "Canta al revés y los demás adivinan la canción"
+    ]
+  },
+  {
+    "id": "schollenkampf",
+    "kind": "sport",
+    "min": 2,
+    "title": [
+      "Schollenkampf",
+      "Ice Floe Frenzy",
+      "Bataille sur glace",
+      "Sfida sul ghiaccio",
+      "Duelo en el hielo"
+    ],
+    "desc": [
+      "Schubs die anderen ins kalte Wasser",
+      "Bump the others into the icy water",
+      "Pousse les autres dans l’eau glacée",
+      "Spingi gli altri nell’acqua gelida",
+      "Empuja a los demás al agua helada"
+    ]
+  },
+  {
+    "id": "gratwanderung",
+    "kind": "sport",
+    "min": 1,
+    "title": [
+      "Gratwanderung",
+      "On Thin Ice",
+      "Sur le fil",
+      "Sul filo del ghiaccio",
+      "Sobre hielo fino"
+    ],
+    "desc": [
+      "Auf einer Kufe durch eisige Kurven",
+      "Take icy turns on one skate",
+      "Négocie les virages sur un patin",
+      "Affronta le curve su un pattino",
+      "Toma las curvas en un solo patín"
+    ],
+    "photo": true
+  },
+  {
+    "id": "samichlaus",
+    "kind": "sport",
+    "min": 1,
+    "title": [
+      "Pssst, Samichlaus!",
+      "Shhh, Santa!",
+      "Chut, père Noël !",
+      "Ssst, Babbo Natale!",
+      "¡Chist, Papá Noel!"
+    ],
+    "desc": [
+      "Schleich zu den Säcken. Er darf dich nicht sehen",
+      "Sneak up to the sacks without being seen",
+      "Rejoins les sacs sans te faire voir",
+      "Raggiungi i sacchi senza farti vedere",
+      "Llega a los sacos sin que te vea"
+    ]
+  },
+  {
+    "id": "wackelfloss",
+    "kind": "sport",
+    "min": 2,
+    "title": [
+      "Wackelfloss",
+      "Wobbly Raft",
+      "Radeau bancal",
+      "Zattera traballante",
+      "Balsa tambaleante"
+    ],
+    "desc": [
+      "Halte die Kuh auf dem Floss im Gleichgewicht",
+      "Balance the cow on the raft",
+      "Garde la vache en équilibre sur le radeau",
+      "Tieni la mucca in equilibrio sulla zattera",
+      "Mantén la vaca en equilibrio en la balsa"
+    ]
+  },
+  {
+    "id": "murmeli",
+    "kind": "sport",
+    "min": 2,
+    "title": [
+      "Murmeli-Alarm",
+      "Marmot Mayhem",
+      "Alerte aux marmottes",
+      "Allarme marmotte",
+      "Alerta marmota"
+    ],
+    "desc": [
+      "Einer hat den Hammer, alle anderen den Hunger",
+      "One has a mallet. Everyone else is hungry",
+      "Un seul maillet, plein de ventres vides",
+      "Uno ha il martello, gli altri hanno fame",
+      "Uno tiene el mazo y los demás tienen hambre"
+    ]
+  },
+  {
+    "id": "tschutte",
+    "kind": "sport",
+    "min": 2,
+    "title": [
+      "Schneetschutte",
+      "Snow Soccer",
+      "Foot sur neige",
+      "Calcio sulla neve",
+      "Fútbol en la nieve"
+    ],
+    "desc": [
+      "Zwei Teams, eine riesige Schneekugel",
+      "Two teams, one giant snowball",
+      "Deux équipes, une boule de neige géante",
+      "Due squadre, una palla di neve gigante",
+      "Dos equipos y una bola de nieve gigante"
+    ],
+    "photo": true
+  },
+  {
+    "id": "schneeballschlacht",
+    "kind": "sport",
+    "min": 2,
+    "title": [
+      "Schneeballschlacht",
+      "Snowball Fight",
+      "Bataille de neige",
+      "Battaglia di neve",
+      "Guerra de nieve"
+    ],
+    "desc": [
+      "Zwei Teams, zwei Schneeburgen, viel Schnee",
+      "Two teams, two forts, lots of snow",
+      "Deux équipes, deux forts et plein de neige",
+      "Due squadre, due fortini e tanta neve",
+      "Dos equipos, dos fuertes y mucha nieve"
+    ]
+  },
+  {
+    "id": "spaltpilz",
+    "kind": "party",
+    "min": 3,
+    "title": [
+      "Spaltpilz",
+      "House Divided",
+      "Avis partagés",
+      "Opinioni divise",
+      "Opiniones divididas"
+    ],
+    "desc": [
+      "Wähl den Haken, der die Runde spaltet",
+      "Pick the catch that splits the vote",
+      "Choisis le piège qui divise le groupe",
+      "Scegli la condizione che divide il gruppo",
+      "Elige la condición que divida al grupo"
+    ]
+  }
+]

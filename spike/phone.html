@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><title>spike phone</title>
+<body><pre id="log"></pre><input id="txt"><button id="go">send</button>
+<script>
+const log = (...a) => { document.getElementById('log').textContent += a.join(' ') + '\n'; console.log(...a); };
+const code = new URLSearchParams(location.search).get('r');
+const me = 'phone-' + Math.random().toString(36).slice(2, 10);
+const host = 'stubespiel-' + code.toLowerCase();
+const ws = new WebSocket(`wss://0.peerjs.com:443/peerjs?key=peerjs&id=${me}&token=${Math.random().toString(36).slice(2)}&version=1.5.5`);
+const pc = new RTCPeerConnection({ iceServers: [{ urls: 'stun:stun.l.google.com:19302' }] });
+const game = pc.createDataChannel('game', { negotiated: true, id: 1 });
+const fast = pc.createDataChannel('fast', { negotiated: true, id: 2, ordered: false, maxRetransmits: 0 });
+let view = null;
+pc.onicecandidate = (e) => e.candidate && ws.send(JSON.stringify({ type: 'CANDIDATE', dst: host, payload: { candidate: e.candidate.toJSON(), type: 'data', connectionId: 'dc_stube' } }));
+pc.onconnectionstatechange = () => log('pc', pc.connectionState);
+game.onopen = () => { log('game open'); game.send(JSON.stringify({ t: 'hello', pid: me + '-pid', name: 'Testphone', avatar: '🎄' })); };
+game.onmessage = (e) => { const m = JSON.parse(e.data); log('<-', e.data); if (m.t === 'view') view = m.view; };
+document.getElementById('go').onclick = () => { game.send(JSON.stringify({ t: 'input', v: view?.v, value: document.getElementById('txt').value })); fast.send(JSON.stringify({ t: 'motion', ax: 1.5 })); };
+ws.onmessage = async (e) => {
+  const m = JSON.parse(e.data); log('sig', m.type);
+  if (m.type === 'OPEN') { const o = await pc.createOffer(); await pc.setLocalDescription(o); ws.send(JSON.stringify({ type: 'OFFER', dst: host, payload: { sdp: { type: o.type, sdp: o.sdp }, type: 'data', connectionId: 'dc_stube', label: 'dc_stube', reliable: true, serialization: 'raw', browser: 'chrome' } })); }
+  if (m.type === 'ANSWER') await pc.setRemoteDescription(m.payload.sdp);
+  if (m.type === 'CANDIDATE') await pc.addIceCandidate(m.payload.candidate);
+};
+setInterval(() => ws.readyState === 1 && ws.send('{"type":"HEARTBEAT"}'), 5000);
+</script>

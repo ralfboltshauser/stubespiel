@@ -1,0 +1,122 @@
+[
+ {
+  "q": "Lauft einmal rund um den Tisch",
+  "sit": "Hebt beide Füsse vom Boden",
+  "move": true
+ },
+ {
+  "q": "Dreht euch langsam im Kreis",
+  "sit": "Dreht den Oberkörper hin und her",
+  "move": true
+ },
+ {
+  "q": "Steht auf einem Bein",
+  "sit": "Hebt ein Bein gestreckt hoch",
+  "move": false
+ },
+ {
+  "q": "Geht in die Hocke und wieder hoch",
+  "sit": "Steht einmal auf und setzt euch wieder",
+  "move": true
+ },
+ {
+  "q": "Tauscht mit jemandem den Platz",
+  "sit": "Rutscht einen Platz weiter",
+  "move": true
+ },
+ {
+  "q": "Gebt das Handy in die andere Hand",
+  "sit": "Gebt das Handy in die andere Hand",
+  "move": true
+ },
+ {
+  "q": "Winkt mit der freien Hand allen zu",
+  "sit": "Winkt mit der freien Hand allen zu",
+  "move": false
+ },
+ {
+  "q": "Klopft jemandem auf die Schulter",
+  "sit": "Klopft jemandem auf die Schulter",
+  "move": false
+ },
+ {
+  "q": "Lauft wie eine Ballerina auf den Zehenspitzen",
+  "sit": "Trommelt mit den Füssen",
+  "move": true
+ },
+ {
+  "q": "Lauft rückwärts, ganz vorsichtig",
+  "sit": "Lehnt euch weit nach hinten",
+  "move": true
+ },
+ {
+  "q": "Haltet das Handy über euren Kopf",
+  "sit": "Haltet das Handy über euren Kopf",
+  "move": true
+ },
+ {
+  "q": "Berührt mit der freien Hand den Boden",
+  "sit": "Berührt mit der freien Hand den Boden",
+  "move": true
+ },
+ {
+  "q": "Tanzt einen langsamen Walzer",
+  "sit": "Schunkelt miteinander",
+  "move": true
+ },
+ {
+  "q": "Lauft wie ein Pinguin",
+  "sit": "Wackelt wie ein Pinguin",
+  "move": true
+ },
+ {
+  "q": "Macht eine tiefe Verbeugung",
+  "sit": "Macht eine tiefe Verbeugung",
+  "move": true
+ },
+ {
+  "q": "Hakt euch bei jemandem ein",
+  "sit": "Hakt euch beim Nachbarn ein",
+  "move": true
+ },
+ {
+  "q": "Streckt das Handy weit von euch",
+  "sit": "Streckt das Handy weit von euch",
+  "move": true
+ },
+ {
+  "q": "Steigt über ein unsichtbares Schaf",
+  "sit": "Zieht die Knie hoch bis zur Brust",
+  "move": true
+ },
+ {
+  "q": "Balanciert auf einem unsichtbaren Seil",
+  "sit": "Lehnt euch ganz nach links und rechts",
+  "move": true
+ },
+ {
+  "q": "Setzt euch hin und steht wieder auf",
+  "sit": "Steht einmal auf und setzt euch wieder",
+  "move": true
+ },
+ {
+  "q": "Zeichnet mit der freien Hand ein Herz in die Luft",
+  "sit": "Zeichnet mit der freien Hand ein Herz in die Luft",
+  "move": false
+ },
+ {
+  "q": "Geht zur nächsten Tür und zurück",
+  "sit": "Berührt mit der freien Hand die Zehen",
+  "move": true
+ },
+ {
+  "q": "Klatscht mit jemandem ab, mit der freien Hand",
+  "sit": "Klatscht mit jemandem ab, mit der freien Hand",
+  "move": false
+ },
+ {
+  "q": "Serviert die Tasse wie ein feiner Kellner",
+  "sit": "Serviert die Tasse dem Nachbarn, ohne loszulassen",
+  "move": true
+ }
+]

@@ -1,0 +1,21 @@
+{
+  "%s braucht mindestens %d Spieler": ["%s needs at least %d players", "%s demande au moins %d joueurs", "Per %s servono almeno %d giocatori", "Para %s hacen falta al menos %d jugadores"],
+  "Dein Titel: %s %s": ["Your title: %s %s", "Ton titre : %s %s", "Il tuo titolo: %s %s", "Tu título: %s %s"],
+  "Schau auf den Fernseher!": ["Look at the TV!", "Regarde la télé !", "Guarda la TV!", "¡Mira la tele!"],
+  "Wie geht es weiter?": ["What’s next?", "Et maintenant ?", "Come proseguiamo?", "¿Y ahora qué?"],
+  "Weiterspielen": ["Keep playing", "Continuer à jouer", "Continua a giocare", "Seguir jugando"],
+  "Neuer Abend, alles auf null": ["New night, reset scores", "Nouvelle soirée, scores à zéro", "Nuova serata, azzera i punti", "Nueva partida, puntos a cero"],
+  "Punktetafel": ["Scoreboard", "Classement", "Classifica", "Marcador"],
+  "Alle fertig geschaut?": ["Ready to move on?", "On continue ?", "Andiamo avanti?", "¿Seguimos?"],
+  "Weiter zur Spielauswahl": ["Choose a game", "Choisir un jeu", "Scegli un gioco", "Elegir un juego"],
+  "Willkommen!": ["Welcome!", "Bienvenue !", "Benvenuto!", "¡Te damos la bienvenida!"],
+  "Gleich geht es weiter.": ["We’ll be back in a moment.", "On reprend dans un instant.", "Si riprende tra poco.", "Enseguida seguimos."],
+  "Spieler %d": ["Player %d", "Joueur %d", "Giocatore %d", "Jugador %d"],
+  "Letzte Runde": ["Last round", "Dernière manche", "Ultimo turno", "Última ronda"],
+  "Letzte Runde: alles zählt doppelt!": ["Last round: double points!", "Dernière manche : points doublés !", "Ultimo turno: punti doppi!", "¡Última ronda: puntos dobles!"],
+  "Los!": ["Go!", "C’est parti !", "Via!", "¡Ya!"],
+  "Schluss!": ["Time’s up!", "Terminé !", "Tempo scaduto!", "¡Se acabó!"],
+  "%d. Platz": ["Place %d", "Place nº %d", "%d° posto", "Puesto %d"],
+  "Keine Punkte": ["No points", "Aucun point", "Nessun punto", "Sin puntos"],
+  "Bei der nächsten Runde bist du dabei.": ["You’re in next round.", "Tu joueras à la prochaine manche.", "Giocherai dal prossimo turno.", "Juegas en la próxima ronda."]
+}

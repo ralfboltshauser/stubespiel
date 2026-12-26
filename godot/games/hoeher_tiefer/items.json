@@ -1,0 +1,8701 @@
+{
+ "_info": "Every value was looked up at its source on 2026-12-25: Wikipedia, Wikidata, Wikimedia Pageviews, AnAge (animals), naehrwertdaten.ch (food). Items with source \"Allgemeinwissen\" were written from general knowledge and not looked up. gap: smallest allowed ratio (kind value) or difference in years (kind year) between two items shown together.",
+ "groups": [
+  {
+   "id": "berge",
+   "emoji": "⛰️",
+   "title": "Berggipfel",
+   "question": "Wie hoch liegt der Gipfel?",
+   "up": "Höher",
+   "down": "Tiefer",
+   "unit": "Meter über Meer",
+   "gap": 1.06,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Mount Everest",
+     "value": 8849,
+     "source": "https://de.wikipedia.org/wiki/Mount_Everest"
+    },
+    {
+     "name": "Kilimandscharo",
+     "value": 5895,
+     "source": "https://de.wikipedia.org/wiki/Kilimandscharo"
+    },
+    {
+     "name": "Mont Blanc",
+     "value": 4806,
+     "source": "https://de.wikipedia.org/wiki/Mont_Blanc"
+    },
+    {
+     "name": "Dufourspitze",
+     "value": 4634,
+     "source": "https://de.wikipedia.org/wiki/Dufourspitze"
+    },
+    {
+     "name": "Matterhorn",
+     "value": 4478,
+     "source": "https://de.wikipedia.org/wiki/Matterhorn"
+    },
+    {
+     "name": "Jungfrau",
+     "value": 4158,
+     "source": "https://de.wikipedia.org/wiki/Jungfrau_(Berg)"
+    },
+    {
+     "name": "Eiger",
+     "value": 3967,
+     "source": "https://de.wikipedia.org/wiki/Eiger"
+    },
+    {
+     "name": "Fuji (Japan)",
+     "value": 3776,
+     "source": "https://de.wikipedia.org/wiki/Fuji_(Vulkan)"
+    },
+    {
+     "name": "Ätna (Sizilien)",
+     "value": 3403,
+     "source": "https://de.wikipedia.org/wiki/Ätna"
+    },
+    {
+     "name": "Titlis",
+     "value": 3238,
+     "source": "https://de.wikipedia.org/wiki/Titlis"
+    },
+    {
+     "name": "Zugspitze",
+     "value": 2962,
+     "source": "https://de.wikipedia.org/wiki/Zugspitze"
+    },
+    {
+     "name": "Säntis",
+     "value": 2502,
+     "source": "https://de.wikipedia.org/wiki/Säntis"
+    },
+    {
+     "name": "Pilatus",
+     "value": 2128,
+     "source": "https://de.wikipedia.org/wiki/Pilatus_(Bergmassiv)"
+    },
+    {
+     "name": "Rigi",
+     "value": 1797,
+     "source": "https://de.wikipedia.org/wiki/Rigi"
+    },
+    {
+     "name": "Chasseral",
+     "value": 1606,
+     "source": "https://de.wikipedia.org/wiki/Chasseral"
+    },
+    {
+     "name": "Vesuv",
+     "value": 1281,
+     "source": "https://de.wikipedia.org/wiki/Vesuv"
+    },
+    {
+     "name": "Uetliberg",
+     "value": 870,
+     "source": "https://de.wikipedia.org/wiki/Uetliberg"
+    },
+    {
+     "name": "Piz Bernina",
+     "value": 4049,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dom (Wallis)",
+     "value": 4545,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Weisshorn",
+     "value": 4506,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mönch",
+     "value": 4110,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schilthorn",
+     "value": 2970,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Grossglockner",
+     "value": 3798,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "K2",
+     "value": 8611,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Aconcagua (Argentinien)",
+     "value": 6961,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Denali (Alaska)",
+     "value": 6190,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Elbrus (Kaukasus)",
+     "value": 5642,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tafelberg (Kapstadt)",
+     "value": 1085,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zuckerhut (Rio)",
+     "value": 396,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Olymp (Griechenland)",
+     "value": 2918,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Teide (Teneriffa)",
+     "value": 3715,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Niesen",
+     "value": 2362,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Stanserhorn",
+     "value": 1898,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Napf",
+     "value": 1408,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Brienzer Rothorn",
+     "value": 2350,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Stockhorn",
+     "value": 2190,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ararat (Türkei)",
+     "value": 5137,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ben Nevis (Schottland)",
+     "value": 1345,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mauna Kea (Hawaii)",
+     "value": 4205,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "seen",
+   "emoji": "🏊",
+   "title": "Seen",
+   "question": "Wie gross ist die Wasserfläche?",
+   "up": "Grösser",
+   "down": "Kleiner",
+   "unit": "Quadratkilometer",
+   "gap": 1.08,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Genfersee",
+     "value": 581,
+     "source": "https://de.wikipedia.org/wiki/Genfersee"
+    },
+    {
+     "name": "Bodensee",
+     "value": 536,
+     "source": "https://de.wikipedia.org/wiki/Bodensee"
+    },
+    {
+     "name": "Gardasee",
+     "value": 370,
+     "source": "https://de.wikipedia.org/wiki/Gardasee"
+    },
+    {
+     "name": "Neuenburgersee",
+     "value": 218,
+     "source": "https://de.wikipedia.org/wiki/Neuenburgersee"
+    },
+    {
+     "name": "Comer See",
+     "value": 146,
+     "source": "https://de.wikipedia.org/wiki/Comer_See"
+    },
+    {
+     "name": "Vierwaldstättersee",
+     "value": 114,
+     "source": "https://de.wikipedia.org/wiki/Vierwaldstättersee"
+    },
+    {
+     "name": "Zürichsee",
+     "value": 90,
+     "source": "https://de.wikipedia.org/wiki/Zürichsee"
+    },
+    {
+     "name": "Thunersee",
+     "value": 48,
+     "source": "https://de.wikipedia.org/wiki/Thunersee"
+    },
+    {
+     "name": "Bielersee",
+     "value": 40,
+     "source": "https://de.wikipedia.org/wiki/Bielersee"
+    },
+    {
+     "name": "Brienzersee",
+     "value": 30,
+     "source": "https://de.wikipedia.org/wiki/Brienzersee"
+    },
+    {
+     "name": "Walensee",
+     "value": 24,
+     "source": "https://de.wikipedia.org/wiki/Walensee"
+    },
+    {
+     "name": "Sempachersee",
+     "value": 14.5,
+     "source": "https://de.wikipedia.org/wiki/Sempachersee"
+    },
+    {
+     "name": "Hallwilersee",
+     "value": 10.3,
+     "source": "https://de.wikipedia.org/wiki/Hallwilersee"
+    },
+    {
+     "name": "Ägerisee",
+     "value": 7.2,
+     "source": "https://de.wikipedia.org/wiki/Ägerisee"
+    },
+    {
+     "name": "Silsersee",
+     "value": 4.1,
+     "source": "https://de.wikipedia.org/wiki/Silsersee"
+    },
+    {
+     "name": "Pfäffikersee",
+     "value": 3.3,
+     "source": "https://de.wikipedia.org/wiki/Pfäffikersee"
+    },
+    {
+     "name": "Lago Maggiore",
+     "value": 213,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Luganersee",
+     "value": 49,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zugersee",
+     "value": 38,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Murtensee",
+     "value": 23,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Greifensee",
+     "value": 8.5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Baikalsee",
+     "value": 31500,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Victoriasee",
+     "value": 68800,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Oberer See (USA/Kanada)",
+     "value": 82100,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Loch Ness",
+     "value": 56,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Plattensee",
+     "value": 592,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Titicacasee",
+     "value": 8300,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sihlsee",
+     "value": 11,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Chiemsee",
+     "value": 80,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Attersee",
+     "value": 46,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Oeschinensee",
+     "value": 1.1,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sarnersee",
+     "value": 7.5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Caumasee",
+     "value": 0.1,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "fluesse",
+   "emoji": "🛶",
+   "title": "Flüsse",
+   "question": "Wie lang ist der Fluss?",
+   "up": "Länger",
+   "down": "Kürzer",
+   "unit": "Kilometer",
+   "gap": 1.1,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Nil",
+     "value": 6650,
+     "source": "https://de.wikipedia.org/wiki/Nil"
+    },
+    {
+     "name": "Mississippi",
+     "value": 3778,
+     "source": "https://de.wikipedia.org/wiki/Mississippi_River"
+    },
+    {
+     "name": "Donau",
+     "value": 2857,
+     "source": "https://de.wikipedia.org/wiki/Donau"
+    },
+    {
+     "name": "Rhein",
+     "value": 1233,
+     "source": "https://de.wikipedia.org/wiki/Rhein"
+    },
+    {
+     "name": "Loire",
+     "value": 1006,
+     "source": "https://de.wikipedia.org/wiki/Loire"
+    },
+    {
+     "name": "Rhone",
+     "value": 807,
+     "source": "https://de.wikipedia.org/wiki/Rhone"
+    },
+    {
+     "name": "Po",
+     "value": 652,
+     "source": "https://de.wikipedia.org/wiki/Po_(Fluss)"
+    },
+    {
+     "name": "Mosel",
+     "value": 544,
+     "source": "https://de.wikipedia.org/wiki/Mosel"
+    },
+    {
+     "name": "Themse",
+     "value": 346,
+     "source": "https://de.wikipedia.org/wiki/Themse"
+    },
+    {
+     "name": "Aare",
+     "value": 292,
+     "source": "https://de.wikipedia.org/wiki/Aare"
+    },
+    {
+     "name": "Ticino",
+     "value": 248,
+     "source": "https://de.wikipedia.org/wiki/Ticino_(Fluss)"
+    },
+    {
+     "name": "Reuss",
+     "value": 164,
+     "source": "https://de.wikipedia.org/wiki/Reuss_(Fluss)"
+    },
+    {
+     "name": "Thur",
+     "value": 135,
+     "source": "https://de.wikipedia.org/wiki/Thur_(Rhein)"
+    },
+    {
+     "name": "Birs",
+     "value": 75,
+     "source": "https://de.wikipedia.org/wiki/Birs"
+    },
+    {
+     "name": "Töss",
+     "value": 60,
+     "source": "https://de.wikipedia.org/wiki/Töss_(Fluss)"
+    },
+    {
+     "name": "Limmat",
+     "value": 36,
+     "source": "https://de.wikipedia.org/wiki/Limmat"
+    },
+    {
+     "name": "Seine",
+     "value": 777,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Elbe",
+     "value": 1094,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Inn",
+     "value": 517,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wolga",
+     "value": 3530,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Jangtse",
+     "value": 6300,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tiber",
+     "value": 405,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Doubs",
+     "value": 453,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Emme",
+     "value": 80,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Main",
+     "value": 527,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Neckar",
+     "value": 362,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Saane",
+     "value": 126,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tajo",
+     "value": 1007,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ebro",
+     "value": 930,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Colorado (Grand Canyon)",
+     "value": 2330,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Yukon",
+     "value": 3120,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Murray (Australien)",
+     "value": 2508,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Arno",
+     "value": 241,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "tunnel",
+   "emoji": "🚇",
+   "title": "Tunnels",
+   "question": "Wie lang ist der Tunnel?",
+   "up": "Länger",
+   "down": "Kürzer",
+   "unit": "Kilometer",
+   "gap": 1.1,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Gotthard-Basistunnel",
+     "value": 57.1,
+     "source": "https://de.wikipedia.org/wiki/Gotthard-Basistunnel"
+    },
+    {
+     "name": "Eurotunnel",
+     "value": 50.5,
+     "source": "https://de.wikipedia.org/wiki/Eurotunnel"
+    },
+    {
+     "name": "Lötschberg-Basistunnel",
+     "value": 34.6,
+     "source": "https://de.wikipedia.org/wiki/Lötschberg-Basistunnel"
+    },
+    {
+     "name": "Lærdalstunnel (Norwegen)",
+     "value": 24.5,
+     "source": "https://de.wikipedia.org/wiki/Lærdalstunnel"
+    },
+    {
+     "name": "Simplontunnel",
+     "value": 19.8,
+     "source": "https://de.wikipedia.org/wiki/Simplontunnel"
+    },
+    {
+     "name": "Gotthard-Strassentunnel",
+     "value": 16.9,
+     "source": "https://de.wikipedia.org/wiki/Gotthard-Strassentunnel"
+    },
+    {
+     "name": "Alter Gotthard-Bahntunnel",
+     "value": 15.0,
+     "source": "https://de.wikipedia.org/wiki/Gotthardtunnel"
+    },
+    {
+     "name": "Mont-Blanc-Tunnel",
+     "value": 11.6,
+     "source": "https://de.wikipedia.org/wiki/Mont-Blanc-Tunnel"
+    },
+    {
+     "name": "Seelisbergtunnel",
+     "value": 9.3,
+     "source": "https://de.wikipedia.org/wiki/Seelisbergtunnel"
+    },
+    {
+     "name": "San-Bernardino-Tunnel",
+     "value": 6.6,
+     "source": "https://de.wikipedia.org/wiki/San-Bernardino-Tunnel"
+    },
+    {
+     "name": "Albulatunnel",
+     "value": 5.9,
+     "source": "https://de.wikipedia.org/wiki/Albulatunnel"
+    },
+    {
+     "name": "Uetlibergtunnel",
+     "value": 4.4,
+     "source": "https://de.wikipedia.org/wiki/Uetlibergtunnel"
+    },
+    {
+     "name": "Belchentunnel",
+     "value": 3.2,
+     "source": "https://de.wikipedia.org/wiki/Belchentunnel"
+    },
+    {
+     "name": "Seikan-Tunnel (Japan)",
+     "value": 53.9,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Furka-Basistunnel",
+     "value": 15.4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Vereinatunnel",
+     "value": 19.1,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Arlberg-Strassentunnel",
+     "value": 14,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fréjus-Strassentunnel",
+     "value": 12.9,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hauenstein-Basistunnel",
+     "value": 8.1,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gubristtunnel",
+     "value": 3.3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ceneri-Basistunnel",
+     "value": 15.4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Alter Elbtunnel",
+     "value": 0.4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Weissensteintunnel",
+     "value": 3.7,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rickentunnel",
+     "value": 8.6,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Grosser-St.-Bernhard-Tunnel",
+     "value": 5.8,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "bauwerke",
+   "emoji": "🗼",
+   "title": "Bauwerke",
+   "question": "Wie hoch ist das Bauwerk?",
+   "up": "Höher",
+   "down": "Tiefer",
+   "unit": "Meter",
+   "gap": 1.07,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Burj Khalifa (Dubai)",
+     "value": 828,
+     "source": "https://de.wikipedia.org/wiki/Burj_Khalifa"
+    },
+    {
+     "name": "Tokyo Skytree",
+     "value": 634,
+     "source": "https://de.wikipedia.org/wiki/Tokyo_Skytree"
+    },
+    {
+     "name": "CN Tower (Toronto)",
+     "value": 553,
+     "source": "https://de.wikipedia.org/wiki/CN_Tower"
+    },
+    {
+     "name": "Fernsehturm Berlin",
+     "value": 368,
+     "source": "https://de.wikipedia.org/wiki/Berliner_Fernsehturm"
+    },
+    {
+     "name": "Eiffelturm",
+     "value": 330,
+     "source": "https://de.wikipedia.org/wiki/Eiffelturm"
+    },
+    {
+     "name": "Staumauer Grande Dixence",
+     "value": 285,
+     "source": "https://de.wikipedia.org/wiki/Lac_des_Dix"
+    },
+    {
+     "name": "Verzasca-Staumauer",
+     "value": 220,
+     "source": "https://de.wikipedia.org/wiki/Lago_di_Vogorno"
+    },
+    {
+     "name": "Roche-Turm 2 (Basel)",
+     "value": 205,
+     "source": "https://de.wikipedia.org/wiki/Basel"
+    },
+    {
+     "name": "Kölner Dom",
+     "value": 157,
+     "source": "https://de.wikipedia.org/wiki/Kölner_Dom"
+    },
+    {
+     "name": "Jet d'eau in Genf",
+     "value": 140,
+     "source": "https://de.wikipedia.org/wiki/Jet_d'eau"
+    },
+    {
+     "name": "Prime Tower (Zürich)",
+     "value": 126,
+     "source": "https://de.wikipedia.org/wiki/Prime_Tower"
+    },
+    {
+     "name": "Berner Münster",
+     "value": 101,
+     "source": "https://de.wikipedia.org/wiki/Berner_Münster"
+    },
+    {
+     "name": "Freiheitsstatue mit Sockel",
+     "value": 93,
+     "source": "https://de.wikipedia.org/wiki/Freiheitsstatue"
+    },
+    {
+     "name": "Basler Münster",
+     "value": 67,
+     "source": "https://de.wikipedia.org/wiki/Basler_Münster"
+    },
+    {
+     "name": "Schiefer Turm von Pisa",
+     "value": 56,
+     "source": "https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa"
+    },
+    {
+     "name": "Empire State Building",
+     "value": 443,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Taipei 101",
+     "value": 508,
+     "source": "https://de.wikipedia.org/wiki/Taipei_101"
+    },
+    {
+     "name": "One World Trade Center",
+     "value": 541,
+     "source": "https://de.wikipedia.org/wiki/One_World_Trade_Center"
+    },
+    {
+     "name": "Space Needle",
+     "value": 184,
+     "source": "https://de.wikipedia.org/wiki/Space_Needle"
+    },
+    {
+     "name": "Gateway Arch",
+     "value": 192,
+     "source": "https://de.wikipedia.org/wiki/Gateway_Arch"
+    },
+    {
+     "name": "Messeturm Frankfurt",
+     "value": 256,
+     "source": "https://de.wikipedia.org/wiki/Messeturm_(Frankfurt_am_Main)"
+    },
+    {
+     "name": "Ulmer Münster",
+     "value": 162,
+     "source": "https://de.wikipedia.org/wiki/Ulmer_Münster"
+    },
+    {
+     "name": "Shanghai Tower",
+     "value": 632,
+     "source": "https://de.wikipedia.org/wiki/Shanghai_Tower"
+    },
+    {
+     "name": "Petronas Towers",
+     "value": 452,
+     "source": "https://de.wikipedia.org/wiki/Petronas_Towers"
+    },
+    {
+     "name": "Christusstatue in Rio",
+     "value": 30,
+     "source": "https://de.wikipedia.org/wiki/Cristo_Redentor_(Rio_de_Janeiro)"
+    },
+    {
+     "name": "Cheops-Pyramide",
+     "value": 139,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Stephansdom Wien",
+     "value": 136,
+     "source": "https://de.wikipedia.org/wiki/Stephansdom"
+    },
+    {
+     "name": "Olympiaturm München",
+     "value": 290,
+     "source": "https://de.wikipedia.org/wiki/Olympiaturm"
+    },
+    {
+     "name": "Sagrada Família",
+     "value": 172,
+     "source": "https://de.wikipedia.org/wiki/Sagrada_Família"
+    },
+    {
+     "name": "London Eye",
+     "value": 135,
+     "source": "https://de.wikipedia.org/wiki/London_Eye"
+    },
+    {
+     "name": "Brandenburger Tor",
+     "value": 26,
+     "source": "https://de.wikipedia.org/wiki/Brandenburger_Tor"
+    },
+    {
+     "name": "Triumphbogen in Paris",
+     "value": 50,
+     "source": "https://de.wikipedia.org/wiki/Arc_de_Triomphe_de_l’Étoile"
+    },
+    {
+     "name": "Chrysler Building",
+     "value": 319,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "The Shard",
+     "value": 306,
+     "source": "https://de.wikipedia.org/wiki/The_Shard"
+    },
+    {
+     "name": "Petersdom",
+     "value": 137,
+     "source": "https://de.wikipedia.org/wiki/Petersdom"
+    },
+    {
+     "name": "Merdeka 118",
+     "value": 679,
+     "source": "https://de.wikipedia.org/wiki/Merdeka_118"
+    },
+    {
+     "name": "Big Ben",
+     "value": 96,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "einwohner",
+   "emoji": "🏘️",
+   "title": "Schweizer Städte",
+   "question": "Wie viele Leute wohnen in der Stadt?",
+   "up": "Mehr",
+   "down": "Weniger",
+   "unit": "Einwohner",
+   "gap": 1.06,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Zürich",
+     "value": 440935,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Genf",
+     "value": 211152,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Basel",
+     "value": 180097,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Lausanne",
+     "value": 145596,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Bern",
+     "value": 138562,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Winterthur",
+     "value": 120741,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Luzern",
+     "value": 86699,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "St. Gallen",
+     "value": 79487,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Lugano",
+     "value": 63691,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Biel/Bienne",
+     "value": 57462,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Bellinzona",
+     "value": 45828,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Schaffhausen",
+     "value": 39228,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Zug",
+     "value": 32160,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Rapperswil-Jona",
+     "value": 28836,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Olten",
+     "value": 19265,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Solothurn",
+     "value": 16802,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    },
+    {
+     "name": "Davos",
+     "value": 10738,
+     "source": "https://de.wikipedia.org/wiki/Liste_der_Städte_in_der_Schweiz",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "kantone",
+   "emoji": "🧀",
+   "title": "Kantone",
+   "question": "Wie gross ist die Fläche des Kantons?",
+   "up": "Grösser",
+   "down": "Kleiner",
+   "unit": "Quadratkilometer",
+   "gap": 1.07,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Graubünden",
+     "value": 7105,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Bern",
+     "value": 5939,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Wallis",
+     "value": 5225,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Waadt",
+     "value": 3212,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Tessin",
+     "value": 2812,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "St. Gallen",
+     "value": 2028,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Zürich",
+     "value": 1729,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Luzern",
+     "value": 1494,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Uri",
+     "value": 1077,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Schwyz",
+     "value": 908,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Solothurn",
+     "value": 790,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Glarus",
+     "value": 685,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Obwalden",
+     "value": 491,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Schaffhausen",
+     "value": 298,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Zug",
+     "value": 239,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Appenzell Innerrhoden",
+     "value": 172,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Basel-Stadt",
+     "value": 37,
+     "source": "https://de.wikipedia.org/wiki/Vorlage:Metadaten_Fläche_CH",
+     "year": 2025
+    },
+    {
+     "name": "Aargau",
+     "value": 1404,
+     "source": "Allgemeinwissen",
+     "year": 2025
+    },
+    {
+     "name": "Freiburg",
+     "value": 1671,
+     "source": "Allgemeinwissen",
+     "year": 2025
+    },
+    {
+     "name": "Jura",
+     "value": 839,
+     "source": "Allgemeinwissen",
+     "year": 2025
+    },
+    {
+     "name": "Neuenburg",
+     "value": 802,
+     "source": "Allgemeinwissen",
+     "year": 2025
+    },
+    {
+     "name": "Basel-Landschaft",
+     "value": 518,
+     "source": "Allgemeinwissen",
+     "year": 2025
+    },
+    {
+     "name": "Appenzell Ausserrhoden",
+     "value": 243,
+     "source": "Allgemeinwissen",
+     "year": 2025
+    },
+    {
+     "name": "Nidwalden",
+     "value": 276,
+     "source": "Allgemeinwissen",
+     "year": 2025
+    },
+    {
+     "name": "Genf",
+     "value": 282,
+     "source": "Allgemeinwissen",
+     "year": 2025
+    },
+    {
+     "name": "Thurgau",
+     "value": 992,
+     "source": "Allgemeinwissen",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "distanz",
+   "emoji": "✈️",
+   "title": "Luftlinie ab Zürich",
+   "question": "Wie weit ist es von Zürich aus?",
+   "up": "Weiter weg",
+   "down": "Näher",
+   "unit": "Kilometer",
+   "gap": 1.1,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Basel",
+     "value": 75,
+     "source": "https://de.wikipedia.org/wiki/Basel"
+    },
+    {
+     "name": "Chur",
+     "value": 95,
+     "source": "https://de.wikipedia.org/wiki/Chur"
+    },
+    {
+     "name": "Lugano",
+     "value": 155,
+     "source": "https://de.wikipedia.org/wiki/Lugano"
+    },
+    {
+     "name": "Genf",
+     "value": 224,
+     "source": "https://de.wikipedia.org/wiki/Genf"
+    },
+    {
+     "name": "Paris",
+     "value": 488,
+     "source": "https://de.wikipedia.org/wiki/Paris"
+    },
+    {
+     "name": "Wien",
+     "value": 592,
+     "source": "https://de.wikipedia.org/wiki/Wien"
+    },
+    {
+     "name": "Rom",
+     "value": 685,
+     "source": "https://de.wikipedia.org/wiki/Rom"
+    },
+    {
+     "name": "Barcelona",
+     "value": 835,
+     "source": "https://de.wikipedia.org/wiki/Barcelona"
+    },
+    {
+     "name": "Athen",
+     "value": 1617,
+     "source": "https://de.wikipedia.org/wiki/Athen"
+    },
+    {
+     "name": "Moskau",
+     "value": 2194,
+     "source": "https://de.wikipedia.org/wiki/Moskau"
+    },
+    {
+     "name": "Kairo",
+     "value": 2735,
+     "source": "https://de.wikipedia.org/wiki/Kairo"
+    },
+    {
+     "name": "Dubai",
+     "value": 4760,
+     "source": "https://de.wikipedia.org/wiki/Dubai"
+    },
+    {
+     "name": "New York",
+     "value": 6324,
+     "source": "https://de.wikipedia.org/wiki/New_York_City"
+    },
+    {
+     "name": "Bangkok",
+     "value": 9034,
+     "source": "https://de.wikipedia.org/wiki/Bangkok"
+    },
+    {
+     "name": "Honolulu (Hawaii)",
+     "value": 12257,
+     "source": "https://de.wikipedia.org/wiki/Honolulu"
+    },
+    {
+     "name": "Sydney",
+     "value": 16568,
+     "source": "https://de.wikipedia.org/wiki/Sydney"
+    },
+    {
+     "name": "Bern",
+     "value": 95,
+     "source": "https://de.wikipedia.org/wiki/Bern"
+    },
+    {
+     "name": "Mailand",
+     "value": 218,
+     "source": "https://de.wikipedia.org/wiki/Mailand"
+    },
+    {
+     "name": "München",
+     "value": 242,
+     "source": "https://de.wikipedia.org/wiki/München"
+    },
+    {
+     "name": "Berlin",
+     "value": 668,
+     "source": "https://de.wikipedia.org/wiki/Berlin"
+    },
+    {
+     "name": "Hamburg",
+     "value": 694,
+     "source": "https://de.wikipedia.org/wiki/Hamburg"
+    },
+    {
+     "name": "Amsterdam",
+     "value": 614,
+     "source": "https://de.wikipedia.org/wiki/Amsterdam"
+    },
+    {
+     "name": "London",
+     "value": 776,
+     "source": "https://de.wikipedia.org/wiki/London"
+    },
+    {
+     "name": "Madrid",
+     "value": 1247,
+     "source": "https://de.wikipedia.org/wiki/Madrid"
+    },
+    {
+     "name": "Lissabon",
+     "value": 1724,
+     "source": "https://de.wikipedia.org/wiki/Lissabon"
+    },
+    {
+     "name": "Kopenhagen",
+     "value": 964,
+     "source": "https://de.wikipedia.org/wiki/Kopenhagen"
+    },
+    {
+     "name": "Stockholm",
+     "value": 1469,
+     "source": "https://de.wikipedia.org/wiki/Stockholm"
+    },
+    {
+     "name": "Oslo",
+     "value": 1402,
+     "source": "https://de.wikipedia.org/wiki/Oslo"
+    },
+    {
+     "name": "Helsinki",
+     "value": 1774,
+     "source": "https://de.wikipedia.org/wiki/Helsinki"
+    },
+    {
+     "name": "Reykjavík",
+     "value": 2620,
+     "source": "https://de.wikipedia.org/wiki/Reykjavík"
+    },
+    {
+     "name": "Dublin",
+     "value": 1239,
+     "source": "https://de.wikipedia.org/wiki/Dublin"
+    },
+    {
+     "name": "Prag",
+     "value": 526,
+     "source": "https://de.wikipedia.org/wiki/Prag"
+    },
+    {
+     "name": "Budapest",
+     "value": 789,
+     "source": "https://de.wikipedia.org/wiki/Budapest"
+    },
+    {
+     "name": "Warschau",
+     "value": 1043,
+     "source": "https://de.wikipedia.org/wiki/Warschau"
+    },
+    {
+     "name": "Venedig",
+     "value": 362,
+     "source": "https://de.wikipedia.org/wiki/Venedig"
+    },
+    {
+     "name": "Neapel",
+     "value": 858,
+     "source": "https://de.wikipedia.org/wiki/Neapel"
+    },
+    {
+     "name": "Nizza",
+     "value": 420,
+     "source": "https://de.wikipedia.org/wiki/Nizza"
+    },
+    {
+     "name": "Palma (Mallorca)",
+     "value": 989,
+     "source": "https://de.wikipedia.org/wiki/Palma"
+    },
+    {
+     "name": "Istanbul",
+     "value": 1768,
+     "source": "https://de.wikipedia.org/wiki/Istanbul"
+    },
+    {
+     "name": "Marrakesch",
+     "value": 2243,
+     "source": "https://de.wikipedia.org/wiki/Marrakesch"
+    },
+    {
+     "name": "Tel Aviv",
+     "value": 2793,
+     "source": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa"
+    },
+    {
+     "name": "Nairobi",
+     "value": 6068,
+     "source": "https://de.wikipedia.org/wiki/Nairobi"
+    },
+    {
+     "name": "Kapstadt",
+     "value": 9094,
+     "source": "https://de.wikipedia.org/wiki/Kapstadt"
+    },
+    {
+     "name": "Delhi",
+     "value": 6151,
+     "source": "https://de.wikipedia.org/wiki/Delhi"
+    },
+    {
+     "name": "Singapur",
+     "value": 10297,
+     "source": "https://de.wikipedia.org/wiki/Singapur"
+    },
+    {
+     "name": "Tokio",
+     "value": 9583,
+     "source": "https://de.wikipedia.org/wiki/Tokio"
+    },
+    {
+     "name": "Peking",
+     "value": 7982,
+     "source": "https://de.wikipedia.org/wiki/Peking"
+    },
+    {
+     "name": "Rio de Janeiro",
+     "value": 9371,
+     "source": "https://de.wikipedia.org/wiki/Rio_de_Janeiro"
+    },
+    {
+     "name": "Buenos Aires",
+     "value": 11286,
+     "source": "https://de.wikipedia.org/wiki/Buenos_Aires"
+    },
+    {
+     "name": "Los Angeles",
+     "value": 9523,
+     "source": "https://de.wikipedia.org/wiki/Los_Angeles"
+    },
+    {
+     "name": "Toronto",
+     "value": 6480,
+     "source": "https://de.wikipedia.org/wiki/Toronto"
+    },
+    {
+     "name": "Mexiko-Stadt",
+     "value": 9690,
+     "source": "https://de.wikipedia.org/wiki/Mexiko-Stadt"
+    },
+    {
+     "name": "Havanna",
+     "value": 8204,
+     "source": "https://de.wikipedia.org/wiki/Havanna"
+    },
+    {
+     "name": "Las Vegas",
+     "value": 9171,
+     "source": "https://de.wikipedia.org/wiki/Las_Vegas"
+    },
+    {
+     "name": "Lima",
+     "value": 10663,
+     "source": "https://de.wikipedia.org/wiki/Lima"
+    },
+    {
+     "name": "Auckland",
+     "value": 18389,
+     "source": "https://de.wikipedia.org/wiki/Auckland"
+    }
+   ],
+   "note": "Luftlinie zwischen den Stadtzentren, aus den Koordinaten der Quellen berechnet"
+  },
+  {
+   "id": "tragzeit",
+   "emoji": "🍼",
+   "title": "Tragzeit",
+   "question": "Wie lange ist das Tier trächtig?",
+   "up": "Länger",
+   "down": "Kürzer",
+   "unit": "Tage",
+   "gap": 1.15,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Goldhamster",
+     "value": 16,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Hauskaninchen",
+     "value": 31,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Igel",
+     "value": 35,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Hauskatze",
+     "value": 61,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Hausschwein",
+     "value": 114,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Hausschaf",
+     "value": 150,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Schimpanse",
+     "value": 230,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Mensch",
+     "value": 266,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Hauspferd",
+     "value": 338,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Giraffe",
+     "value": 435,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Nashorn",
+     "value": 495,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Afrikanischer Elefant",
+     "value": 680,
+     "source": "https://de.wikipedia.org/wiki/Trächtigkeit"
+    },
+    {
+     "name": "Hausmaus",
+     "value": 19,
+     "source": "https://genomics.senescence.info/species/Mus_musculus"
+    },
+    {
+     "name": "Blauwal",
+     "value": 350,
+     "source": "https://genomics.senescence.info/species/Balaenoptera_musculus"
+    },
+    {
+     "name": "Meerschweinchen",
+     "value": 68,
+     "source": "https://genomics.senescence.info/species/Cavia_porcellus"
+    },
+    {
+     "name": "Löwe",
+     "value": 109,
+     "source": "https://genomics.senescence.info/species/Panthera_leo"
+    },
+    {
+     "name": "Fuchs",
+     "value": 52,
+     "source": "https://genomics.senescence.info/species/Vulpes_vulpes"
+    },
+    {
+     "name": "Steinbock",
+     "value": 169,
+     "source": "https://genomics.senescence.info/species/Capra_ibex"
+    },
+    {
+     "name": "Gorilla",
+     "value": 256,
+     "source": "https://genomics.senescence.info/species/Gorilla_gorilla"
+    },
+    {
+     "name": "Orca",
+     "value": 435,
+     "source": "https://genomics.senescence.info/species/Orcinus_orca"
+    },
+    {
+     "name": "Dromedar",
+     "value": 405,
+     "source": "https://genomics.senescence.info/species/Camelus_dromedarius"
+    },
+    {
+     "name": "Alpaka",
+     "value": 345,
+     "source": "https://genomics.senescence.info/species/Vicugna_pacos"
+    },
+    {
+     "name": "Gepard",
+     "value": 88,
+     "source": "https://genomics.senescence.info/species/Acinonyx_jubatus"
+    },
+    {
+     "name": "Kuh",
+     "value": 277,
+     "source": "https://genomics.senescence.info/species/Bos_taurus"
+    },
+    {
+     "name": "Wolf",
+     "value": 62,
+     "source": "https://genomics.senescence.info/species/Canis_lupus"
+    },
+    {
+     "name": "Koala",
+     "value": 31,
+     "source": "https://genomics.senescence.info/species/Phascolarctos_cinereus"
+    },
+    {
+     "name": "Capybara",
+     "value": 150,
+     "source": "https://genomics.senescence.info/species/Hydrochoerus_hydrochaeris"
+    }
+   ],
+   "note": "Mittlere Werte"
+  },
+  {
+   "id": "alter",
+   "emoji": "🎂",
+   "title": "Methusalem",
+   "question": "Wie alt wurde das älteste bekannte Tier?",
+   "up": "Älter",
+   "down": "Jünger",
+   "unit": "Jahre",
+   "gap": 1.12,
+   "kind": "value",
+   "note": "AnAge, höchstes belegtes Alter",
+   "items": [
+    {
+     "name": "Hund",
+     "value": 27,
+     "source": "https://genomics.senescence.info/species/Canis_familiaris"
+    },
+    {
+     "name": "Katze",
+     "value": 30,
+     "source": "https://genomics.senescence.info/species/Felis_catus"
+    },
+    {
+     "name": "Mensch",
+     "value": 122,
+     "source": "https://genomics.senescence.info/species/Homo_sapiens"
+    },
+    {
+     "name": "Hausmaus",
+     "value": 4,
+     "source": "https://genomics.senescence.info/species/Mus_musculus"
+    },
+    {
+     "name": "Asiatischer Elefant",
+     "value": 80,
+     "source": "https://genomics.senescence.info/species/Elephas_maximus"
+    },
+    {
+     "name": "Blauwal",
+     "value": 110,
+     "source": "https://genomics.senescence.info/species/Balaenoptera_musculus"
+    },
+    {
+     "name": "Grönlandwal",
+     "value": 211,
+     "source": "https://genomics.senescence.info/species/Balaena_mysticetus"
+    },
+    {
+     "name": "Pferd",
+     "value": 57,
+     "source": "https://genomics.senescence.info/species/Equus_caballus"
+    },
+    {
+     "name": "Schaf",
+     "value": 22.8,
+     "source": "https://genomics.senescence.info/species/Ovis_aries"
+    },
+    {
+     "name": "Kaninchen",
+     "value": 13,
+     "source": "https://genomics.senescence.info/species/Oryctolagus_cuniculus"
+    },
+    {
+     "name": "Goldhamster",
+     "value": 3.9,
+     "source": "https://genomics.senescence.info/species/Mesocricetus_auratus"
+    },
+    {
+     "name": "Flusspferd",
+     "value": 61,
+     "source": "https://genomics.senescence.info/species/Hippopotamus_amphibius"
+    },
+    {
+     "name": "Braunbär",
+     "value": 40,
+     "source": "https://genomics.senescence.info/species/Ursus_arctos"
+    },
+    {
+     "name": "Murmeltier",
+     "value": 17.4,
+     "source": "https://genomics.senescence.info/species/Marmota_marmota"
+    },
+    {
+     "name": "Igel",
+     "value": 11.7,
+     "source": "https://genomics.senescence.info/species/Erinaceus_europaeus"
+    },
+    {
+     "name": "Schimpanse",
+     "value": 68,
+     "source": "https://genomics.senescence.info/species/Pan_troglodytes"
+    },
+    {
+     "name": "Orca",
+     "value": 90,
+     "source": "https://genomics.senescence.info/species/Orcinus_orca"
+    },
+    {
+     "name": "Strauss",
+     "value": 50,
+     "source": "https://genomics.senescence.info/species/Struthio_camelus"
+    },
+    {
+     "name": "Uhu",
+     "value": 68,
+     "source": "https://genomics.senescence.info/species/Bubo_bubo"
+    },
+    {
+     "name": "Galápagos-Riesenschildkröte",
+     "value": 177,
+     "source": "https://genomics.senescence.info/species/Chelonoidis_nigra"
+    },
+    {
+     "name": "Grönlandhai",
+     "value": 392,
+     "source": "https://genomics.senescence.info/species/Somniosus_microcephalus"
+    },
+    {
+     "name": "Goldfisch",
+     "value": 41,
+     "source": "https://genomics.senescence.info/species/Carassius_auratus"
+    },
+    {
+     "name": "Bienenkönigin",
+     "value": 8,
+     "source": "https://genomics.senescence.info/species/Apis_mellifera"
+    },
+    {
+     "name": "Capybara",
+     "value": 15.1,
+     "source": "https://genomics.senescence.info/species/Hydrochoerus_hydrochaeris"
+    },
+    {
+     "name": "Nacktmull",
+     "value": 31,
+     "source": "https://genomics.senescence.info/species/Heterocephalus_glaber"
+    },
+    {
+     "name": "Alligator",
+     "value": 77,
+     "source": "https://genomics.senescence.info/species/Alligator_mississippiensis"
+    },
+    {
+     "name": "Rosaflamingo",
+     "value": 59,
+     "source": "https://genomics.senescence.info/species/Phoenicopterus_roseus"
+    },
+    {
+     "name": "Wellensittich",
+     "value": 21,
+     "source": "https://genomics.senescence.info/species/Melopsittacus_undulatus"
+    },
+    {
+     "name": "Feldhase",
+     "value": 10.7,
+     "source": "https://genomics.senescence.info/species/Lepus_europaeus"
+    },
+    {
+     "name": "Ratte",
+     "value": 3.8,
+     "source": "https://genomics.senescence.info/species/Rattus_norvegicus"
+    },
+    {
+     "name": "Esel",
+     "value": 47,
+     "source": "https://genomics.senescence.info/species/Equus_asinus"
+    },
+    {
+     "name": "Erdkröte",
+     "value": 40,
+     "source": "https://genomics.senescence.info/species/Bufo_bufo"
+    }
+   ]
+  },
+  {
+   "id": "gewicht",
+   "emoji": "🐘",
+   "title": "Schwergewichte",
+   "question": "Wie schwer ist das ausgewachsene Tier?",
+   "up": "Schwerer",
+   "down": "Leichter",
+   "unit": "Kilogramm",
+   "gap": 1.2,
+   "kind": "value",
+   "note": "AnAge, typisches Gewicht",
+   "items": [
+    {
+     "name": "Katze",
+     "value": 3.9,
+     "source": "https://genomics.senescence.info/species/Felis_catus"
+    },
+    {
+     "name": "Afrikanischer Elefant",
+     "value": 4800,
+     "source": "https://genomics.senescence.info/species/Loxodonta_africana"
+    },
+    {
+     "name": "Blauwal",
+     "value": 136000,
+     "source": "https://genomics.senescence.info/species/Balaenoptera_musculus"
+    },
+    {
+     "name": "Kuh",
+     "value": 750,
+     "source": "https://genomics.senescence.info/species/Bos_taurus"
+    },
+    {
+     "name": "Wildschwein",
+     "value": 130,
+     "source": "https://genomics.senescence.info/species/Sus_scrofa"
+    },
+    {
+     "name": "Ziege",
+     "value": 61,
+     "source": "https://genomics.senescence.info/species/Capra_hircus"
+    },
+    {
+     "name": "Kaninchen",
+     "value": 1.8,
+     "source": "https://genomics.senescence.info/species/Oryctolagus_cuniculus"
+    },
+    {
+     "name": "Meerschweinchen",
+     "value": 0.7,
+     "source": "https://genomics.senescence.info/species/Cavia_porcellus"
+    },
+    {
+     "name": "Giraffe",
+     "value": 800,
+     "source": "https://genomics.senescence.info/species/Giraffa_camelopardalis"
+    },
+    {
+     "name": "Flusspferd",
+     "value": 3750,
+     "source": "https://genomics.senescence.info/species/Hippopotamus_amphibius"
+    },
+    {
+     "name": "Eisbär",
+     "value": 475,
+     "source": "https://genomics.senescence.info/species/Ursus_maritimus"
+    },
+    {
+     "name": "Löwe",
+     "value": 175,
+     "source": "https://genomics.senescence.info/species/Panthera_leo"
+    },
+    {
+     "name": "Fuchs",
+     "value": 4.1,
+     "source": "https://genomics.senescence.info/species/Vulpes_vulpes"
+    },
+    {
+     "name": "Wolf",
+     "value": 26.6,
+     "source": "https://genomics.senescence.info/species/Canis_lupus"
+    },
+    {
+     "name": "Steinbock",
+     "value": 82,
+     "source": "https://genomics.senescence.info/species/Capra_ibex"
+    },
+    {
+     "name": "Gorilla",
+     "value": 140,
+     "source": "https://genomics.senescence.info/species/Gorilla_gorilla"
+    },
+    {
+     "name": "Orca",
+     "value": 3988,
+     "source": "https://genomics.senescence.info/species/Orcinus_orca"
+    },
+    {
+     "name": "Koala",
+     "value": 9.3,
+     "source": "https://genomics.senescence.info/species/Phascolarctos_cinereus"
+    },
+    {
+     "name": "Luchs",
+     "value": 23,
+     "source": "https://genomics.senescence.info/species/Lynx_lynx"
+    },
+    {
+     "name": "Rothirsch",
+     "value": 200,
+     "source": "https://genomics.senescence.info/species/Cervus_elaphus"
+    },
+    {
+     "name": "Strauss",
+     "value": 111,
+     "source": "https://genomics.senescence.info/species/Struthio_camelus"
+    },
+    {
+     "name": "Steinadler",
+     "value": 4.8,
+     "source": "https://genomics.senescence.info/species/Aquila_chrysaetos"
+    },
+    {
+     "name": "Kaiserpinguin",
+     "value": 29.5,
+     "source": "https://genomics.senescence.info/species/Aptenodytes_forsteri"
+    },
+    {
+     "name": "Weisser Hai",
+     "value": 1870,
+     "source": "https://genomics.senescence.info/species/Carcharodon_carcharias"
+    },
+    {
+     "name": "Grosser Panda",
+     "value": 118,
+     "source": "https://genomics.senescence.info/species/Ailuropoda_melanoleuca"
+    },
+    {
+     "name": "Alpaka",
+     "value": 62,
+     "source": "https://genomics.senescence.info/species/Vicugna_pacos"
+    },
+    {
+     "name": "Dachs",
+     "value": 13,
+     "source": "https://genomics.senescence.info/species/Meles_meles"
+    },
+    {
+     "name": "Höckerschwan",
+     "value": 8.3,
+     "source": "https://genomics.senescence.info/species/Cygnus_olor"
+    },
+    {
+     "name": "Faultier",
+     "value": 6.2,
+     "source": "https://genomics.senescence.info/species/Choloepus_didactylus"
+    },
+    {
+     "name": "Bison",
+     "value": 630,
+     "source": "https://genomics.senescence.info/species/Bison_bison"
+    },
+    {
+     "name": "Walross",
+     "value": 1012,
+     "source": "https://genomics.senescence.info/species/Odobenus_rosmarus"
+    },
+    {
+     "name": "Rosaflamingo",
+     "value": 2.5,
+     "source": "https://genomics.senescence.info/species/Phoenicopterus_roseus"
+    },
+    {
+     "name": "Capybara",
+     "value": 55,
+     "source": "https://genomics.senescence.info/species/Hydrochoerus_hydrochaeris"
+    }
+   ]
+  },
+  {
+   "id": "babys",
+   "emoji": "🐣",
+   "title": "Riesenbabys",
+   "question": "Wie schwer ist das Neugeborene?",
+   "up": "Schwerer",
+   "down": "Leichter",
+   "unit": "Gramm",
+   "gap": 1.2,
+   "kind": "value",
+   "note": "AnAge, mittlere Geburtsgewichte",
+   "items": [
+    {
+     "name": "Katze",
+     "value": 98,
+     "source": "https://genomics.senescence.info/species/Felis_catus"
+    },
+    {
+     "name": "Mensch",
+     "value": 3312,
+     "source": "https://genomics.senescence.info/species/Homo_sapiens"
+    },
+    {
+     "name": "Hausmaus",
+     "value": 1.2,
+     "source": "https://genomics.senescence.info/species/Mus_musculus"
+    },
+    {
+     "name": "Afrikanischer Elefant",
+     "value": 105000,
+     "source": "https://genomics.senescence.info/species/Loxodonta_africana"
+    },
+    {
+     "name": "Blauwal",
+     "value": 2000000,
+     "source": "https://genomics.senescence.info/species/Balaenoptera_musculus"
+    },
+    {
+     "name": "Pferd",
+     "value": 38000,
+     "source": "https://genomics.senescence.info/species/Equus_caballus"
+    },
+    {
+     "name": "Wildschwein",
+     "value": 960,
+     "source": "https://genomics.senescence.info/species/Sus_scrofa"
+    },
+    {
+     "name": "Schaf",
+     "value": 2370,
+     "source": "https://genomics.senescence.info/species/Ovis_aries"
+    },
+    {
+     "name": "Kaninchen",
+     "value": 45,
+     "source": "https://genomics.senescence.info/species/Oryctolagus_cuniculus"
+    },
+    {
+     "name": "Meerschweinchen",
+     "value": 85,
+     "source": "https://genomics.senescence.info/species/Cavia_porcellus"
+    },
+    {
+     "name": "Goldhamster",
+     "value": 2.5,
+     "source": "https://genomics.senescence.info/species/Mesocricetus_auratus"
+    },
+    {
+     "name": "Giraffe",
+     "value": 58500,
+     "source": "https://genomics.senescence.info/species/Giraffa_camelopardalis"
+    },
+    {
+     "name": "Flusspferd",
+     "value": 40000,
+     "source": "https://genomics.senescence.info/species/Hippopotamus_amphibius"
+    },
+    {
+     "name": "Eisbär",
+     "value": 665,
+     "source": "https://genomics.senescence.info/species/Ursus_maritimus"
+    },
+    {
+     "name": "Löwe",
+     "value": 1300,
+     "source": "https://genomics.senescence.info/species/Panthera_leo"
+    },
+    {
+     "name": "Fuchs",
+     "value": 100,
+     "source": "https://genomics.senescence.info/species/Vulpes_vulpes"
+    },
+    {
+     "name": "Murmeltier",
+     "value": 30,
+     "source": "https://genomics.senescence.info/species/Marmota_marmota"
+    },
+    {
+     "name": "Steinbock",
+     "value": 2850,
+     "source": "https://genomics.senescence.info/species/Capra_ibex"
+    },
+    {
+     "name": "Igel",
+     "value": 14.7,
+     "source": "https://genomics.senescence.info/species/Erinaceus_europaeus"
+    },
+    {
+     "name": "Eichhörnchen",
+     "value": 9.2,
+     "source": "https://genomics.senescence.info/species/Sciurus_vulgaris"
+    },
+    {
+     "name": "Orca",
+     "value": 180000,
+     "source": "https://genomics.senescence.info/species/Orcinus_orca"
+    },
+    {
+     "name": "Rotes Riesenkänguru",
+     "value": 0.8,
+     "source": "https://genomics.senescence.info/species/Macropus_rufus"
+    },
+    {
+     "name": "Rothirsch",
+     "value": 10100,
+     "source": "https://genomics.senescence.info/species/Cervus_elaphus"
+    },
+    {
+     "name": "Grosser Panda",
+     "value": 110,
+     "source": "https://genomics.senescence.info/species/Ailuropoda_melanoleuca"
+    },
+    {
+     "name": "Dromedar",
+     "value": 37000,
+     "source": "https://genomics.senescence.info/species/Camelus_dromedarius"
+    },
+    {
+     "name": "Alpaka",
+     "value": 7210,
+     "source": "https://genomics.senescence.info/species/Vicugna_pacos"
+    },
+    {
+     "name": "Dachs",
+     "value": 80,
+     "source": "https://genomics.senescence.info/species/Meles_meles"
+    },
+    {
+     "name": "Walross",
+     "value": 60000,
+     "source": "https://genomics.senescence.info/species/Odobenus_rosmarus"
+    },
+    {
+     "name": "Faultier",
+     "value": 356,
+     "source": "https://genomics.senescence.info/species/Choloepus_didactylus"
+    },
+    {
+     "name": "Capybara",
+     "value": 1500,
+     "source": "https://genomics.senescence.info/species/Hydrochoerus_hydrochaeris"
+    }
+   ]
+  },
+  {
+   "id": "kalorien",
+   "emoji": "🍫",
+   "title": "Kalorienbomben",
+   "question": "Wie viele Kalorien haben 100 Gramm?",
+   "up": "Mehr",
+   "down": "Weniger",
+   "unit": "Kilokalorien",
+   "gap": 1.1,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Raclettekäse",
+     "value": 355,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Fondue",
+     "value": 306,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Cervelat",
+     "value": 249,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Butter",
+     "value": 732,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Gurke",
+     "value": 12,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Banane",
+     "value": 90,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Avocado",
+     "value": 158,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Pommes Chips",
+     "value": 538,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Pommes frites",
+     "value": 286,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Pizza Margherita",
+     "value": 238,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Honig",
+     "value": 306,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Apfel",
+     "value": 52,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Erdnüsse",
+     "value": 623,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Nussgipfel",
+     "value": 318,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Gipfeli",
+     "value": 398,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Bier",
+     "value": 42,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Cola",
+     "value": 40,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Mayonnaise",
+     "value": 693,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Ketchup",
+     "value": 117,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Gummibärchen",
+     "value": 341,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Meringue",
+     "value": 391,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Lebkuchen",
+     "value": 326,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Erdbeeren",
+     "value": 38,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Salami",
+     "value": 367,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Marzipan",
+     "value": 472,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Senf",
+     "value": 124,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Birchermüesli",
+     "value": 86,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Tiramisu",
+     "value": 240,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Kopfsalat",
+     "value": 16,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Wassermelone",
+     "value": 39,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Panettone",
+     "value": 354,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Berliner",
+     "value": 329,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Zuger Kirschtorte",
+     "value": 307,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Olivenöl",
+     "value": 900,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Butterzopf",
+     "value": 325,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Kebab im Fladenbrot",
+     "value": 121,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Älplermagronen",
+     "value": 180,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Biber mit Füllung",
+     "value": 392,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Tofu",
+     "value": 148,
+     "source": "https://naehrwertdaten.ch"
+    },
+    {
+     "name": "Kartoffel (roh)",
+     "value": 76,
+     "source": "https://naehrwertdaten.ch"
+    }
+   ]
+  },
+  {
+   "id": "buchstaben",
+   "emoji": "🔤",
+   "title": "Lange Wörter",
+   "question": "Wie viele Buchstaben hat das Wort?",
+   "up": "Mehr",
+   "down": "Weniger",
+   "unit": "Buchstaben",
+   "gap": 1.12,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Ei",
+     "value": 2,
+     "source": "gezählt"
+    },
+    {
+     "name": "Znüni",
+     "value": 5,
+     "source": "gezählt"
+    },
+    {
+     "name": "Rüebli",
+     "value": 6,
+     "source": "gezählt"
+    },
+    {
+     "name": "Raclette",
+     "value": 8,
+     "source": "gezählt"
+    },
+    {
+     "name": "Chuchichäschtli",
+     "value": 15,
+     "source": "gezählt"
+    },
+    {
+     "name": "Grüezi",
+     "value": 6,
+     "source": "gezählt"
+    },
+    {
+     "name": "Murmeltier",
+     "value": 10,
+     "source": "gezählt"
+    },
+    {
+     "name": "Schneemann",
+     "value": 10,
+     "source": "gezählt"
+    },
+    {
+     "name": "Weihnachtsbaum",
+     "value": 14,
+     "source": "gezählt"
+    },
+    {
+     "name": "Staubsauger",
+     "value": 11,
+     "source": "gezählt"
+    },
+    {
+     "name": "Zahnbürste",
+     "value": 10,
+     "source": "gezählt"
+    },
+    {
+     "name": "Regenschirm",
+     "value": 11,
+     "source": "gezählt"
+    },
+    {
+     "name": "Schmetterling",
+     "value": 13,
+     "source": "gezählt"
+    },
+    {
+     "name": "Meerschweinchen",
+     "value": 15,
+     "source": "gezählt"
+    },
+    {
+     "name": "Eichhörnchen",
+     "value": 12,
+     "source": "gezählt"
+    },
+    {
+     "name": "Feuerwehrauto",
+     "value": 13,
+     "source": "gezählt"
+    },
+    {
+     "name": "Geburtstagskuchen",
+     "value": 17,
+     "source": "gezählt"
+    },
+    {
+     "name": "Geschwindigkeitsbegrenzung",
+     "value": 26,
+     "source": "gezählt"
+    },
+    {
+     "name": "Donaudampfschifffahrtsgesellschaft",
+     "value": 34,
+     "source": "gezählt"
+    },
+    {
+     "name": "Krankenversicherung",
+     "value": 19,
+     "source": "gezählt"
+    },
+    {
+     "name": "Handschuh",
+     "value": 9,
+     "source": "gezählt"
+    },
+    {
+     "name": "Schlittschuhlaufen",
+     "value": 18,
+     "source": "gezählt"
+    },
+    {
+     "name": "Bundesratswahlen",
+     "value": 16,
+     "source": "gezählt"
+    },
+    {
+     "name": "Streichholzschächtelchen",
+     "value": 24,
+     "source": "gezählt"
+    },
+    {
+     "name": "Rechtsschutzversicherungsgesellschaften",
+     "value": 39,
+     "source": "gezählt"
+    },
+    {
+     "name": "Kühlschrank",
+     "value": 11,
+     "source": "gezählt"
+    },
+    {
+     "name": "Schoggi",
+     "value": 7,
+     "source": "gezählt"
+    },
+    {
+     "name": "Appenzell Innerrhoden",
+     "value": 20,
+     "source": "gezählt"
+    },
+    {
+     "name": "Sonntagsspaziergang",
+     "value": 19,
+     "source": "gezählt"
+    },
+    {
+     "name": "Weihnachtsguetzli",
+     "value": 17,
+     "source": "gezählt"
+    },
+    {
+     "name": "Schwiegermutter",
+     "value": 15,
+     "source": "gezählt"
+    },
+    {
+     "name": "Nussknacker",
+     "value": 11,
+     "source": "gezählt"
+    },
+    {
+     "name": "Mehrzweckhalle",
+     "value": 14,
+     "source": "gezählt"
+    },
+    {
+     "name": "Bergbahn",
+     "value": 8,
+     "source": "gezählt"
+    },
+    {
+     "name": "Znacht",
+     "value": 6,
+     "source": "gezählt"
+    },
+    {
+     "name": "Fernbedienung",
+     "value": 13,
+     "source": "gezählt"
+    },
+    {
+     "name": "Klimaanlage",
+     "value": 11,
+     "source": "gezählt"
+    },
+    {
+     "name": "Zwetschgenwähe",
+     "value": 14,
+     "source": "gezählt"
+    },
+    {
+     "name": "Lawinenverbauung",
+     "value": 16,
+     "source": "gezählt"
+    },
+    {
+     "name": "Betreibungsamt",
+     "value": 14,
+     "source": "gezählt"
+    },
+    {
+     "name": "Znünitäschli",
+     "value": 12,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gschwellti",
+     "value": 10,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gummistiefel",
+     "value": 12,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Christbaumkugel",
+     "value": 15,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schneeballschlacht",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tannenbaum",
+     "value": 10,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Alphornbläserverein",
+     "value": 19,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Guetzliteig",
+     "value": 11,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Grossmutter",
+     "value": 11,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Samichlaus",
+     "value": 10,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sackmesser",
+     "value": 10,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Badewannenrand",
+     "value": 14,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Skischuhschnalle",
+     "value": 16,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fonduegabel",
+     "value": 11,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kartoffelschäler",
+     "value": 16,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kaffeerahmdeckeli",
+     "value": 17,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hosenträger",
+     "value": 11,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zug",
+     "value": 3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kuh",
+     "value": 3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Murmelibau",
+     "value": 10,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bundeshauskuppel",
+     "value": 16,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Autobahnraststätte",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Nasenspray",
+     "value": 10,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Versicherungsvertreter",
+     "value": 22,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hühnerstall",
+     "value": 11,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Geschenkpapierrolle",
+     "value": 19,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Purzelbaum",
+     "value": 10,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fingerhut",
+     "value": 9,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Unterhosengummi",
+     "value": 15,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rolltreppe",
+     "value": 10,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dampfschiff",
+     "value": 11,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zahnpastatube",
+     "value": 13,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Blockflötenkonzert",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sockenschublade",
+     "value": 15,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Käseschnitte",
+     "value": 12,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Finkenpflicht",
+     "value": 13,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "laender_leute",
+   "emoji": "👨‍👩‍👧‍👦",
+   "title": "Länder: Leute",
+   "question": "Wie viele Leute wohnen im Land?",
+   "up": "Mehr",
+   "down": "Weniger",
+   "unit": "Einwohner",
+   "gap": 1.12,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Schweiz",
+     "value": 9104063,
+     "source": "https://de.wikipedia.org/wiki/Schweiz"
+    },
+    {
+     "name": "Deutschland",
+     "value": 83467117,
+     "source": "https://de.wikipedia.org/wiki/Deutschland"
+    },
+    {
+     "name": "Österreich",
+     "value": 8979894,
+     "source": "https://de.wikipedia.org/wiki/Österreich"
+    },
+    {
+     "name": "Frankreich",
+     "value": 68605616,
+     "source": "https://de.wikipedia.org/wiki/Frankreich"
+    },
+    {
+     "name": "Italien",
+     "value": 58850717,
+     "source": "https://de.wikipedia.org/wiki/Italien"
+    },
+    {
+     "name": "Spanien",
+     "value": 48592909,
+     "source": "https://de.wikipedia.org/wiki/Spanien"
+    },
+    {
+     "name": "Portugal",
+     "value": 10347892,
+     "source": "https://de.wikipedia.org/wiki/Portugal"
+    },
+    {
+     "name": "Polen",
+     "value": 37563071,
+     "source": "https://de.wikipedia.org/wiki/Polen"
+    },
+    {
+     "name": "Schweden",
+     "value": 10609460,
+     "source": "https://de.wikipedia.org/wiki/Schweden"
+    },
+    {
+     "name": "Norwegen",
+     "value": 5627400,
+     "source": "https://de.wikipedia.org/wiki/Norwegen"
+    },
+    {
+     "name": "Finnland",
+     "value": 5652881,
+     "source": "https://de.wikipedia.org/wiki/Finnland"
+    },
+    {
+     "name": "Island",
+     "value": 364260,
+     "source": "https://de.wikipedia.org/wiki/Island"
+    },
+    {
+     "name": "Irland",
+     "value": 5149139,
+     "source": "https://de.wikipedia.org/wiki/Irland"
+    },
+    {
+     "name": "Griechenland",
+     "value": 10482487,
+     "source": "https://de.wikipedia.org/wiki/Griechenland"
+    },
+    {
+     "name": "Türkei",
+     "value": 85372377,
+     "source": "https://de.wikipedia.org/wiki/Türkei"
+    },
+    {
+     "name": "Ägypten",
+     "value": 114535772,
+     "source": "https://de.wikipedia.org/wiki/Ägypten"
+    },
+    {
+     "name": "Nigeria",
+     "value": 211400708,
+     "source": "https://de.wikipedia.org/wiki/Nigeria"
+    },
+    {
+     "name": "Kenia",
+     "value": 48468138,
+     "source": "https://de.wikipedia.org/wiki/Kenia"
+    },
+    {
+     "name": "Südafrika",
+     "value": 62027503,
+     "source": "https://de.wikipedia.org/wiki/Südafrika"
+    },
+    {
+     "name": "Indien",
+     "value": 1326093247,
+     "source": "https://de.wikipedia.org/wiki/Indien"
+    },
+    {
+     "name": "China",
+     "value": 1404890000,
+     "source": "https://de.wikipedia.org/wiki/Volksrepublik_China"
+    },
+    {
+     "name": "Japan",
+     "value": 123802000,
+     "source": "https://de.wikipedia.org/wiki/Japan"
+    },
+    {
+     "name": "Thailand",
+     "value": 66188503,
+     "source": "https://de.wikipedia.org/wiki/Thailand"
+    },
+    {
+     "name": "Vietnam",
+     "value": 96208984,
+     "source": "https://de.wikipedia.org/wiki/Vietnam"
+    },
+    {
+     "name": "Indonesien",
+     "value": 275439000,
+     "source": "https://de.wikipedia.org/wiki/Indonesien"
+    },
+    {
+     "name": "Australien",
+     "value": 27614411,
+     "source": "https://de.wikipedia.org/wiki/Australien"
+    },
+    {
+     "name": "Neuseeland",
+     "value": 5307800,
+     "source": "https://de.wikipedia.org/wiki/Neuseeland"
+    },
+    {
+     "name": "Kanada",
+     "value": 36991981,
+     "source": "https://de.wikipedia.org/wiki/Kanada"
+    },
+    {
+     "name": "USA",
+     "value": 340110988,
+     "source": "https://de.wikipedia.org/wiki/Vereinigte_Staaten"
+    },
+    {
+     "name": "Mexiko",
+     "value": 132274416,
+     "source": "https://de.wikipedia.org/wiki/Mexiko"
+    },
+    {
+     "name": "Brasilien",
+     "value": 214211951,
+     "source": "https://de.wikipedia.org/wiki/Brasilien"
+    },
+    {
+     "name": "Argentinien",
+     "value": 47327407,
+     "source": "https://de.wikipedia.org/wiki/Argentinien"
+    },
+    {
+     "name": "Peru",
+     "value": 34157732,
+     "source": "https://de.wikipedia.org/wiki/Peru"
+    },
+    {
+     "name": "Liechtenstein",
+     "value": 37922,
+     "source": "https://de.wikipedia.org/wiki/Liechtenstein"
+    },
+    {
+     "name": "Luxemburg",
+     "value": 690959,
+     "source": "https://de.wikipedia.org/wiki/Luxemburg"
+    },
+    {
+     "name": "Malta",
+     "value": 553214,
+     "source": "https://de.wikipedia.org/wiki/Malta"
+    },
+    {
+     "name": "Monaco",
+     "value": 38857,
+     "source": "https://de.wikipedia.org/wiki/Monaco"
+    },
+    {
+     "name": "Kroatien",
+     "value": 3871833,
+     "source": "https://de.wikipedia.org/wiki/Kroatien"
+    },
+    {
+     "name": "Ungarn",
+     "value": 9603634,
+     "source": "https://de.wikipedia.org/wiki/Ungarn"
+    },
+    {
+     "name": "Kuba",
+     "value": 10985974,
+     "source": "https://de.wikipedia.org/wiki/Kuba"
+    },
+    {
+     "name": "Jamaika",
+     "value": 2697983,
+     "source": "https://de.wikipedia.org/wiki/Jamaika"
+    },
+    {
+     "name": "Mongolei",
+     "value": 3409939,
+     "source": "https://de.wikipedia.org/wiki/Mongolei"
+    }
+   ]
+  },
+  {
+   "id": "laender_flaeche",
+   "emoji": "🗺️",
+   "title": "Länder: Fläche",
+   "question": "Wie gross ist das Land?",
+   "up": "Grösser",
+   "down": "Kleiner",
+   "unit": "Quadratkilometer",
+   "gap": 1.12,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Schweiz",
+     "value": 41291,
+     "source": "https://de.wikipedia.org/wiki/Schweiz"
+    },
+    {
+     "name": "Deutschland",
+     "value": 357588,
+     "source": "https://de.wikipedia.org/wiki/Deutschland"
+    },
+    {
+     "name": "Österreich",
+     "value": 83879,
+     "source": "https://de.wikipedia.org/wiki/Österreich"
+    },
+    {
+     "name": "Frankreich",
+     "value": 643801,
+     "source": "https://de.wikipedia.org/wiki/Frankreich"
+    },
+    {
+     "name": "Italien",
+     "value": 302068,
+     "source": "https://de.wikipedia.org/wiki/Italien"
+    },
+    {
+     "name": "Spanien",
+     "value": 505990,
+     "source": "https://de.wikipedia.org/wiki/Spanien"
+    },
+    {
+     "name": "Portugal",
+     "value": 92225,
+     "source": "https://de.wikipedia.org/wiki/Portugal"
+    },
+    {
+     "name": "Polen",
+     "value": 312683,
+     "source": "https://de.wikipedia.org/wiki/Polen"
+    },
+    {
+     "name": "Schweden",
+     "value": 447425,
+     "source": "https://de.wikipedia.org/wiki/Schweden"
+    },
+    {
+     "name": "Norwegen",
+     "value": 385207,
+     "source": "https://de.wikipedia.org/wiki/Norwegen"
+    },
+    {
+     "name": "Finnland",
+     "value": 338478,
+     "source": "https://de.wikipedia.org/wiki/Finnland"
+    },
+    {
+     "name": "Island",
+     "value": 103004,
+     "source": "https://de.wikipedia.org/wiki/Island"
+    },
+    {
+     "name": "Irland",
+     "value": 69797,
+     "source": "https://de.wikipedia.org/wiki/Irland"
+    },
+    {
+     "name": "Griechenland",
+     "value": 131957,
+     "source": "https://de.wikipedia.org/wiki/Griechenland"
+    },
+    {
+     "name": "Türkei",
+     "value": 783562,
+     "source": "https://de.wikipedia.org/wiki/Türkei"
+    },
+    {
+     "name": "Ägypten",
+     "value": 1010408,
+     "source": "https://de.wikipedia.org/wiki/Ägypten"
+    },
+    {
+     "name": "Kenia",
+     "value": 581309,
+     "source": "https://de.wikipedia.org/wiki/Kenia"
+    },
+    {
+     "name": "Südafrika",
+     "value": 1220813,
+     "source": "https://de.wikipedia.org/wiki/Südafrika"
+    },
+    {
+     "name": "Indien",
+     "value": 3287593,
+     "source": "https://de.wikipedia.org/wiki/Indien"
+    },
+    {
+     "name": "China",
+     "value": 9562910,
+     "source": "https://de.wikipedia.org/wiki/Volksrepublik_China"
+    },
+    {
+     "name": "Japan",
+     "value": 377974,
+     "source": "https://de.wikipedia.org/wiki/Japan"
+    },
+    {
+     "name": "Thailand",
+     "value": 513120,
+     "source": "https://de.wikipedia.org/wiki/Thailand"
+    },
+    {
+     "name": "Australien",
+     "value": 7688287,
+     "source": "https://de.wikipedia.org/wiki/Australien"
+    },
+    {
+     "name": "Neuseeland",
+     "value": 268021,
+     "source": "https://de.wikipedia.org/wiki/Neuseeland"
+    },
+    {
+     "name": "Kanada",
+     "value": 9984670,
+     "source": "https://de.wikipedia.org/wiki/Kanada"
+    },
+    {
+     "name": "USA",
+     "value": 9833517,
+     "source": "https://de.wikipedia.org/wiki/Vereinigte_Staaten"
+    },
+    {
+     "name": "Mexiko",
+     "value": 1960647,
+     "source": "https://de.wikipedia.org/wiki/Mexiko"
+    },
+    {
+     "name": "Brasilien",
+     "value": 8509361,
+     "source": "https://de.wikipedia.org/wiki/Brasilien"
+    },
+    {
+     "name": "Argentinien",
+     "value": 2780085,
+     "source": "https://de.wikipedia.org/wiki/Argentinien"
+    },
+    {
+     "name": "Russland",
+     "value": 17098246,
+     "source": "https://de.wikipedia.org/wiki/Russland"
+    },
+    {
+     "name": "Kasachstan",
+     "value": 2724910,
+     "source": "https://de.wikipedia.org/wiki/Kasachstan"
+    },
+    {
+     "name": "Liechtenstein",
+     "value": 160,
+     "source": "https://de.wikipedia.org/wiki/Liechtenstein"
+    },
+    {
+     "name": "Luxemburg",
+     "value": 2593,
+     "source": "https://de.wikipedia.org/wiki/Luxemburg"
+    },
+    {
+     "name": "Malta",
+     "value": 316,
+     "source": "https://de.wikipedia.org/wiki/Malta"
+    },
+    {
+     "name": "Kroatien",
+     "value": 56594,
+     "source": "https://de.wikipedia.org/wiki/Kroatien"
+    },
+    {
+     "name": "Madagaskar",
+     "value": 587295,
+     "source": "https://de.wikipedia.org/wiki/Madagaskar"
+    },
+    {
+     "name": "Kuba",
+     "value": 109884,
+     "source": "https://de.wikipedia.org/wiki/Kuba"
+    },
+    {
+     "name": "Israel",
+     "value": 20770,
+     "source": "https://de.wikipedia.org/wiki/Israel"
+    },
+    {
+     "name": "Singapur",
+     "value": 719,
+     "source": "https://de.wikipedia.org/wiki/Singapur"
+    },
+    {
+     "name": "Sri Lanka",
+     "value": 65610,
+     "source": "https://de.wikipedia.org/wiki/Sri_Lanka"
+    }
+   ]
+  },
+  {
+   "id": "filme",
+   "emoji": "🎬",
+   "title": "Kinofilme",
+   "question": "Seit wann gibt es den Film?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 2,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Titanic",
+     "value": 1997,
+     "source": "https://de.wikipedia.org/wiki/Titanic_(1997)"
+    },
+    {
+     "name": "Der König der Löwen",
+     "value": 1994,
+     "source": "https://de.wikipedia.org/wiki/Der_König_der_Löwen_(1994)"
+    },
+    {
+     "name": "Findet Nemo",
+     "value": 2003,
+     "source": "https://de.wikipedia.org/wiki/Findet_Nemo"
+    },
+    {
+     "name": "Shrek",
+     "value": 2001,
+     "source": "https://de.wikipedia.org/wiki/Shrek_–_Der_tollkühne_Held"
+    },
+    {
+     "name": "Die Eiskönigin",
+     "value": 2013,
+     "source": "https://de.wikipedia.org/wiki/Die_Eiskönigin_–_Völlig_unverfroren"
+    },
+    {
+     "name": "Kevin – Allein zu Haus",
+     "value": 1990,
+     "source": "https://de.wikipedia.org/wiki/Kevin_–_Allein_zu_Haus"
+    },
+    {
+     "name": "Dirty Dancing",
+     "value": 1987,
+     "source": "https://de.wikipedia.org/wiki/Dirty_Dancing"
+    },
+    {
+     "name": "Pretty Woman",
+     "value": 1990,
+     "source": "https://de.wikipedia.org/wiki/Pretty_Woman"
+    },
+    {
+     "name": "E.T.",
+     "value": 1982,
+     "source": "https://de.wikipedia.org/wiki/E.T._–_Der_Außerirdische"
+    },
+    {
+     "name": "Zurück in die Zukunft",
+     "value": 1985,
+     "source": "https://de.wikipedia.org/wiki/Zurück_in_die_Zukunft"
+    },
+    {
+     "name": "Krieg der Sterne",
+     "value": 1977,
+     "source": "https://de.wikipedia.org/wiki/Krieg_der_Sterne"
+    },
+    {
+     "name": "Avatar",
+     "value": 2009,
+     "source": "https://de.wikipedia.org/wiki/Avatar_–_Aufbruch_nach_Pandora"
+    },
+    {
+     "name": "Forrest Gump",
+     "value": 1994,
+     "source": "https://de.wikipedia.org/wiki/Forrest_Gump"
+    },
+    {
+     "name": "Mamma Mia!",
+     "value": 2008,
+     "source": "https://de.wikipedia.org/wiki/Mamma_Mia!_(Film)"
+    },
+    {
+     "name": "Das Dschungelbuch",
+     "value": 1967,
+     "source": "https://de.wikipedia.org/wiki/Das_Dschungelbuch_(1967)"
+    },
+    {
+     "name": "Schneewittchen und die sieben Zwerge",
+     "value": 1937,
+     "source": "https://de.wikipedia.org/wiki/Schneewittchen_und_die_sieben_Zwerge_(1937)"
+    },
+    {
+     "name": "Mary Poppins",
+     "value": 1964,
+     "source": "https://de.wikipedia.org/wiki/Mary_Poppins_(Film)"
+    },
+    {
+     "name": "Vom Winde verweht",
+     "value": 1939,
+     "source": "https://de.wikipedia.org/wiki/Vom_Winde_verweht_(Film)"
+    },
+    {
+     "name": "Casablanca",
+     "value": 1942,
+     "source": "https://de.wikipedia.org/wiki/Casablanca_(Film)"
+    },
+    {
+     "name": "Drei Haselnüsse für Aschenbrödel",
+     "value": 1973,
+     "source": "https://de.wikipedia.org/wiki/Drei_Haselnüsse_für_Aschenbrödel"
+    },
+    {
+     "name": "Sissi",
+     "value": 1955,
+     "source": "https://de.wikipedia.org/wiki/Sissi_(Film)"
+    },
+    {
+     "name": "Psycho",
+     "value": 1960,
+     "source": "https://de.wikipedia.org/wiki/Psycho_(1960)"
+    },
+    {
+     "name": "James Bond – 007 jagt Dr. No",
+     "value": 1962,
+     "source": "https://de.wikipedia.org/wiki/James_Bond_–_007_jagt_Dr._No"
+    },
+    {
+     "name": "Goldfinger",
+     "value": 1964,
+     "source": "https://de.wikipedia.org/wiki/James_Bond_007_–_Goldfinger"
+    },
+    {
+     "name": "Skyfall",
+     "value": 2012,
+     "source": "https://de.wikipedia.org/wiki/James_Bond_007:_Skyfall"
+    },
+    {
+     "name": "Die Schweizermacher",
+     "value": 1978,
+     "source": "https://de.wikipedia.org/wiki/Die_Schweizermacher"
+    },
+    {
+     "name": "Ziemlich beste Freunde",
+     "value": 2011,
+     "source": "https://de.wikipedia.org/wiki/Ziemlich_beste_Freunde"
+    },
+    {
+     "name": "Barbie",
+     "value": 2023,
+     "source": "https://de.wikipedia.org/wiki/Barbie_(Film)"
+    },
+    {
+     "name": "Oppenheimer",
+     "value": 2023,
+     "source": "https://de.wikipedia.org/wiki/Oppenheimer_(2023)"
+    },
+    {
+     "name": "Tatsächlich… Liebe",
+     "value": 2003,
+     "source": "https://de.wikipedia.org/wiki/Tatsächlich…_Liebe"
+    },
+    {
+     "name": "Grease",
+     "value": 1978,
+     "source": "https://de.wikipedia.org/wiki/Grease_(Film)"
+    },
+    {
+     "name": "Rocky",
+     "value": 1976,
+     "source": "https://de.wikipedia.org/wiki/Rocky"
+    },
+    {
+     "name": "Toy Story",
+     "value": 1995,
+     "source": "https://de.wikipedia.org/wiki/Toy_Story"
+    },
+    {
+     "name": "Ratatouille",
+     "value": 2007,
+     "source": "https://de.wikipedia.org/wiki/Ratatouille_(Film)"
+    },
+    {
+     "name": "Matrix",
+     "value": 1999,
+     "source": "https://de.wikipedia.org/wiki/Matrix_(Film)"
+    },
+    {
+     "name": "Gladiator",
+     "value": 2000,
+     "source": "https://de.wikipedia.org/wiki/Gladiator_(Film)"
+    },
+    {
+     "name": "Jurassic Park",
+     "value": 1993,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Der weisse Hai",
+     "value": 1975,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "filmlaenge",
+   "emoji": "🍿",
+   "title": "Filmlänge",
+   "question": "Wie lange dauert der Film?",
+   "up": "Länger",
+   "down": "Kürzer",
+   "unit": "Minuten",
+   "gap": 1.07,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Titanic",
+     "value": 194,
+     "source": "https://de.wikipedia.org/wiki/Titanic_(1997)"
+    },
+    {
+     "name": "Der König der Löwen",
+     "value": 88,
+     "source": "https://de.wikipedia.org/wiki/Der_König_der_Löwen_(1994)"
+    },
+    {
+     "name": "Findet Nemo",
+     "value": 100,
+     "source": "https://de.wikipedia.org/wiki/Findet_Nemo"
+    },
+    {
+     "name": "Shrek",
+     "value": 90,
+     "source": "https://de.wikipedia.org/wiki/Shrek_–_Der_tollkühne_Held"
+    },
+    {
+     "name": "Kevin – Allein zu Haus",
+     "value": 103,
+     "source": "https://de.wikipedia.org/wiki/Kevin_–_Allein_zu_Haus"
+    },
+    {
+     "name": "Dirty Dancing",
+     "value": 100,
+     "source": "https://de.wikipedia.org/wiki/Dirty_Dancing"
+    },
+    {
+     "name": "Avatar",
+     "value": 162,
+     "source": "https://de.wikipedia.org/wiki/Avatar_–_Aufbruch_nach_Pandora"
+    },
+    {
+     "name": "Forrest Gump",
+     "value": 142,
+     "source": "https://de.wikipedia.org/wiki/Forrest_Gump"
+    },
+    {
+     "name": "Das Dschungelbuch",
+     "value": 78,
+     "source": "https://de.wikipedia.org/wiki/Das_Dschungelbuch_(1967)"
+    },
+    {
+     "name": "Vom Winde verweht",
+     "value": 238,
+     "source": "https://de.wikipedia.org/wiki/Vom_Winde_verweht_(Film)"
+    },
+    {
+     "name": "Casablanca",
+     "value": 102,
+     "source": "https://de.wikipedia.org/wiki/Casablanca_(Film)"
+    },
+    {
+     "name": "Drei Haselnüsse für Aschenbrödel",
+     "value": 82,
+     "source": "https://de.wikipedia.org/wiki/Drei_Haselnüsse_für_Aschenbrödel"
+    },
+    {
+     "name": "Oppenheimer",
+     "value": 180,
+     "source": "https://de.wikipedia.org/wiki/Oppenheimer_(2023)"
+    },
+    {
+     "name": "Toy Story",
+     "value": 80,
+     "source": "https://de.wikipedia.org/wiki/Toy_Story"
+    },
+    {
+     "name": "Matrix",
+     "value": 136,
+     "source": "https://de.wikipedia.org/wiki/Matrix_(Film)"
+    },
+    {
+     "name": "Gladiator",
+     "value": 155,
+     "source": "https://de.wikipedia.org/wiki/Gladiator_(Film)"
+    },
+    {
+     "name": "Schindlers Liste",
+     "value": 195,
+     "source": "https://de.wikipedia.org/wiki/Schindlers_Liste"
+    },
+    {
+     "name": "Der Pate",
+     "value": 175,
+     "source": "https://de.wikipedia.org/wiki/Der_Pate_(Film)"
+    },
+    {
+     "name": "Dumbo",
+     "value": 64,
+     "source": "https://de.wikipedia.org/wiki/Dumbo_(1941)"
+    },
+    {
+     "name": "Bambi",
+     "value": 69,
+     "source": "https://de.wikipedia.org/wiki/Bambi_(Film)"
+    },
+    {
+     "name": "Der mit dem Wolf tanzt",
+     "value": 181,
+     "source": "https://de.wikipedia.org/wiki/Der_mit_dem_Wolf_tanzt"
+    },
+    {
+     "name": "Ben Hur",
+     "value": 222,
+     "source": "https://de.wikipedia.org/wiki/Ben_Hur_(1959)"
+    },
+    {
+     "name": "Lawrence von Arabien",
+     "value": 216,
+     "source": "https://de.wikipedia.org/wiki/Lawrence_von_Arabien_(Film)"
+    },
+    {
+     "name": "Barbie",
+     "value": 114,
+     "source": "https://de.wikipedia.org/wiki/Barbie_(Film)"
+    },
+    {
+     "name": "Pulp Fiction",
+     "value": 154,
+     "source": "https://de.wikipedia.org/wiki/Pulp_Fiction"
+    },
+    {
+     "name": "Avengers: Endgame",
+     "value": 181,
+     "source": "https://de.wikipedia.org/wiki/Avengers:_Endgame"
+    },
+    {
+     "name": "Jurassic Park",
+     "value": 127,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Die Rückkehr des Königs",
+     "value": 201,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "stars",
+   "emoji": "🌟",
+   "title": "Weltstars",
+   "question": "In welchem Jahr ist die Person geboren?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 2,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Taylor Swift",
+     "value": 1989,
+     "source": "https://de.wikipedia.org/wiki/Taylor_Swift"
+    },
+    {
+     "name": "Beyoncé",
+     "value": 1981,
+     "source": "https://de.wikipedia.org/wiki/Beyoncé"
+    },
+    {
+     "name": "Madonna",
+     "value": 1958,
+     "source": "https://de.wikipedia.org/wiki/Madonna_(Künstlerin)"
+    },
+    {
+     "name": "Elton John",
+     "value": 1947,
+     "source": "https://de.wikipedia.org/wiki/Elton_John"
+    },
+    {
+     "name": "Mick Jagger",
+     "value": 1943,
+     "source": "https://de.wikipedia.org/wiki/Mick_Jagger"
+    },
+    {
+     "name": "Paul McCartney",
+     "value": 1942,
+     "source": "https://de.wikipedia.org/wiki/Paul_McCartney"
+    },
+    {
+     "name": "Tina Turner",
+     "value": 1939,
+     "source": "https://de.wikipedia.org/wiki/Tina_Turner"
+    },
+    {
+     "name": "Helene Fischer",
+     "value": 1984,
+     "source": "https://de.wikipedia.org/wiki/Helene_Fischer"
+    },
+    {
+     "name": "Shakira",
+     "value": 1977,
+     "source": "https://de.wikipedia.org/wiki/Shakira"
+    },
+    {
+     "name": "Rihanna",
+     "value": 1988,
+     "source": "https://de.wikipedia.org/wiki/Rihanna"
+    },
+    {
+     "name": "Justin Bieber",
+     "value": 1994,
+     "source": "https://de.wikipedia.org/wiki/Justin_Bieber"
+    },
+    {
+     "name": "Billie Eilish",
+     "value": 2001,
+     "source": "https://de.wikipedia.org/wiki/Billie_Eilish"
+    },
+    {
+     "name": "Lady Gaga",
+     "value": 1986,
+     "source": "https://de.wikipedia.org/wiki/Lady_Gaga"
+    },
+    {
+     "name": "Ed Sheeran",
+     "value": 1991,
+     "source": "https://de.wikipedia.org/wiki/Ed_Sheeran"
+    },
+    {
+     "name": "Adele",
+     "value": 1988,
+     "source": "https://de.wikipedia.org/wiki/Adele_(Sängerin)"
+    },
+    {
+     "name": "George Clooney",
+     "value": 1961,
+     "source": "https://de.wikipedia.org/wiki/George_Clooney"
+    },
+    {
+     "name": "Brad Pitt",
+     "value": 1963,
+     "source": "https://de.wikipedia.org/wiki/Brad_Pitt"
+    },
+    {
+     "name": "Leonardo DiCaprio",
+     "value": 1974,
+     "source": "https://de.wikipedia.org/wiki/Leonardo_DiCaprio"
+    },
+    {
+     "name": "Tom Cruise",
+     "value": 1962,
+     "source": "https://de.wikipedia.org/wiki/Tom_Cruise"
+    },
+    {
+     "name": "Tom Hanks",
+     "value": 1956,
+     "source": "https://de.wikipedia.org/wiki/Tom_Hanks"
+    },
+    {
+     "name": "Julia Roberts",
+     "value": 1967,
+     "source": "https://de.wikipedia.org/wiki/Julia_Roberts"
+    },
+    {
+     "name": "Meryl Streep",
+     "value": 1949,
+     "source": "https://de.wikipedia.org/wiki/Meryl_Streep"
+    },
+    {
+     "name": "Arnold Schwarzenegger",
+     "value": 1947,
+     "source": "https://de.wikipedia.org/wiki/Arnold_Schwarzenegger"
+    },
+    {
+     "name": "Sean Connery",
+     "value": 1930,
+     "source": "https://de.wikipedia.org/wiki/Sean_Connery"
+    },
+    {
+     "name": "Marilyn Monroe",
+     "value": 1926,
+     "source": "https://de.wikipedia.org/wiki/Marilyn_Monroe"
+    },
+    {
+     "name": "Charlie Chaplin",
+     "value": 1889,
+     "source": "https://de.wikipedia.org/wiki/Charlie_Chaplin"
+    },
+    {
+     "name": "Angelina Jolie",
+     "value": 1975,
+     "source": "https://de.wikipedia.org/wiki/Angelina_Jolie"
+    },
+    {
+     "name": "Emma Watson",
+     "value": 1990,
+     "source": "https://de.wikipedia.org/wiki/Emma_Watson"
+    },
+    {
+     "name": "Daniel Radcliffe",
+     "value": 1989,
+     "source": "https://de.wikipedia.org/wiki/Daniel_Radcliffe"
+    },
+    {
+     "name": "Thomas Gottschalk",
+     "value": 1950,
+     "source": "https://de.wikipedia.org/wiki/Thomas_Gottschalk"
+    },
+    {
+     "name": "Heidi Klum",
+     "value": 1973,
+     "source": "https://de.wikipedia.org/wiki/Heidi_Klum"
+    },
+    {
+     "name": "Barack Obama",
+     "value": 1961,
+     "source": "https://de.wikipedia.org/wiki/Barack_Obama"
+    },
+    {
+     "name": "Angela Merkel",
+     "value": 1954,
+     "source": "https://de.wikipedia.org/wiki/Angela_Merkel"
+    },
+    {
+     "name": "Donald Trump",
+     "value": 1946,
+     "source": "https://de.wikipedia.org/wiki/Donald_Trump"
+    },
+    {
+     "name": "Greta Thunberg",
+     "value": 2003,
+     "source": "https://de.wikipedia.org/wiki/Greta_Thunberg"
+    },
+    {
+     "name": "Elvis Presley",
+     "value": 1935,
+     "source": "https://de.wikipedia.org/wiki/Elvis_Presley"
+    },
+    {
+     "name": "Michael Jackson",
+     "value": 1958,
+     "source": "https://de.wikipedia.org/wiki/Michael_Jackson"
+    },
+    {
+     "name": "Freddie Mercury",
+     "value": 1946,
+     "source": "https://de.wikipedia.org/wiki/Freddie_Mercury"
+    },
+    {
+     "name": "Cristiano Ronaldo",
+     "value": 1985,
+     "source": "https://de.wikipedia.org/wiki/Cristiano_Ronaldo"
+    },
+    {
+     "name": "Lionel Messi",
+     "value": 1987,
+     "source": "https://de.wikipedia.org/wiki/Lionel_Messi"
+    }
+   ]
+  },
+  {
+   "id": "schweizer",
+   "emoji": "🇨🇭",
+   "title": "Schweizer Köpfe",
+   "question": "In welchem Jahr ist die Person geboren?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 2,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Roger Federer",
+     "value": 1981,
+     "source": "https://de.wikipedia.org/wiki/Roger_Federer"
+    },
+    {
+     "name": "Stephan Eicher",
+     "value": 1960,
+     "source": "https://de.wikipedia.org/wiki/Stephan_Eicher"
+    },
+    {
+     "name": "Marco Odermatt",
+     "value": 1997,
+     "source": "https://de.wikipedia.org/wiki/Marco_Odermatt"
+    },
+    {
+     "name": "Beat Feuz",
+     "value": 1987,
+     "source": "https://de.wikipedia.org/wiki/Beat_Feuz"
+    },
+    {
+     "name": "Didier Cuche",
+     "value": 1974,
+     "source": "https://de.wikipedia.org/wiki/Didier_Cuche"
+    },
+    {
+     "name": "Lara Gut-Behrami",
+     "value": 1991,
+     "source": "https://de.wikipedia.org/wiki/Lara_Gut-Behrami"
+    },
+    {
+     "name": "Martina Hingis",
+     "value": 1980,
+     "source": "https://de.wikipedia.org/wiki/Martina_Hingis"
+    },
+    {
+     "name": "Stan Wawrinka",
+     "value": 1985,
+     "source": "https://de.wikipedia.org/wiki/Stan_Wawrinka"
+    },
+    {
+     "name": "Xherdan Shaqiri",
+     "value": 1991,
+     "source": "https://de.wikipedia.org/wiki/Xherdan_Shaqiri"
+    },
+    {
+     "name": "Granit Xhaka",
+     "value": 1992,
+     "source": "https://de.wikipedia.org/wiki/Granit_Xhaka"
+    },
+    {
+     "name": "Yann Sommer",
+     "value": 1988,
+     "source": "https://de.wikipedia.org/wiki/Yann_Sommer"
+    },
+    {
+     "name": "Emil Steinberger",
+     "value": 1933,
+     "source": "https://de.wikipedia.org/wiki/Emil_Steinberger"
+    },
+    {
+     "name": "Ursula Andress",
+     "value": 1936,
+     "source": "https://de.wikipedia.org/wiki/Ursula_Andress"
+    },
+    {
+     "name": "Bruno Ganz",
+     "value": 1941,
+     "source": "https://de.wikipedia.org/wiki/Bruno_Ganz"
+    },
+    {
+     "name": "Bligg",
+     "value": 1976,
+     "source": "https://de.wikipedia.org/wiki/Bligg"
+    },
+    {
+     "name": "Stress",
+     "value": 1977,
+     "source": "https://de.wikipedia.org/wiki/Stress_(Musiker)"
+    },
+    {
+     "name": "Stefanie Heinzmann",
+     "value": 1989,
+     "source": "https://de.wikipedia.org/wiki/Stefanie_Heinzmann"
+    },
+    {
+     "name": "Mani Matter",
+     "value": 1936,
+     "source": "https://de.wikipedia.org/wiki/Mani_Matter"
+    },
+    {
+     "name": "Johanna Spyri",
+     "value": 1827,
+     "source": "https://de.wikipedia.org/wiki/Johanna_Spyri"
+    },
+    {
+     "name": "Albert Anker",
+     "value": 1831,
+     "source": "https://de.wikipedia.org/wiki/Albert_Anker"
+    },
+    {
+     "name": "Alberto Giacometti",
+     "value": 1901,
+     "source": "https://de.wikipedia.org/wiki/Alberto_Giacometti"
+    },
+    {
+     "name": "Le Corbusier",
+     "value": 1887,
+     "source": "https://de.wikipedia.org/wiki/Le_Corbusier"
+    },
+    {
+     "name": "Friedrich Dürrenmatt",
+     "value": 1921,
+     "source": "https://de.wikipedia.org/wiki/Friedrich_Dürrenmatt"
+    },
+    {
+     "name": "Max Frisch",
+     "value": 1911,
+     "source": "https://de.wikipedia.org/wiki/Max_Frisch"
+    },
+    {
+     "name": "Jean Tinguely",
+     "value": 1925,
+     "source": "https://de.wikipedia.org/wiki/Jean_Tinguely"
+    },
+    {
+     "name": "Köbi Kuhn",
+     "value": 1943,
+     "source": "https://de.wikipedia.org/wiki/Köbi_Kuhn"
+    },
+    {
+     "name": "Bernhard Russi",
+     "value": 1948,
+     "source": "https://de.wikipedia.org/wiki/Bernhard_Russi"
+    },
+    {
+     "name": "Vreni Schneider",
+     "value": 1964,
+     "source": "https://de.wikipedia.org/wiki/Vreni_Schneider"
+    },
+    {
+     "name": "Pirmin Zurbriggen",
+     "value": 1963,
+     "source": "https://de.wikipedia.org/wiki/Pirmin_Zurbriggen"
+    },
+    {
+     "name": "Simon Ammann",
+     "value": 1981,
+     "source": "https://de.wikipedia.org/wiki/Simon_Ammann"
+    },
+    {
+     "name": "Viktor Giacobbo",
+     "value": 1952,
+     "source": "https://de.wikipedia.org/wiki/Viktor_Giacobbo"
+    },
+    {
+     "name": "Hazel Brugger",
+     "value": 1993,
+     "source": "https://de.wikipedia.org/wiki/Hazel_Brugger"
+    },
+    {
+     "name": "Michelle Hunziker",
+     "value": 1977,
+     "source": "https://de.wikipedia.org/wiki/Michelle_Hunziker"
+    },
+    {
+     "name": "Udo Jürgens",
+     "value": 1934,
+     "source": "https://de.wikipedia.org/wiki/Udo_Jürgens"
+    },
+    {
+     "name": "Christoph Blocher",
+     "value": 1940,
+     "source": "https://de.wikipedia.org/wiki/Christoph_Blocher"
+    },
+    {
+     "name": "Ruth Dreifuss",
+     "value": 1940,
+     "source": "https://de.wikipedia.org/wiki/Ruth_Dreifuss"
+    },
+    {
+     "name": "Marcel Hug",
+     "value": 1986,
+     "source": "https://de.wikipedia.org/wiki/Marcel_Hug"
+    },
+    {
+     "name": "DJ Bobo",
+     "value": 1968,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Nemo",
+     "value": 1999,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Henri Dunant",
+     "value": 1828,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "firmen",
+   "emoji": "🏭",
+   "title": "Marken und Firmen",
+   "question": "In welchem Jahr wurde die Firma gegründet?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 3,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Nestlé",
+     "value": 1866,
+     "source": "https://de.wikipedia.org/wiki/Nestlé"
+    },
+    {
+     "name": "Coop",
+     "value": 1890,
+     "source": "https://de.wikipedia.org/wiki/Coop_(Schweiz)"
+    },
+    {
+     "name": "McDonald’s",
+     "value": 1940,
+     "source": "https://de.wikipedia.org/wiki/McDonald’s"
+    },
+    {
+     "name": "Apple",
+     "value": 1976,
+     "source": "https://de.wikipedia.org/wiki/Apple"
+    },
+    {
+     "name": "Microsoft",
+     "value": 1975,
+     "source": "https://de.wikipedia.org/wiki/Microsoft"
+    },
+    {
+     "name": "Google",
+     "value": 1998,
+     "source": "https://de.wikipedia.org/wiki/Google_LLC"
+    },
+    {
+     "name": "Amazon",
+     "value": 1994,
+     "source": "https://de.wikipedia.org/wiki/Amazon"
+    },
+    {
+     "name": "Lego",
+     "value": 1932,
+     "source": "https://de.wikipedia.org/wiki/Lego"
+    },
+    {
+     "name": "Nintendo",
+     "value": 1889,
+     "source": "https://de.wikipedia.org/wiki/Nintendo"
+    },
+    {
+     "name": "Adidas",
+     "value": 1949,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Nike",
+     "value": 1964,
+     "source": "https://de.wikipedia.org/wiki/Nike_(Unternehmen)"
+    },
+    {
+     "name": "Aldi",
+     "value": 1946,
+     "source": "https://de.wikipedia.org/wiki/Aldi"
+    },
+    {
+     "name": "Lidl",
+     "value": 1973,
+     "source": "https://de.wikipedia.org/wiki/Lidl"
+    },
+    {
+     "name": "Victorinox",
+     "value": 1884,
+     "source": "https://de.wikipedia.org/wiki/Victorinox"
+    },
+    {
+     "name": "Rolex",
+     "value": 1905,
+     "source": "https://de.wikipedia.org/wiki/Rolex"
+    },
+    {
+     "name": "Lindt & Sprüngli",
+     "value": 1898,
+     "source": "https://de.wikipedia.org/wiki/Lindt_&_Sprüngli"
+    },
+    {
+     "name": "Logitech",
+     "value": 1981,
+     "source": "https://de.wikipedia.org/wiki/Logitech"
+    },
+    {
+     "name": "Ferrari",
+     "value": 1947,
+     "source": "https://de.wikipedia.org/wiki/Ferrari"
+    },
+    {
+     "name": "Porsche",
+     "value": 1931,
+     "source": "https://de.wikipedia.org/wiki/Porsche"
+    },
+    {
+     "name": "Volkswagen",
+     "value": 1937,
+     "source": "https://de.wikipedia.org/wiki/Volkswagen"
+    },
+    {
+     "name": "Toyota",
+     "value": 1937,
+     "source": "https://de.wikipedia.org/wiki/Toyota"
+    },
+    {
+     "name": "Tesla",
+     "value": 2003,
+     "source": "https://de.wikipedia.org/wiki/Tesla,_Inc."
+    },
+    {
+     "name": "Netflix",
+     "value": 2007,
+     "source": "https://de.wikipedia.org/wiki/Netflix"
+    },
+    {
+     "name": "Haribo",
+     "value": 1920,
+     "source": "https://de.wikipedia.org/wiki/Haribo"
+    },
+    {
+     "name": "SBB",
+     "value": 1902,
+     "source": "https://de.wikipedia.org/wiki/Schweizerische_Bundesbahnen"
+    },
+    {
+     "name": "Ravensburger",
+     "value": 1883,
+     "source": "https://de.wikipedia.org/wiki/Ravensburger"
+    },
+    {
+     "name": "Samsung",
+     "value": 1938,
+     "source": "https://de.wikipedia.org/wiki/Samsung"
+    },
+    {
+     "name": "Sony",
+     "value": 1946,
+     "source": "https://de.wikipedia.org/wiki/Sony"
+    },
+    {
+     "name": "Disney",
+     "value": 1923,
+     "source": "https://de.wikipedia.org/wiki/The_Walt_Disney_Company"
+    },
+    {
+     "name": "Starbucks",
+     "value": 1971,
+     "source": "https://de.wikipedia.org/wiki/Starbucks"
+    },
+    {
+     "name": "Burger King",
+     "value": 1954,
+     "source": "https://de.wikipedia.org/wiki/Burger_King"
+    },
+    {
+     "name": "Bayer",
+     "value": 1863,
+     "source": "https://de.wikipedia.org/wiki/Bayer_AG"
+    },
+    {
+     "name": "Siemens",
+     "value": 1847,
+     "source": "https://de.wikipedia.org/wiki/Siemens"
+    },
+    {
+     "name": "Steinway & Sons",
+     "value": 1853,
+     "source": "https://de.wikipedia.org/wiki/Steinway_&_Sons"
+    },
+    {
+     "name": "Puma",
+     "value": 1948,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "IKEA",
+     "value": 1943,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Spotify",
+     "value": 2006,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "inseln",
+   "emoji": "🏝️",
+   "title": "Inseln",
+   "question": "Wie gross ist die Insel?",
+   "up": "Grösser",
+   "down": "Kleiner",
+   "unit": "Quadratkilometer",
+   "gap": 1.12,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Grönland",
+     "value": 2166086,
+     "source": "https://de.wikipedia.org/wiki/Grönland"
+    },
+    {
+     "name": "Madagaskar",
+     "value": 587295,
+     "source": "https://de.wikipedia.org/wiki/Madagaskar"
+    },
+    {
+     "name": "Grossbritannien",
+     "value": 228938,
+     "source": "https://de.wikipedia.org/wiki/Großbritannien_(Insel)"
+    },
+    {
+     "name": "Island",
+     "value": 103004,
+     "source": "https://de.wikipedia.org/wiki/Island"
+    },
+    {
+     "name": "Sizilien",
+     "value": 25662,
+     "source": "https://de.wikipedia.org/wiki/Sizilien"
+    },
+    {
+     "name": "Sardinien",
+     "value": 23813,
+     "source": "https://de.wikipedia.org/wiki/Sardinien"
+    },
+    {
+     "name": "Korsika",
+     "value": 8680,
+     "source": "https://de.wikipedia.org/wiki/Korsika"
+    },
+    {
+     "name": "Kreta",
+     "value": 8336,
+     "source": "https://de.wikipedia.org/wiki/Kreta"
+    },
+    {
+     "name": "Mallorca",
+     "value": 3620,
+     "source": "https://de.wikipedia.org/wiki/Mallorca"
+    },
+    {
+     "name": "Ibiza",
+     "value": 577,
+     "source": "https://de.wikipedia.org/wiki/Ibiza"
+    },
+    {
+     "name": "Teneriffa",
+     "value": 2034,
+     "source": "https://de.wikipedia.org/wiki/Teneriffa"
+    },
+    {
+     "name": "Gran Canaria",
+     "value": 1560,
+     "source": "https://de.wikipedia.org/wiki/Gran_Canaria"
+    },
+    {
+     "name": "Lanzarote",
+     "value": 791,
+     "source": "https://de.wikipedia.org/wiki/Lanzarote"
+    },
+    {
+     "name": "Rhodos",
+     "value": 1400,
+     "source": "https://de.wikipedia.org/wiki/Rhodos"
+    },
+    {
+     "name": "Korfu",
+     "value": 626,
+     "source": "https://de.wikipedia.org/wiki/Korfu"
+    },
+    {
+     "name": "Sylt",
+     "value": 99,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rügen",
+     "value": 926,
+     "source": "https://de.wikipedia.org/wiki/Rügen"
+    },
+    {
+     "name": "Elba",
+     "value": 223,
+     "source": "https://de.wikipedia.org/wiki/Elba"
+    },
+    {
+     "name": "Capri",
+     "value": 10.4,
+     "source": "https://de.wikipedia.org/wiki/Capri"
+    },
+    {
+     "name": "Bali",
+     "value": 5633,
+     "source": "https://de.wikipedia.org/wiki/Bali"
+    },
+    {
+     "name": "Sri Lanka",
+     "value": 65610,
+     "source": "https://de.wikipedia.org/wiki/Sri_Lanka"
+    },
+    {
+     "name": "Hawaii (Hauptinsel)",
+     "value": 10434,
+     "source": "https://de.wikipedia.org/wiki/Hawaii_(Insel)"
+    },
+    {
+     "name": "Manhattan",
+     "value": 87,
+     "source": "https://de.wikipedia.org/wiki/Manhattan"
+    },
+    {
+     "name": "Irland",
+     "value": 84421,
+     "source": "https://de.wikipedia.org/wiki/Irland_(Insel)"
+    },
+    {
+     "name": "Borneo",
+     "value": 748168,
+     "source": "https://de.wikipedia.org/wiki/Borneo"
+    },
+    {
+     "name": "Neuguinea",
+     "value": 785753,
+     "source": "https://de.wikipedia.org/wiki/Neuguinea"
+    },
+    {
+     "name": "Malta",
+     "value": 246,
+     "source": "https://de.wikipedia.org/wiki/Malta_(Insel)"
+    },
+    {
+     "name": "Fuerteventura",
+     "value": 1633,
+     "source": "https://de.wikipedia.org/wiki/Fuerteventura"
+    },
+    {
+     "name": "Mainau",
+     "value": 0.4,
+     "source": "https://de.wikipedia.org/wiki/Mainau"
+    },
+    {
+     "name": "Sansibar",
+     "value": 1575,
+     "source": "https://de.wikipedia.org/wiki/Unguja"
+    },
+    {
+     "name": "Zypern",
+     "value": 9251,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Santorin",
+     "value": 76,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "ort_hoehe",
+   "emoji": "🏔️",
+   "title": "Dörfer und Städte",
+   "question": "Wie hoch liegt der Ort?",
+   "up": "Höher",
+   "down": "Tiefer",
+   "unit": "Meter über Meer",
+   "gap": 1.07,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Zürich",
+     "value": 408,
+     "source": "https://de.wikipedia.org/wiki/Zürich"
+    },
+    {
+     "name": "Bern",
+     "value": 542,
+     "source": "https://de.wikipedia.org/wiki/Bern"
+    },
+    {
+     "name": "Basel",
+     "value": 260,
+     "source": "https://de.wikipedia.org/wiki/Basel"
+    },
+    {
+     "name": "Chur",
+     "value": 593,
+     "source": "https://de.wikipedia.org/wiki/Chur"
+    },
+    {
+     "name": "St. Moritz",
+     "value": 1822,
+     "source": "https://de.wikipedia.org/wiki/St._Moritz"
+    },
+    {
+     "name": "Davos",
+     "value": 1563,
+     "source": "https://de.wikipedia.org/wiki/Davos"
+    },
+    {
+     "name": "Zermatt",
+     "value": 1624,
+     "source": "https://de.wikipedia.org/wiki/Zermatt"
+    },
+    {
+     "name": "Andermatt",
+     "value": 1447,
+     "source": "https://de.wikipedia.org/wiki/Andermatt"
+    },
+    {
+     "name": "Arosa",
+     "value": 1775,
+     "source": "https://de.wikipedia.org/wiki/Arosa"
+    },
+    {
+     "name": "Einsiedeln",
+     "value": 882,
+     "source": "https://de.wikipedia.org/wiki/Einsiedeln"
+    },
+    {
+     "name": "St. Gallen",
+     "value": 675,
+     "source": "https://de.wikipedia.org/wiki/St._Gallen"
+    },
+    {
+     "name": "Lugano",
+     "value": 283,
+     "source": "https://de.wikipedia.org/wiki/Lugano"
+    },
+    {
+     "name": "Locarno",
+     "value": 210,
+     "source": "https://de.wikipedia.org/wiki/Locarno"
+    },
+    {
+     "name": "La Chaux-de-Fonds",
+     "value": 1039,
+     "source": "https://de.wikipedia.org/wiki/La_Chaux-de-Fonds"
+    },
+    {
+     "name": "Grindelwald",
+     "value": 1034,
+     "source": "https://de.wikipedia.org/wiki/Grindelwald"
+    },
+    {
+     "name": "Engelberg",
+     "value": 1015,
+     "source": "https://de.wikipedia.org/wiki/Engelberg"
+    },
+    {
+     "name": "Saas-Fee",
+     "value": 1798,
+     "source": "https://de.wikipedia.org/wiki/Saas-Fee"
+    },
+    {
+     "name": "Gstaad",
+     "value": 1050,
+     "source": "https://de.wikipedia.org/wiki/Gstaad"
+    },
+    {
+     "name": "Samnaun",
+     "value": 1846,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Luzern",
+     "value": 436,
+     "source": "https://de.wikipedia.org/wiki/Luzern"
+    },
+    {
+     "name": "Verbier",
+     "value": 1490,
+     "source": "https://de.wikipedia.org/wiki/Verbier"
+    },
+    {
+     "name": "Adelboden",
+     "value": 1350,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mürren",
+     "value": 1650,
+     "source": "https://de.wikipedia.org/wiki/Mürren"
+    },
+    {
+     "name": "Pontresina",
+     "value": 1805,
+     "source": "https://de.wikipedia.org/wiki/Pontresina"
+    },
+    {
+     "name": "Bellinzona",
+     "value": 230,
+     "source": "https://de.wikipedia.org/wiki/Bellinzona"
+    },
+    {
+     "name": "Airolo",
+     "value": 1175,
+     "source": "https://de.wikipedia.org/wiki/Airolo"
+    },
+    {
+     "name": "Schaffhausen",
+     "value": 409,
+     "source": "https://de.wikipedia.org/wiki/Schaffhausen"
+    },
+    {
+     "name": "Genf",
+     "value": 375,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Appenzell",
+     "value": 780,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Juf",
+     "value": 2126,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "stadien",
+   "emoji": "🏟️",
+   "title": "Stadien und Hallen",
+   "question": "Wie viele Leute haben Platz?",
+   "up": "Mehr",
+   "down": "Weniger",
+   "unit": "Plätze",
+   "gap": 1.08,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Wembley-Stadion",
+     "value": 90000,
+     "source": "https://de.wikipedia.org/wiki/Wembley-Stadion_(2007)"
+    },
+    {
+     "name": "Allianz Arena",
+     "value": 75024,
+     "source": "https://de.wikipedia.org/wiki/Allianz_Arena"
+    },
+    {
+     "name": "San Siro",
+     "value": 75817,
+     "source": "https://de.wikipedia.org/wiki/Giuseppe-Meazza-Stadion"
+    },
+    {
+     "name": "Old Trafford",
+     "value": 75731,
+     "source": "https://de.wikipedia.org/wiki/Old_Trafford"
+    },
+    {
+     "name": "Anfield",
+     "value": 61276,
+     "source": "https://de.wikipedia.org/wiki/Anfield"
+    },
+    {
+     "name": "St. Jakob-Park (Basel)",
+     "value": 38512,
+     "source": "https://de.wikipedia.org/wiki/St._Jakob-Park"
+    },
+    {
+     "name": "Letzigrund (Zürich)",
+     "value": 25000,
+     "source": "https://de.wikipedia.org/wiki/Letzigrund"
+    },
+    {
+     "name": "Stade de Genève",
+     "value": 30084,
+     "source": "https://de.wikipedia.org/wiki/Stade_de_Genève"
+    },
+    {
+     "name": "Maracanã",
+     "value": 78838,
+     "source": "https://de.wikipedia.org/wiki/Maracanã"
+    },
+    {
+     "name": "Stade de France",
+     "value": 81338,
+     "source": "https://de.wikipedia.org/wiki/Stade_de_France"
+    },
+    {
+     "name": "Olympiastadion Berlin",
+     "value": 74475,
+     "source": "https://de.wikipedia.org/wiki/Olympiastadion_Berlin"
+    },
+    {
+     "name": "Olympiastadion Rom",
+     "value": 70634,
+     "source": "https://de.wikipedia.org/wiki/Olympiastadion_Rom"
+    },
+    {
+     "name": "Celtic Park",
+     "value": 60355,
+     "source": "https://de.wikipedia.org/wiki/Celtic_Park"
+    },
+    {
+     "name": "Hallenstadion Zürich",
+     "value": 11200,
+     "source": "https://de.wikipedia.org/wiki/Hallenstadion"
+    },
+    {
+     "name": "Arthur Ashe Stadium",
+     "value": 23771,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Johan-Cruyff-Arena",
+     "value": 54990,
+     "source": "https://de.wikipedia.org/wiki/Johan-Cruyff-Arena"
+    },
+    {
+     "name": "Emirates Stadium",
+     "value": 60338,
+     "source": "https://de.wikipedia.org/wiki/Emirates_Stadium"
+    },
+    {
+     "name": "Tottenham Hotspur Stadium",
+     "value": 62850,
+     "source": "https://de.wikipedia.org/wiki/Tottenham_Hotspur_Stadium"
+    },
+    {
+     "name": "Wankdorf (Bern)",
+     "value": 31500,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Swissporarena (Luzern)",
+     "value": 16800,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Signal Iduna Park",
+     "value": 81365,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "serien",
+   "emoji": "📺",
+   "title": "Fernsehserien",
+   "question": "Seit wann gibt es die Sendung?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 2,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Die Simpsons",
+     "value": 1989,
+     "source": "https://de.wikipedia.org/wiki/Die_Simpsons"
+    },
+    {
+     "name": "Friends",
+     "value": 1994,
+     "source": "https://de.wikipedia.org/wiki/Friends"
+    },
+    {
+     "name": "Tatort",
+     "value": 1970,
+     "source": "https://de.wikipedia.org/wiki/Tatort_(Fernsehreihe)"
+    },
+    {
+     "name": "Lindenstrasse",
+     "value": 1985,
+     "source": "https://de.wikipedia.org/wiki/Lindenstraße"
+    },
+    {
+     "name": "Wetten, dass..?",
+     "value": 1981,
+     "source": "https://de.wikipedia.org/wiki/Wetten,_dass..?"
+    },
+    {
+     "name": "Game of Thrones",
+     "value": 2011,
+     "source": "https://de.wikipedia.org/wiki/Game_of_Thrones"
+    },
+    {
+     "name": "Breaking Bad",
+     "value": 2008,
+     "source": "https://de.wikipedia.org/wiki/Breaking_Bad"
+    },
+    {
+     "name": "The Big Bang Theory",
+     "value": 2007,
+     "source": "https://de.wikipedia.org/wiki/The_Big_Bang_Theory"
+    },
+    {
+     "name": "Die Sendung mit der Maus",
+     "value": 1971,
+     "source": "https://de.wikipedia.org/wiki/Die_Sendung_mit_der_Maus"
+    },
+    {
+     "name": "Sesamstrasse",
+     "value": 1969,
+     "source": "https://de.wikipedia.org/wiki/Sesamstraße"
+    },
+    {
+     "name": "Knight Rider",
+     "value": 1982,
+     "source": "https://de.wikipedia.org/wiki/Knight_Rider"
+    },
+    {
+     "name": "Dallas",
+     "value": 1978,
+     "source": "https://de.wikipedia.org/wiki/Dallas_(Fernsehserie,_1978)"
+    },
+    {
+     "name": "Der Bestatter",
+     "value": 2013,
+     "source": "https://de.wikipedia.org/wiki/Der_Bestatter"
+    },
+    {
+     "name": "Squid Game",
+     "value": 2021,
+     "source": "https://de.wikipedia.org/wiki/Squid_Game"
+    },
+    {
+     "name": "Stranger Things",
+     "value": 2016,
+     "source": "https://de.wikipedia.org/wiki/Stranger_Things"
+    },
+    {
+     "name": "Schwarzwaldklinik",
+     "value": 1985,
+     "source": "https://de.wikipedia.org/wiki/Die_Schwarzwaldklinik"
+    },
+    {
+     "name": "Miami Vice",
+     "value": 1984,
+     "source": "https://de.wikipedia.org/wiki/Miami_Vice"
+    },
+    {
+     "name": "Akte X",
+     "value": 1993,
+     "source": "https://de.wikipedia.org/wiki/Akte_X_–_Die_unheimlichen_Fälle_des_FBI"
+    },
+    {
+     "name": "Grey’s Anatomy",
+     "value": 2005,
+     "source": "https://de.wikipedia.org/wiki/Grey’s_Anatomy"
+    },
+    {
+     "name": "Emergency Room",
+     "value": 1994,
+     "source": "https://de.wikipedia.org/wiki/Emergency_Room_–_Die_Notaufnahme"
+    },
+    {
+     "name": "Columbo",
+     "value": 1968,
+     "source": "https://de.wikipedia.org/wiki/Columbo"
+    },
+    {
+     "name": "Bonanza",
+     "value": 1959,
+     "source": "https://de.wikipedia.org/wiki/Bonanza"
+    },
+    {
+     "name": "Desperate Housewives",
+     "value": 2004,
+     "source": "https://de.wikipedia.org/wiki/Desperate_Housewives"
+    },
+    {
+     "name": "Peppa Wutz",
+     "value": 2004,
+     "source": "https://de.wikipedia.org/wiki/Peppa_Wutz"
+    },
+    {
+     "name": "Downton Abbey",
+     "value": 2010,
+     "source": "https://de.wikipedia.org/wiki/Downton_Abbey"
+    },
+    {
+     "name": "The Crown",
+     "value": 2016,
+     "source": "https://de.wikipedia.org/wiki/The_Crown_(Fernsehserie)"
+    },
+    {
+     "name": "House of the Dragon",
+     "value": 2022,
+     "source": "https://de.wikipedia.org/wiki/House_of_the_Dragon"
+    },
+    {
+     "name": "Baywatch",
+     "value": 1989,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Derrick",
+     "value": 1974,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Spongebob Schwammkopf",
+     "value": 1999,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pokémon",
+     "value": 1997,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "spiele",
+   "emoji": "🎮",
+   "title": "Spiele",
+   "question": "Seit wann gibt es das Spiel?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 2,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Tetris",
+     "value": 1984,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pac-Man",
+     "value": 1980,
+     "source": "https://de.wikipedia.org/wiki/Pac-Man"
+    },
+    {
+     "name": "Super Mario Bros.",
+     "value": 1985,
+     "source": "https://de.wikipedia.org/wiki/Super_Mario_Bros."
+    },
+    {
+     "name": "Pong",
+     "value": 1972,
+     "source": "https://de.wikipedia.org/wiki/Pong"
+    },
+    {
+     "name": "Minecraft",
+     "value": 2009,
+     "source": "https://de.wikipedia.org/wiki/Minecraft"
+    },
+    {
+     "name": "Fortnite",
+     "value": 2017,
+     "source": "https://de.wikipedia.org/wiki/Fortnite"
+    },
+    {
+     "name": "Candy Crush Saga",
+     "value": 2012,
+     "source": "https://de.wikipedia.org/wiki/Candy_Crush_Saga"
+    },
+    {
+     "name": "Wii Sports",
+     "value": 2006,
+     "source": "https://de.wikipedia.org/wiki/Wii_Sports"
+    },
+    {
+     "name": "Moorhuhn",
+     "value": 1999,
+     "source": "https://de.wikipedia.org/wiki/Die_Original_Moorhuhnjagd"
+    },
+    {
+     "name": "Space Invaders",
+     "value": 1978,
+     "source": "https://de.wikipedia.org/wiki/Space_Invaders"
+    },
+    {
+     "name": "Donkey Kong",
+     "value": 1981,
+     "source": "https://de.wikipedia.org/wiki/Donkey_Kong_(Arcade)"
+    },
+    {
+     "name": "Super Mario Kart",
+     "value": 1992,
+     "source": "https://de.wikipedia.org/wiki/Super_Mario_Kart"
+    },
+    {
+     "name": "Pokémon Go",
+     "value": 2016,
+     "source": "https://de.wikipedia.org/wiki/Pokémon_Go"
+    },
+    {
+     "name": "Among Us",
+     "value": 2018,
+     "source": "https://de.wikipedia.org/wiki/Among_Us"
+    },
+    {
+     "name": "Clash of Clans",
+     "value": 2012,
+     "source": "https://de.wikipedia.org/wiki/Clash_of_Clans"
+    },
+    {
+     "name": "Doom",
+     "value": 1993,
+     "source": "https://de.wikipedia.org/wiki/Doom_(1993)"
+    },
+    {
+     "name": "World of Warcraft",
+     "value": 2004,
+     "source": "https://de.wikipedia.org/wiki/World_of_Warcraft"
+    },
+    {
+     "name": "Sonic the Hedgehog",
+     "value": 1991,
+     "source": "https://de.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991)"
+    },
+    {
+     "name": "Lemmings",
+     "value": 1991,
+     "source": "https://de.wikipedia.org/wiki/Lemmings_(Computerspiel)"
+    },
+    {
+     "name": "Monkey Island",
+     "value": 1990,
+     "source": "https://de.wikipedia.org/wiki/The_Secret_of_Monkey_Island"
+    },
+    {
+     "name": "Uno",
+     "value": 1971,
+     "source": "https://de.wikipedia.org/wiki/Uno_(Kartenspiel)"
+    },
+    {
+     "name": "Monopoly",
+     "value": 1935,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Twister",
+     "value": 1966,
+     "source": "https://de.wikipedia.org/wiki/Twister_(Spiel)"
+    },
+    {
+     "name": "Mario Kart 8",
+     "value": 2014,
+     "source": "https://de.wikipedia.org/wiki/Mario_Kart_8"
+    },
+    {
+     "name": "Animal Crossing: New Horizons",
+     "value": 2020,
+     "source": "https://de.wikipedia.org/wiki/Animal_Crossing:_New_Horizons"
+    },
+    {
+     "name": "GTA V",
+     "value": 2013,
+     "source": "https://de.wikipedia.org/wiki/Grand_Theft_Auto_V"
+    },
+    {
+     "name": "Die Sims",
+     "value": 2000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pokémon Rot und Blau",
+     "value": 1996,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Angry Birds",
+     "value": 2009,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tomb Raider",
+     "value": 1996,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "The Legend of Zelda",
+     "value": 1986,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Catan",
+     "value": 1995,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "buecher",
+   "emoji": "📚",
+   "title": "Bücher",
+   "question": "Seit wann gibt es das Buch?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 4,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Harry Potter und der Stein der Weisen",
+     "value": 1997,
+     "source": "https://de.wikipedia.org/wiki/Harry_Potter_und_der_Stein_der_Weisen"
+    },
+    {
+     "name": "Der kleine Prinz",
+     "value": 1943,
+     "source": "https://de.wikipedia.org/wiki/Der_kleine_Prinz"
+    },
+    {
+     "name": "Pippi Langstrumpf",
+     "value": 1945,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Die kleine Raupe Nimmersatt",
+     "value": 1969,
+     "source": "https://de.wikipedia.org/wiki/Die_kleine_Raupe_Nimmersatt"
+    },
+    {
+     "name": "Momo",
+     "value": 1973,
+     "source": "https://de.wikipedia.org/wiki/Momo_(Roman)"
+    },
+    {
+     "name": "Der Herr der Ringe",
+     "value": 1954,
+     "source": "https://de.wikipedia.org/wiki/Der_Herr_der_Ringe"
+    },
+    {
+     "name": "Der Hobbit",
+     "value": 1937,
+     "source": "https://de.wikipedia.org/wiki/Der_Hobbit"
+    },
+    {
+     "name": "Der Struwwelpeter",
+     "value": 1845,
+     "source": "https://de.wikipedia.org/wiki/Struwwelpeter"
+    },
+    {
+     "name": "Max und Moritz",
+     "value": 1865,
+     "source": "https://de.wikipedia.org/wiki/Max_und_Moritz"
+    },
+    {
+     "name": "Alice im Wunderland",
+     "value": 1865,
+     "source": "https://de.wikipedia.org/wiki/Alice_im_Wunderland"
+    },
+    {
+     "name": "Die Schatzinsel",
+     "value": 1883,
+     "source": "https://de.wikipedia.org/wiki/Die_Schatzinsel"
+    },
+    {
+     "name": "Das Parfum",
+     "value": 1985,
+     "source": "https://de.wikipedia.org/wiki/Das_Parfum"
+    },
+    {
+     "name": "Der Name der Rose",
+     "value": 1980,
+     "source": "https://de.wikipedia.org/wiki/Der_Name_der_Rose"
+    },
+    {
+     "name": "Sakrileg",
+     "value": 2003,
+     "source": "https://de.wikipedia.org/wiki/Sakrileg_(Roman)"
+    },
+    {
+     "name": "Die Tribute von Panem",
+     "value": 2008,
+     "source": "https://de.wikipedia.org/wiki/Die_Tribute_von_Panem"
+    },
+    {
+     "name": "Der Grüffelo",
+     "value": 1999,
+     "source": "https://de.wikipedia.org/wiki/Der_Grüffelo"
+    },
+    {
+     "name": "Emil und die Detektive",
+     "value": 1928,
+     "source": "https://de.wikipedia.org/wiki/Emil_und_die_Detektive"
+    },
+    {
+     "name": "Die Verwandlung",
+     "value": 1915,
+     "source": "https://de.wikipedia.org/wiki/Die_Verwandlung"
+    },
+    {
+     "name": "Dracula",
+     "value": 1897,
+     "source": "https://de.wikipedia.org/wiki/Dracula_(Roman)"
+    },
+    {
+     "name": "Frankenstein",
+     "value": 1818,
+     "source": "https://de.wikipedia.org/wiki/Frankenstein_(Roman)"
+    },
+    {
+     "name": "Die Physiker",
+     "value": 1962,
+     "source": "https://de.wikipedia.org/wiki/Die_Physiker"
+    },
+    {
+     "name": "Der Besuch der alten Dame",
+     "value": 1956,
+     "source": "https://de.wikipedia.org/wiki/Der_Besuch_der_alten_Dame"
+    },
+    {
+     "name": "Homo faber",
+     "value": 1957,
+     "source": "https://de.wikipedia.org/wiki/Homo_faber_(Roman)"
+    },
+    {
+     "name": "Stolz und Vorurteil",
+     "value": 1813,
+     "source": "https://de.wikipedia.org/wiki/Stolz_und_Vorurteil"
+    },
+    {
+     "name": "Moby-Dick",
+     "value": 1851,
+     "source": "https://de.wikipedia.org/wiki/Moby-Dick"
+    },
+    {
+     "name": "Der alte Mann und das Meer",
+     "value": 1952,
+     "source": "https://de.wikipedia.org/wiki/Der_alte_Mann_und_das_Meer"
+    },
+    {
+     "name": "Die drei Musketiere",
+     "value": 1844,
+     "source": "https://de.wikipedia.org/wiki/Die_drei_Musketiere"
+    },
+    {
+     "name": "Nils Holgersson",
+     "value": 1906,
+     "source": "https://de.wikipedia.org/wiki/Die_wunderbare_Reise_des_kleinen_Nils_Holgersson_mit_den_Wildgänsen"
+    },
+    {
+     "name": "Das Dschungelbuch",
+     "value": 1894,
+     "source": "https://de.wikipedia.org/wiki/Das_Dschungelbuch"
+    },
+    {
+     "name": "Es",
+     "value": 1986,
+     "source": "https://de.wikipedia.org/wiki/Es_(Roman)"
+    },
+    {
+     "name": "Ronja Räubertochter",
+     "value": 1981,
+     "source": "https://de.wikipedia.org/wiki/Ronja_Räubertochter"
+    },
+    {
+     "name": "Der Räuber Hotzenplotz",
+     "value": 1962,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Die unendliche Geschichte",
+     "value": 1979,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pinocchio",
+     "value": 1883,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Shades of Grey",
+     "value": 2011,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "bruecken",
+   "emoji": "🌉",
+   "title": "Brücken",
+   "question": "Wie lang ist die Brücke?",
+   "up": "Länger",
+   "down": "Kürzer",
+   "unit": "Meter",
+   "gap": 1.1,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Golden Gate Bridge",
+     "value": 2737,
+     "source": "https://de.wikipedia.org/wiki/Golden_Gate_Bridge"
+    },
+    {
+     "name": "Tower Bridge",
+     "value": 244,
+     "source": "https://de.wikipedia.org/wiki/Tower_Bridge"
+    },
+    {
+     "name": "Brooklyn Bridge",
+     "value": 1825,
+     "source": "https://de.wikipedia.org/wiki/Brooklyn_Bridge"
+    },
+    {
+     "name": "Kapellbrücke Luzern",
+     "value": 205,
+     "source": "https://de.wikipedia.org/wiki/Kapellbrücke"
+    },
+    {
+     "name": "Rialtobrücke",
+     "value": 48,
+     "source": "https://de.wikipedia.org/wiki/Rialtobrücke"
+    },
+    {
+     "name": "Karlsbrücke Prag",
+     "value": 516,
+     "source": "https://de.wikipedia.org/wiki/Karlsbrücke"
+    },
+    {
+     "name": "Öresundbrücke",
+     "value": 7845,
+     "source": "https://de.wikipedia.org/wiki/Öresundbrücke"
+    },
+    {
+     "name": "Akashi-Kaikyō-Brücke",
+     "value": 3911,
+     "source": "https://de.wikipedia.org/wiki/Akashi-Kaikyō-Brücke"
+    },
+    {
+     "name": "Millau-Viadukt",
+     "value": 2460,
+     "source": "https://de.wikipedia.org/wiki/Viaduc_de_Millau"
+    },
+    {
+     "name": "Landwasserviadukt",
+     "value": 136,
+     "source": "https://de.wikipedia.org/wiki/Landwasserviadukt"
+    },
+    {
+     "name": "Ganterbrücke",
+     "value": 678,
+     "source": "https://de.wikipedia.org/wiki/Ganterbrücke"
+    },
+    {
+     "name": "Harbour Bridge Sydney",
+     "value": 1149,
+     "source": "https://de.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+    },
+    {
+     "name": "Pont du Gard",
+     "value": 275,
+     "source": "https://de.wikipedia.org/wiki/Pont_du_Gard"
+    },
+    {
+     "name": "Triftbrücke",
+     "value": 170,
+     "source": "https://de.wikipedia.org/wiki/Triftbrücke"
+    },
+    {
+     "name": "Ponte Vecchio",
+     "value": 95,
+     "source": "https://de.wikipedia.org/wiki/Ponte_Vecchio"
+    },
+    {
+     "name": "Köhlbrandbrücke",
+     "value": 3618,
+     "source": "https://de.wikipedia.org/wiki/Köhlbrandbrücke"
+    },
+    {
+     "name": "Wiesener Viadukt",
+     "value": 204,
+     "source": "https://de.wikipedia.org/wiki/Wiesener_Viadukt"
+    },
+    {
+     "name": "Kirchenfeldbrücke Bern",
+     "value": 229,
+     "source": "https://de.wikipedia.org/wiki/Kirchenfeldbrücke"
+    },
+    {
+     "name": "Mittlere Brücke Basel",
+     "value": 192,
+     "source": "https://de.wikipedia.org/wiki/Mittlere_Brücke"
+    },
+    {
+     "name": "Charles-Kuonen-Hängebrücke",
+     "value": 494,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Galatabrücke Istanbul",
+     "value": 490,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "erfindungen",
+   "emoji": "💡",
+   "title": "Erfindungen",
+   "question": "Seit wann gibt es das?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 4,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Buchdruck in Europa",
+     "value": 1450,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dampflok",
+     "value": 1804,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fahrrad (Laufrad)",
+     "value": 1817,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Blindenschrift",
+     "value": 1825,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Telefon",
+     "value": 1876,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Glühbirne von Edison",
+     "value": 1879,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Auto von Benz",
+     "value": 1886,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Coca-Cola",
+     "value": 1886,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Reissverschluss",
+     "value": 1893,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Röntgenbild",
+     "value": 1895,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Aspirin",
+     "value": 1899,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Teddybär",
+     "value": 1902,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Motorflugzeug",
+     "value": 1903,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Teebeutel",
+     "value": 1908,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Penicillin",
+     "value": 1928,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Nylonstrumpf",
+     "value": 1940,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mikrowelle",
+     "value": 1946,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Barbie",
+     "value": 1959,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Antibabypille",
+     "value": 1960,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Geldautomat",
+     "value": 1967,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zauberwürfel",
+     "value": 1974,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Post-it",
+     "value": 1980,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Musik-CD",
+     "value": 1982,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Nintendo Game Boy",
+     "value": 1989,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "SMS",
+     "value": 1992,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "iPhone",
+     "value": 2007,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "WhatsApp",
+     "value": 2009,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wikipedia",
+     "value": 2001,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "YouTube",
+     "value": 2005,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Facebook",
+     "value": 2004,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "ChatGPT",
+     "value": 2022,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sackmesser von Victorinox",
+     "value": 1891,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Streichholz",
+     "value": 1826,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Playmobil",
+     "value": 1974,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Walkman",
+     "value": 1979,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dynamit",
+     "value": 1866,
+     "source": "https://de.wikipedia.org/wiki/Dynamit"
+    },
+    {
+     "name": "Der Gummibär",
+     "value": 1922,
+     "source": "https://de.wikipedia.org/wiki/Gummibär"
+    },
+    {
+     "name": "Zahnbürste mit Nylonborsten",
+     "value": 1938,
+     "source": "https://de.wikipedia.org/wiki/Zahnbürste"
+    },
+    {
+     "name": "Das erste Glas Nutella",
+     "value": 1964,
+     "source": "https://de.wikipedia.org/wiki/Nutella"
+    },
+    {
+     "name": "Das World Wide Web am CERN",
+     "value": 1989,
+     "source": "https://de.wikipedia.org/wiki/World_Wide_Web"
+    }
+   ]
+  },
+  {
+   "id": "schweiz_jahr",
+   "emoji": "🧀",
+   "title": "Schweizer Geschichte",
+   "question": "Wann war das?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 3,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Schlacht am Morgarten",
+     "value": 1315,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schlacht bei Sempach",
+     "value": 1386,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schlacht bei Marignano",
+     "value": 1515,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rotes Kreuz gegründet",
+     "value": 1863,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Erstbesteigung Matterhorn",
+     "value": 1865,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bundesstaat Schweiz",
+     "value": 1848,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rigi-Bahn",
+     "value": 1871,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gotthard-Bahntunnel",
+     "value": 1882,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Jungfraubahn bis aufs Joch",
+     "value": 1912,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Olympia in St. Moritz (erstes Mal)",
+     "value": 1928,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Landi in Zürich",
+     "value": 1939,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fussball-WM in der Schweiz",
+     "value": 1954,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Frauenstimmrecht",
+     "value": 1971,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gotthard-Strassentunnel",
+     "value": 1980,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kanton Jura",
+     "value": 1979,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Erste Bundesrätin",
+     "value": 1984,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Céline Dion gewinnt für die Schweiz",
+     "value": 1988,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Swissair-Grounding",
+     "value": 2001,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "UNO-Beitritt",
+     "value": 2002,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Expo.02",
+     "value": 2002,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fussball-EM in der Schweiz (Männer)",
+     "value": 2008,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gotthard-Basistunnel",
+     "value": 2016,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Nemo gewinnt den ESC",
+     "value": 2024,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "AHV eingeführt",
+     "value": 1948,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schweizer Fernsehen startet",
+     "value": 1953,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Autobahnvignette",
+     "value": 1985,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Lötschberg-Basistunnel",
+     "value": 2007,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Erste Street Parade",
+     "value": 1992,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Der Schweizer Franken wird eingeführt",
+     "value": 1850,
+     "source": "https://de.wikipedia.org/wiki/Schweizer_Franken"
+    },
+    {
+     "name": "Der Zoo Basel öffnet",
+     "value": 1874,
+     "source": "https://de.wikipedia.org/wiki/Zoo_Basel"
+    },
+    {
+     "name": "Das erste «Heidi»-Buch erscheint",
+     "value": 1880,
+     "source": "https://de.wikipedia.org/wiki/Heidi_(Roman)"
+    },
+    {
+     "name": "Das Landesmuseum in Zürich öffnet",
+     "value": 1898,
+     "source": "https://de.wikipedia.org/wiki/Landesmuseum_Zürich"
+    },
+    {
+     "name": "Die erste Toblerone",
+     "value": 1908,
+     "source": "https://de.wikipedia.org/wiki/Toblerone"
+    },
+    {
+     "name": "Die Migros wird gegründet",
+     "value": 1925,
+     "source": "https://de.wikipedia.org/wiki/Migros"
+    },
+    {
+     "name": "Die Swissair wird gegründet",
+     "value": 1931,
+     "source": "https://de.wikipedia.org/wiki/Swissair"
+    },
+    {
+     "name": "Ricola mischt den Kräuterzucker",
+     "value": 1940,
+     "source": "https://de.wikipedia.org/wiki/Ricola"
+    },
+    {
+     "name": "Rivella Rot kommt auf den Markt",
+     "value": 1952,
+     "source": "https://de.wikipedia.org/wiki/Rivella"
+    },
+    {
+     "name": "Die erste Swatch",
+     "value": 1983,
+     "source": "https://de.wikipedia.org/wiki/Swatch"
+    },
+    {
+     "name": "Die Zürcher S-Bahn fährt los",
+     "value": 1990,
+     "source": "https://de.wikipedia.org/wiki/S-Bahn_Zürich"
+    }
+   ]
+  },
+  {
+   "id": "songs",
+   "emoji": "🎵",
+   "title": "Hits",
+   "question": "Aus welchem Jahr ist das Lied?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 2,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Jailhouse Rock",
+     "value": 1957,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Yesterday",
+     "value": 1965,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Griechischer Wein",
+     "value": 1974,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bohemian Rhapsody",
+     "value": 1975,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dancing Queen",
+     "value": 1976,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Stayin’ Alive",
+     "value": 1977,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Y.M.C.A.",
+     "value": 1978,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Major Tom",
+     "value": 1982,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Billie Jean",
+     "value": 1983,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "99 Luftballons",
+     "value": 1983,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Last Christmas",
+     "value": 1984,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Take On Me",
+     "value": 1985,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "The Final Countdown",
+     "value": 1986,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Never Gonna Give You Up",
+     "value": 1987,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Verdammt, ich lieb’ dich",
+     "value": 1990,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Smells Like Teen Spirit",
+     "value": 1991,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "I Will Always Love You (Whitney Houston)",
+     "value": 1992,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "All I Want for Christmas Is You",
+     "value": 1994,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Macarena",
+     "value": 1995,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wannabe",
+     "value": 1996,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "My Heart Will Go On",
+     "value": 1997,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Baby One More Time",
+     "value": 1998,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dragostea din tei",
+     "value": 2003,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Umbrella",
+     "value": 2007,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Poker Face",
+     "value": 2008,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Waka Waka",
+     "value": 2010,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Atemlos durch die Nacht",
+     "value": 2013,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Happy",
+     "value": 2013,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Despacito",
+     "value": 2017,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Shape of You",
+     "value": 2017,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Flowers",
+     "value": 2023,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Imagine",
+     "value": 1971,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Waterloo",
+     "value": 1974,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gangnam Style",
+     "value": 2012,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "tempo",
+   "emoji": "💨",
+   "title": "Vollgas",
+   "question": "Wie schnell ist es höchstens, ungefähr?",
+   "up": "Schneller",
+   "down": "Langsamer",
+   "unit": "Kilometer pro Stunde",
+   "gap": 1.15,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Usain Bolt",
+     "value": 44,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gepard",
+     "value": 110,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Windhund",
+     "value": 70,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rennpferd",
+     "value": 70,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hauskatze",
+     "value": 48,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Feldhase",
+     "value": 70,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Elefant",
+     "value": 40,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Giraffe",
+     "value": 55,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wanderfalke im Sturzflug",
+     "value": 320,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Formel-1-Auto",
+     "value": 370,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "TGV im Alltag",
+     "value": 320,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "SBB-Zug im Alltag",
+     "value": 200,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Passagierflugzeug",
+     "value": 900,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Concorde",
+     "value": 2180,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schall in der Luft",
+     "value": 1235,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Galápagos-Schildkröte",
+     "value": 0.3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Spaziergänger",
+     "value": 5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Biene",
+     "value": 30,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Skirennfahrer am Lauberhorn",
+     "value": 160,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Velo-Profi im Sprint",
+     "value": 75,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eishockey-Puck",
+     "value": 175,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tennis-Aufschlag",
+     "value": 260,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Internationale Raumstation",
+     "value": 27600,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Erde um die Sonne",
+     "value": 107000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fallschirmspringer im freien Fall",
+     "value": 200,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Strauss",
+     "value": 70,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Delfin",
+     "value": 55,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Töffli",
+     "value": 30,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sessellift",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Regentropfen",
+     "value": 30,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Golfball",
+     "value": 340,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wildschwein im Galopp",
+     "value": 40,
+     "source": "https://de.wikipedia.org/wiki/Wildschwein"
+    },
+    {
+     "name": "Rotes Känguru",
+     "value": 60,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rolltreppe",
+     "value": 1.8,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Speedskifahrer",
+     "value": 255,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bob im Eiskanal",
+     "value": 150,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Stubenfliege",
+     "value": 7,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Haushuhn auf der Flucht",
+     "value": 14,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rakete auf dem Weg zum Mond",
+     "value": 39000,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "anzahl",
+   "emoji": "🔢",
+   "title": "Zählen bitte!",
+   "question": "Wie viele sind es?",
+   "up": "Mehr",
+   "down": "Weniger",
+   "unit": "Stück",
+   "gap": 1.1,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Tasten am Klavier",
+     "value": 88,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Karten beim Jassen",
+     "value": 36,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Felder auf dem Schachbrett",
+     "value": 64,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zähne eines Erwachsenen",
+     "value": 32,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Milchzähne",
+     "value": 20,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Knochen im Menschen",
+     "value": 206,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Saiten der Geige",
+     "value": 4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Saiten der Konzertharfe",
+     "value": 47,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kantone der Schweiz",
+     "value": 26,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bundesräte",
+     "value": 7,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Beine einer Spinne",
+     "value": 8,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Beine von drei Ameisen",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Augen auf einem Würfel",
+     "value": 21,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Karten beim klassischen UNO",
+     "value": 108,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Felder beim Monopoly",
+     "value": 40,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wochen im Jahr",
+     "value": 52,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Minuten an einem Tag",
+     "value": 1440,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sekunden in einer Stunde",
+     "value": 3600,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Türchen am Adventskalender",
+     "value": 24,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Löcher auf dem Golfplatz",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sterne auf der EU-Fahne",
+     "value": 12,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sterne auf der US-Flagge",
+     "value": 50,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Streifen auf der US-Flagge",
+     "value": 13,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dominosteine im Spiel",
+     "value": 28,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Stufen der Niesentreppe",
+     "value": 11674,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Teile eines 1000er-Puzzles",
+     "value": 1000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Heilige Drei Könige",
+     "value": 3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rentiere am Schlitten mit Rudolf",
+     "value": 9,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Höchstpunkte mit drei Dartpfeilen",
+     "value": 180,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Punkte beim Jass ohne Match",
+     "value": 157,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Speisen, die Raupe Nimmersatt frisst",
+     "value": 26,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kerzen am Adventskranz",
+     "value": 4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kugeln beim Pool-Billard",
+     "value": 16,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fussballer auf dem Feld",
+     "value": 22,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Räder von zehn Dreirädern",
+     "value": 30,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kegel beim Bowling",
+     "value": 10,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tage im Schaltjahr",
+     "value": 366,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Saiten der Gitarre",
+     "value": 6,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schweizer am Rütli laut Sage",
+     "value": 3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bundesstaaten der USA",
+     "value": 50,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Farbfelder am Zauberwürfel",
+     "value": 54,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Karten im Pokerspiel",
+     "value": 52,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "dauer",
+   "emoji": "⏱️",
+   "title": "Geduld!",
+   "question": "Wie lange dauert es, ungefähr?",
+   "up": "Länger",
+   "down": "Kürzer",
+   "unit": "Minuten",
+   "gap": 1.15,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Fussballspiel ohne Pause",
+     "value": 90,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zähne putzen",
+     "value": 2,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dreiminuten-Ei",
+     "value": 3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ein Tag",
+     "value": 1440,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eine Woche",
+     "value": 10080,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ein Schaltjahr",
+     "value": 527040,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eine Boxrunde bei den Profis",
+     "value": 3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ein Drittel im Eishockey",
+     "value": 20,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eine Halbzeit im Handball",
+     "value": 30,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ein ganzes Rugbyspiel",
+     "value": 80,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eine Runde der Raumstation um die Erde",
+     "value": 93,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Licht von der Sonne zur Erde",
+     "value": 8.3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Untergang der Titanic",
+     "value": 160,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mondspaziergang von Armstrong",
+     "value": 150,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mondflug Apollo 11, hin und zurück",
+     "value": 11720,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Beethovens Neunte",
+     "value": 70,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ravels «Bolero»",
+     "value": 15,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "«Bohemian Rhapsody»",
+     "value": 6,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Alle vier Opern vom «Ring»",
+     "value": 900,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ein Huhn schlüpft aus (Brutzeit)",
+     "value": 30240,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Weihnachten bis Silvester",
+     "value": 8640,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Adventskalender, erstes bis letztes Türchen",
+     "value": 33120,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Der ganze Februar im Normaljahr",
+     "value": 40320,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dinner for One (deutsche Fassung)",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kinofilm «Titanic»",
+     "value": 194,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Der kürzeste Linienflug der Welt",
+     "value": 1.5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ein Spiel in der NBA",
+     "value": 48,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eine Lektion in der Schule",
+     "value": 45,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sonnenfinsternis, höchstens",
+     "value": 7.5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schwangerschaft beim Elefanten",
+     "value": 950000,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "damals",
+   "emoji": "🎩",
+   "title": "Berühmte von früher",
+   "question": "In welchem Jahr ist die Person geboren?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 3,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Wolfgang Amadeus Mozart",
+     "value": 1756,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ludwig van Beethoven",
+     "value": 1770,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Johann Sebastian Bach",
+     "value": 1685,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Albert Einstein",
+     "value": 1879,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Leonardo da Vinci",
+     "value": 1452,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Napoleon",
+     "value": 1769,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Goethe",
+     "value": 1749,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Friedrich Schiller",
+     "value": 1759,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "William Shakespeare",
+     "value": 1564,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Marie Curie",
+     "value": 1867,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Christoph Kolumbus",
+     "value": 1451,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Martin Luther",
+     "value": 1483,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Michelangelo",
+     "value": 1475,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pablo Picasso",
+     "value": 1881,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Vincent van Gogh",
+     "value": 1853,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Claude Monet",
+     "value": 1840,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Charles Darwin",
+     "value": 1809,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sigmund Freud",
+     "value": 1856,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mahatma Gandhi",
+     "value": 1869,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mutter Teresa",
+     "value": 1910,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Queen Elizabeth II",
+     "value": 1926,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Queen Victoria",
+     "value": 1819,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kaiserin Sisi",
+     "value": 1837,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Johann Heinrich Pestalozzi",
+     "value": 1746,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "General Dufour",
+     "value": 1787,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Walt Disney",
+     "value": 1901,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Agatha Christie",
+     "value": 1890,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Astrid Lindgren",
+     "value": 1907,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Karl May",
+     "value": 1842,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Levi Strauss (Jeans)",
+     "value": 1829,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Thomas Edison",
+     "value": 1847,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rembrandt",
+     "value": 1606,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Joseph Haydn",
+     "value": 1732,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Neil Armstrong",
+     "value": 1930,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hans Christian Andersen",
+     "value": 1805,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Marie-Antoinette",
+     "value": 1755,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ludwig XIV., der Sonnenkönig",
+     "value": 1638,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Antonio Vivaldi",
+     "value": 1678,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Frédéric Chopin",
+     "value": 1810,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Maria Montessori",
+     "value": 1870,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Louis Armstrong",
+     "value": 1901,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Alfred Hitchcock",
+     "value": 1899,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Coco Chanel",
+     "value": 1883,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Edith Piaf",
+     "value": 1915,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "figuren",
+   "emoji": "🦆",
+   "title": "Comics und Trickfiguren",
+   "question": "Seit wann gibt es die Figur?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 3,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Micky Maus",
+     "value": 1928,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Donald Duck",
+     "value": 1934,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dagobert Duck",
+     "value": 1947,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pumuckl",
+     "value": 1962,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Asterix",
+     "value": 1959,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tim und Struppi",
+     "value": 1929,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Die Schlümpfe",
+     "value": 1958,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Garfield",
+     "value": 1978,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Snoopy",
+     "value": 1950,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Globi",
+     "value": 1932,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Papa Moll",
+     "value": 1952,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Superman",
+     "value": 1938,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Batman",
+     "value": 1939,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Spider-Man",
+     "value": 1962,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Popeye",
+     "value": 1929,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bugs Bunny",
+     "value": 1940,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Lucky Luke",
+     "value": 1946,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Der rosarote Panther",
+     "value": 1963,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hello Kitty",
+     "value": 1974,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Barbapapa",
+     "value": 1970,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Biene Maja",
+     "value": 1912,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pingu im Schweizer Fernsehen",
+     "value": 1990,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Paddington Bär",
+     "value": 1958,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Winnie Puuh",
+     "value": 1926,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pikachu",
+     "value": 1996,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kermit der Frosch",
+     "value": 1955,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Teletubbies",
+     "value": 1997,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Die Minions",
+     "value": 2010,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wonder Woman",
+     "value": 1941,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Benjamin Blümchen",
+     "value": 1977,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schellen-Ursli",
+     "value": 1945,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Unser Sandmännchen",
+     "value": 1959,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Peter Pan",
+     "value": 1904,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wallace und Gromit",
+     "value": 1989,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fix und Foxi",
+     "value": 1953,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Krümelmonster",
+     "value": 1969,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Heidi als Trickfilmserie",
+     "value": 1974,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Shaun das Schaf",
+     "value": 1995,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "eroeffnet",
+   "emoji": "🎀",
+   "title": "Band durchschneiden",
+   "question": "Seit welchem Jahr steht oder fährt es?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 3,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Eiffelturm",
+     "value": 1889,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Freiheitsstatue",
+     "value": 1886,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Brandenburger Tor",
+     "value": 1791,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Golden Gate Bridge",
+     "value": 1937,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Opernhaus Sydney",
+     "value": 1973,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Empire State Building",
+     "value": 1931,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Burj Khalifa",
+     "value": 2010,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Glaspyramide beim Louvre",
+     "value": 1989,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tower Bridge",
+     "value": 1894,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "London Eye",
+     "value": 2000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Atomium in Brüssel",
+     "value": 1958,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Brooklyn Bridge",
+     "value": 1883,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Triumphbogen in Paris",
+     "value": 1836,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fernsehturm Berlin",
+     "value": 1969,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Suezkanal",
+     "value": 1869,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Panamakanal",
+     "value": 1914,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Disneyland Kalifornien",
+     "value": 1955,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Disneyland Paris",
+     "value": 1992,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Europa-Park",
+     "value": 1975,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bundeshaus in Bern",
+     "value": 1902,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zoo Zürich",
+     "value": 1929,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Verkehrshaus Luzern",
+     "value": 1959,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Swissminiatur in Melide",
+     "value": 1959,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Freilichtmuseum Ballenberg",
+     "value": 1978,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Säntis-Schwebebahn",
+     "value": 1935,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hallenstadion Zürich",
+     "value": 1939,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Elbphilharmonie Hamburg",
+     "value": 2017,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Guggenheim-Museum Bilbao",
+     "value": 1997,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "CN Tower in Toronto",
+     "value": 1976,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Christusstatue in Rio",
+     "value": 1931,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eurotunnel",
+     "value": 1994,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hollywood-Schriftzug",
+     "value": 1923,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Weisses Haus",
+     "value": 1800,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Space Needle in Seattle",
+     "value": 1962,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pilatusbahn",
+     "value": 1889,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gurtenbahn in Bern",
+     "value": 1899,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Londoner U-Bahn",
+     "value": 1863,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pariser Metro",
+     "value": 1900,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Uhrturm von Big Ben",
+     "value": 1859,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wiener Riesenrad",
+     "value": 1897,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "tiefe",
+   "emoji": "🤿",
+   "title": "Ganz unten",
+   "question": "Wie tief ist es?",
+   "up": "Tiefer",
+   "down": "Weniger tief",
+   "unit": "Meter",
+   "gap": 1.12,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Bodensee",
+     "value": 251,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Genfersee",
+     "value": 310,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Lago Maggiore",
+     "value": 372,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Comersee",
+     "value": 425,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Vierwaldstättersee",
+     "value": 214,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zürichsee",
+     "value": 136,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Walensee",
+     "value": 151,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bielersee",
+     "value": 74,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Greifensee",
+     "value": 32,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hallwilersee",
+     "value": 47,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Murtensee",
+     "value": 45,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Brienzersee",
+     "value": 260,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Luganersee",
+     "value": 288,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zugersee",
+     "value": 198,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Baikalsee",
+     "value": 1642,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Loch Ness",
+     "value": 230,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Marianengraben",
+     "value": 10984,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wrack der Titanic",
+     "value": 3800,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Grand Canyon",
+     "value": 1800,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tauchgang eines Kaiserpinguins",
+     "value": 564,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rekordtaucher, der Cuvier-Schnabelwal",
+     "value": 2992,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gotthard-Basistunnel unter dem Fels",
+     "value": 2300,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tiefstes Bohrloch der Welt",
+     "value": 12262,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sprungbecken beim Turmspringen",
+     "value": 5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Metrostation Arsenalna in Kiew",
+     "value": 105,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ägerisee",
+     "value": 83,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Oberer See (USA/Kanada)",
+     "value": 406,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "groesse",
+   "emoji": "📏",
+   "title": "Meterband",
+   "question": "Wie lang oder hoch ist es, ungefähr?",
+   "up": "Grösser",
+   "down": "Kleiner",
+   "unit": "Zentimeter",
+   "gap": 1.12,
+   "kind": "value",
+   "items": [
+    {
+     "name": "A4-Blatt, lange Seite",
+     "value": 29.7,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Breite des Fussballtors",
+     "value": 732,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Höhe des Fussballtors",
+     "value": 244,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tischtennistisch",
+     "value": 274,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tennisplatz",
+     "value": 2377,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Olympisches Schwimmbecken",
+     "value": 5000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kreditkarte",
+     "value": 8.6,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Durchmesser einer CD",
+     "value": 12,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Alphorn",
+     "value": 350,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Blauwal",
+     "value": 3000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Erster Smart",
+     "value": 250,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "VW Käfer",
+     "value": 408,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bowlingbahn bis zum ersten Kegel",
+     "value": 1829,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Abstand beim Elfmeter",
+     "value": 1100,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Basketballkorb über dem Boden",
+     "value": 305,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Jumbo-Jet",
+     "value": 7070,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kreuzfahrtschiff Titanic",
+     "value": 26900,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hochsprung-Weltrekord Männer",
+     "value": 245,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Weitsprung-Weltrekord Männer",
+     "value": 895,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Durchmesser vom Fünfliber",
+     "value": 3.1,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Durchmesser vom Einfränkler",
+     "value": 2.3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Netz beim Männer-Volleyball",
+     "value": 243,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Barbie",
+     "value": 29,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Lego-Männchen",
+     "value": 4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Oscar-Statue",
+     "value": 34,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fussball-WM-Pokal",
+     "value": 37,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Manneken Pis in Brüssel",
+     "value": 55,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kleine Meerjungfrau in Kopenhagen",
+     "value": 125,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "David von Michelangelo",
+     "value": 517,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mona Lisa, Höhe des Bildes",
+     "value": 77,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Giraffe",
+     "value": 550,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zunge der Giraffe",
+     "value": 45,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bienenelfe, kleinster Vogel",
+     "value": 6,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Netz beim Tennis, in der Mitte",
+     "value": 91,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Durchmesser vom Fussball",
+     "value": 22,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Piccoloflöte",
+     "value": 32,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kontrabass",
+     "value": 180,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zehnmeterturm im Schwimmbad",
+     "value": 1000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Freiheitsstatue ohne Sockel",
+     "value": 4600,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Feuersalamander",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "gramm",
+   "emoji": "⚖️",
+   "title": "Auf der Küchenwaage",
+   "question": "Wie schwer ist es, ungefähr?",
+   "up": "Schwerer",
+   "down": "Leichter",
+   "unit": "Gramm",
+   "gap": 1.15,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Fussball",
+     "value": 430,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tennisball",
+     "value": 58,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tischtennisball",
+     "value": 2.7,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Golfball",
+     "value": 46,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fünfliber",
+     "value": 13.2,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Einfränkler",
+     "value": 4.4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zweifränkler",
+     "value": 8.8,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fünfräppler",
+     "value": 1.8,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zehnräppler",
+     "value": 3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Basketball",
+     "value": 620,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Volleyball",
+     "value": 270,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eishockey-Puck",
+     "value": 165,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Curlingstein",
+     "value": 19000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hühnerei",
+     "value": 60,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Straussenei",
+     "value": 1500,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Bienenelfe, kleinster Vogel",
+     "value": 1.8,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Raclettelaib",
+     "value": 6000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Emmentaler-Laib",
+     "value": 90000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Normale Tafel Schokolade",
+     "value": 100,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Unspunnenstein",
+     "value": 83500,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hammer beim Hammerwerfen (Männer)",
+     "value": 7260,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Speer beim Speerwerfen (Männer)",
+     "value": 800,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Diskus (Männer)",
+     "value": 2000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kugel beim Kugelstossen (Frauen)",
+     "value": 4000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fussball-WM-Pokal",
+     "value": 6175,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Oscar-Statue",
+     "value": 3856,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Goldbarren aus dem Film",
+     "value": 12500,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Federball",
+     "value": 5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "A4-Blatt Papier",
+     "value": 5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Honigbiene",
+     "value": 0.1,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Baseball",
+     "value": 145,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Liter Milch ohne Packung",
+     "value": 1030,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Würfelzucker",
+     "value": 4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Spanisches Nüssli mit Schale",
+     "value": 2,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mandarine",
+     "value": 80,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gehirn eines Erwachsenen",
+     "value": 1400,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zwergspitzmaus",
+     "value": 4,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "schlaf",
+   "emoji": "😴",
+   "title": "Schlafmützen",
+   "question": "Wie lange schläft es am Tag, ungefähr?",
+   "up": "Länger",
+   "down": "Kürzer",
+   "unit": "Stunden",
+   "gap": 1.2,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Koala",
+     "value": 20,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kleine Braune Fledermaus",
+     "value": 19.9,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Riesengürteltier",
+     "value": 18.1,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Python",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Neugeborenes Baby",
+     "value": 16,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tiger",
+     "value": 15.8,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eichhörnchen",
+     "value": 14.9,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Goldhamster",
+     "value": 14.3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Löwe",
+     "value": 13.5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ratte",
+     "value": 12.6,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Katze",
+     "value": 12.5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gepard",
+     "value": 12.1,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kaninchen",
+     "value": 8.4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ente",
+     "value": 10.8,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hund",
+     "value": 10.6,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Delfin",
+     "value": 10.4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schimpanse",
+     "value": 9.7,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Meerschweinchen",
+     "value": 9.4,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Erwachsener Mensch",
+     "value": 8,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schwein",
+     "value": 7.8,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ziege",
+     "value": 5.3,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kuh",
+     "value": 3.9,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schaf",
+     "value": 3.8,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Esel",
+     "value": 3.1,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pferd",
+     "value": 2.9,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Giraffe",
+     "value": 1.9,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Afrikanischer Elefant",
+     "value": 2,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kegelrobbe",
+     "value": 6.2,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Nachtaffe",
+     "value": 17,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schulkind",
+     "value": 10,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Frettchen",
+     "value": 14.5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Maus",
+     "value": 12.1,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "zaehne",
+   "emoji": "🦷",
+   "title": "Bitte weit öffnen",
+   "question": "Wie viele Zähne hat es normalerweise?",
+   "up": "Mehr",
+   "down": "Weniger",
+   "unit": "Zähne",
+   "gap": 1.12,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Mensch, erwachsen",
+     "value": 32,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kleinkind mit allen Milchzähnen",
+     "value": 20,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Katze",
+     "value": 30,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hund",
+     "value": 42,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Igel",
+     "value": 36,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Maus",
+     "value": 16,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schwein",
+     "value": 44,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Fuchs",
+     "value": 42,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kaninchen",
+     "value": 28,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eichhörnchen",
+     "value": 22,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Meerschweinchen",
+     "value": 20,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Opossum",
+     "value": 50,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Faultier",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Walross",
+     "value": 18,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hengst",
+     "value": 40,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dachs",
+     "value": 38,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kuh",
+     "value": 32,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eisbär",
+     "value": 42,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Riesengürteltier",
+     "value": 80,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Nilkrokodil",
+     "value": 66,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Grosser Tümmler (Delfin)",
+     "value": 88,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schimpanse",
+     "value": 32,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hyäne",
+     "value": 34,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Löwe",
+     "value": 30,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Maulwurf",
+     "value": 44,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Luchs",
+     "value": 28,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Biber",
+     "value": 20,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tyrannosaurus Rex",
+     "value": 60,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Afrikanischer Elefant mit Stosszähnen",
+     "value": 6,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "weltall",
+   "emoji": "🪐",
+   "title": "Sonne, Mond und Kugeln",
+   "question": "Wie gross ist der Durchmesser?",
+   "up": "Grösser",
+   "down": "Kleiner",
+   "unit": "Kilometer",
+   "gap": 1.06,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Erde",
+     "value": 12742,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mond",
+     "value": 3475,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mars",
+     "value": 6779,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Venus",
+     "value": 12104,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Merkur",
+     "value": 4879,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Jupiter",
+     "value": 139820,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Saturn ohne Ringe",
+     "value": 116460,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Uranus",
+     "value": 50724,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Neptun",
+     "value": 49244,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sonne",
+     "value": 1391400,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pluto",
+     "value": 2377,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Jupitermond Io",
+     "value": 3643,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Jupitermond Europa",
+     "value": 3122,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Jupitermond Ganymed",
+     "value": 5268,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Jupitermond Kallisto",
+     "value": 4821,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Saturnmond Titan",
+     "value": 5150,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zwergplanet Ceres",
+     "value": 940,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Neptunmond Triton",
+     "value": 2707,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Saturnmond Enceladus",
+     "value": 504,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Saturnmond Mimas",
+     "value": 396,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Marsmond Phobos",
+     "value": 22,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Marsmond Deimos",
+     "value": 12,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Plutomond Charon",
+     "value": 1212,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Saturnmond Rhea",
+     "value": 1528,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Uranusmond Titania",
+     "value": 1577,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Saturnmond Iapetus",
+     "value": 1469,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "hitze",
+   "emoji": "🔥",
+   "title": "Heiss, heisser",
+   "question": "Wie heiss ist oder wird es, ungefähr?",
+   "up": "Heisser",
+   "down": "Weniger heiss",
+   "unit": "Grad Celsius",
+   "gap": 1.12,
+   "kind": "value",
+   "items": [
+    {
+     "name": "Kochendes Wasser auf Meereshöhe",
+     "value": 100,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kochendes Wasser auf dem Everest",
+     "value": 70,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mensch, gesund",
+     "value": 37,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Finnische Sauna",
+     "value": 90,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pizzaofen in Neapel",
+     "value": 485,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Oberfläche der Sonne",
+     "value": 5500,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Blitz",
+     "value": 30000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Flüssige Lava",
+     "value": 1100,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Schokolade beginnt zu schmelzen",
+     "value": 32,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hitzerekord der Erde (Death Valley)",
+     "value": 56.7,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Hitzerekord der Schweiz (Grono)",
+     "value": 41.5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Im Kühlschrank",
+     "value": 5,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Kochwäsche",
+     "value": 95,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Blei schmilzt",
+     "value": 327,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Gold schmilzt",
+     "value": 1064,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Silber schmilzt",
+     "value": 962,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Eisen schmilzt",
+     "value": 1538,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Aluminium schmilzt",
+     "value": 660,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Zinn schmilzt",
+     "value": 232,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Wolfram schmilzt",
+     "value": 3422,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Oberfläche der Venus",
+     "value": 464,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Alkohol siedet",
+     "value": 78,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Badewasser",
+     "value": 38,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Guetzli im Backofen",
+     "value": 180,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Innerstes der Sonne",
+     "value": 15000000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pinguin, Körpertemperatur",
+     "value": 39,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Grüntee aufgiessen",
+     "value": 75,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Thermalbad in Leukerbad an der Quelle",
+     "value": 51,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Platin schmilzt",
+     "value": 1768,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Marsmittag am Äquator, höchstens",
+     "value": 20,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "olympia",
+   "emoji": "🏅",
+   "title": "Olympische Spiele",
+   "question": "Wann waren sie dort?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 2,
+   "kind": "year",
+   "items": [
+    {
+     "name": "München",
+     "value": 1972,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sarajevo",
+     "value": 1984,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Barcelona",
+     "value": 1992,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sydney",
+     "value": 2000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Peking (Sommer)",
+     "value": 2008,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Peking (Winter)",
+     "value": 2022,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Lillehammer",
+     "value": 1994,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Calgary",
+     "value": 1988,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Seoul",
+     "value": 1988,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Atlanta",
+     "value": 1996,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Nagano",
+     "value": 1998,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Salt Lake City",
+     "value": 2002,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Turin",
+     "value": 2006,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Vancouver",
+     "value": 2010,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sotschi",
+     "value": 2014,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rio de Janeiro",
+     "value": 2016,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Pyeongchang",
+     "value": 2018,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Mexiko-Stadt",
+     "value": 1968,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Grenoble",
+     "value": 1968,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Sapporo",
+     "value": 1972,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Montreal",
+     "value": 1976,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Moskau",
+     "value": 1980,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rom",
+     "value": 1960,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Melbourne",
+     "value": 1956,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Helsinki",
+     "value": 1952,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Oslo",
+     "value": 1952,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Berlin",
+     "value": 1936,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Garmisch-Partenkirchen",
+     "value": 1936,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Amsterdam",
+     "value": 1928,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Chamonix",
+     "value": 1924,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Stockholm",
+     "value": 1912,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Antwerpen",
+     "value": 1920,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Albertville",
+     "value": 1992,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Athen (erstes Mal)",
+     "value": 1896,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Athen (zuletzt)",
+     "value": 2004,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Squaw Valley",
+     "value": 1960,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Tokio (erstes Mal)",
+     "value": 1964,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "St. Louis",
+     "value": 1904,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "St. Moritz (zweites Mal)",
+     "value": 1948,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Lake Placid (zweites Mal)",
+     "value": 1980,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  },
+  {
+   "id": "weihnachten",
+   "emoji": "🎄",
+   "title": "Weihnachten von früher",
+   "question": "Seit wann gibt es das?",
+   "up": "Später",
+   "down": "Früher",
+   "unit": "",
+   "gap": 3,
+   "kind": "year",
+   "items": [
+    {
+     "name": "Stille Nacht, zum ersten Mal gesungen",
+     "value": 1818,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Jingle Bells",
+     "value": 1857,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "White Christmas",
+     "value": 1942,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rudolph mit der roten Nase",
+     "value": 1939,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "O Tannenbaum in der heutigen Form",
+     "value": 1824,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dinner for One im deutschen Fernsehen",
+     "value": 1963,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Film «Der kleine Lord»",
+     "value": 1980,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Buch «Der Grinch»",
+     "value": 1957,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Film «Der Grinch» mit Jim Carrey",
+     "value": 2000,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Dickens’ Weihnachtsgeschichte",
+     "value": 1843,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Ballett «Der Nussknacker»",
+     "value": 1892,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Adventskranz",
+     "value": 1839,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Der Strohbock von Gävle",
+     "value": 1966,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Driving Home for Christmas",
+     "value": 1986,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Feliz Navidad",
+     "value": 1970,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Do They Know It’s Christmas?",
+     "value": 1984,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Christbaum am Rockefeller Center",
+     "value": 1931,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Film «Der Polarexpress»",
+     "value": 2004,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Film «Schöne Bescherung»",
+     "value": 1989,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Film «Stirb langsam»",
+     "value": 1988,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Let It Snow!",
+     "value": 1945,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Little Drummer Boy",
+     "value": 1941,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Film «Ist das Leben nicht schön?»",
+     "value": 1946,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Rockin’ Around the Christmas Tree",
+     "value": 1958,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Nightmare Before Christmas",
+     "value": 1993,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Film «Klaus»",
+     "value": 2019,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Santa Clause mit Tim Allen",
+     "value": 1994,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Santa Baby",
+     "value": 1953,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Santa Claus Is Coming to Town",
+     "value": 1934,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Film «Buddy – Der Weihnachtself»",
+     "value": 2003,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Merry Christmas Everyone",
+     "value": 1985,
+     "source": "Allgemeinwissen"
+    },
+    {
+     "name": "Film «Liebe braucht keine Ferien»",
+     "value": 2006,
+     "source": "Allgemeinwissen"
+    }
+   ]
+  }
+ ]
+}

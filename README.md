@@ -1,0 +1,77 @@
+![A curling stone on the ice under the lights of a snowy village](docs/images/eisstock.webp)
+
+# Stubespiel
+
+**21 winter party games for one TV and up to ten phones.** Take turns on the ice, draw something ridiculous, or try to convince everyone your answer is the real one. One Mac hosts the evening. Everyone else plays in their phone browser.
+
+[Get the Mac app](https://github.com/ralfboltshauser/stubespiel/releases/latest) · [Browse the games](https://stubespiel.ralfboltshauser.com/en#games) · [Enter a TV code](https://stubespiel.vercel.app/?lang=en)
+
+Deutsch (Schweiz) · English · Français · Italiano · Español
+
+## Play
+
+1. **On the Mac**, download and unzip [Stubespiel for macOS](https://github.com/ralfboltshauser/stubespiel/releases/latest/download/Stubespiel-macOS.zip). Move the app into Applications and open it. Use HDMI or screen mirroring for the TV. You can also just gather around the Mac.
+2. **On each phone**, join the same Wi-Fi and scan the QR code on the TV. If the camera struggles, visit [the controller](https://stubespiel.vercel.app) and enter the four letters on screen. Pick a name and picture.
+3. **The first person in** chooses the game and taps **Let’s play!** Try **Ice Stock** for an easy first round. With three or more players, **Doodle Chain** turns one sentence into a trail of increasingly unlikely drawings.
+
+The universal Mac app supports Apple silicon and Intel. The first release is signed with Developer ID. Apple notarization is pending, so macOS may block it. If it does, you can [run the project in Godot](#run-from-source). The phones need no install or account. An internet connection is required for pairing.
+
+<p align="center">
+  <img src="docs/images/phone-profile.webp" width="27%" alt="Choose a name and a snowman avatar">
+  <img src="docs/images/phone-pick.webp" width="27%" alt="Pick On Thin Ice on the first phone">
+  <img src="docs/images/phone-practice.webp" width="27%" alt="Practise steering and compare your movement with the signal the TV received">
+</p>
+
+Change the room language on the TV or the first phone between games. The QR code, instructions and questions follow along. Scores and awards stay with you. If someone disconnects, the next connected phone takes over. Reopen the same browser to get your seat back.
+
+## Pick a game
+
+| On Thin Ice | Snow Soccer |
+| --- | --- |
+| ![Skaters cross the lit village on narrow paths](docs/images/gratwanderung.webp) | ![Two snowman teams play football](docs/images/tschutte.webp) |
+| Build up speed and stay on one skate. Best of three counts. | Two teams push a giant snowball into the goal. An extra teammate balances odd groups. |
+| **Hot Chocolate** | **Higher or Lower** |
+| ![Players balance hot chocolate while waddling](docs/images/schoggi.webp) | ![Two books appear in a publication date challenge](docs/images/hoeher_tiefer.webp) |
+| Try to walk like a penguin without spilling your cup. | Choose which book came first, which mountain is higher, or which animal sleeps longer. |
+
+[Find a game for your group size](https://stubespiel.ralfboltshauser.com/en#games). Some games work solo. Others need two or three people. The host phone shows what’s available.
+
+### If someone needs a hand
+
+- **Motion controls**. Allow motion access when asked, hold the phone securely and make small movements. Leave space around you. If the phone stays still on screen, choose touch controls. You can play seated.
+- **Skating**. Hold the phone flat like a tray. Lower one edge slightly. During practice, check both arrows. The first dot is your movement and the second shows what the TV received. If the second one stops responding, check Wi-Fi and reopen the controller.
+- **No connection**. Keep the TV app open, turn off guest Wi-Fi isolation if you control the network, or use a shared private network. Scan the current code again. The TV hosts the game and needs to stay awake.
+- **TV shortcuts**. Press Esc to end the game, 0 to pick at random, 1–9 for a quick start, E for awards, S for sound or M to mute music.
+
+### Updates
+
+When a newer stable Mac release is available, the TV lobby offers a link to the release notes and download. Finish your evening first. Quit the app, unzip the new copy and replace the old one. The app never installs code in the background. Refresh the browser for new phone controls.
+
+## Run from source
+
+Install **Godot 4.6.2** in Applications. Double-click `Stubespiel.command` or open `godot/project.godot` in Godot and press F5. The first launch imports the bundled assets. The game uses the hosted controller by default.
+
+For web development use **Node 24**, npm 11 and Python 3. Install from the repository root.
+
+```sh
+npm ci
+npm run dev
+```
+
+| Workspace | Run locally | Build | Test |
+| --- | --- | --- | --- |
+| [TV](godot) · Godot | `npm run tv` | `npm run build -w @stube/tv` imports assets | `npm run test -w @stube/tv` |
+| [Phone](controller) · React and Vite | `npm run dev -w stubespiel-controller` | `npm run build -w stubespiel-controller` | `npm test -w stubespiel-controller` |
+| [Website](web) · Next.js and UI SDK | `npm run dev -w @stube/web` | `npm run build -w @stube/web` | `npm test -w @stube/web` |
+
+The website opens at `http://localhost:3000/en`. The controller uses port 5173. For a local controller, pass `-- --controller=https://your-test-host` to the game. Use HTTPS for phone sensors. Plain Vite handles the UI. Vercel serves the backup signalling function.
+
+Run `npm run check` for the Turborepo build and test suite. Set `GODOT` to the binary path if necessary. All automated Godot checks run headless. Run `bash tests/party.sh gratwanderung` to test reconnects and different group sizes. Use `-- --no-net --bots=4 --lang=fr --autostart=eisstock --quit-after-game` for a local game without phones.
+
+### Contributing
+
+Start with [the phone protocol](docs/protocol.md) and [the game contract](godot/core/game.gd). New games need a cover, player limits, instructions in all five languages and a way to finish when someone stops responding. Run `python3 scripts/site-data.py` after changing the game catalogue. Keep sample screenshots free of live room codes.
+
+[Release and update guide](docs/release.md) · [Asset inventory](docs/assets.md) · [Credits and third-party licences](CREDITS.md)
+
+The original code and artwork remain under the author’s copyright. Third-party assets and libraries retain their own terms.
