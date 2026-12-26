@@ -14,6 +14,7 @@ The controller and website serve their font and JavaScript notices at `/THIRD_PA
 
 - [Fredoka](https://github.com/hafontia/Fredoka-One) © 2016 The Fredoka Project Authors and [Nunito](https://github.com/googlefonts/nunito) © 2014 The Nunito Project Authors. SIL Open Font License 1.1, reproduced in `OFL-Fredoka.txt` and `OFL-Nunito.txt` alongside the TTF and WOFF2 files. Devices supply their own emoji fonts.
 - The game covers and snowman faces were modelled and rendered for Stubespiel in Blender. The scripts are in `godot/assets/covers/_src/` and `godot/assets/faces/_src/`. The controller and website use copies. The website illustration in `web/public/sled.webp` uses the same models, arranged by `web/art.py`.
+- The setup illustration in `web/public/setup.webp` is rendered by `web/setup_art.py` with the same Blender models and the game screenshots `docs/images/gratwanderung.webp` and `docs/images/phone-profile.webp`.
 - The house icon, interface, backdrops, game illustrations and animations were made for Stubespiel. The screenshots in `docs/images/` show the game.
 
 ## Winter scenery

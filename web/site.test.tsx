@@ -11,6 +11,8 @@ it.each(languages)('pre-renders the %s entry point with both user paths', lang =
   const html=renderToStaticMarkup(<Landing lang={lang}/>)
   for (const content of [copy.sofa[i],copy.download[i],copy.join[i],native[i],copy.setup[i]]) expect(html).toContain(content)
   expect(html).toContain('eisstock.webp')
+  expect(html).toContain('/setup.webp')
+  expect(readFileSync('public/setup.webp').length).toBeGreaterThan(1000)
   expect(joinUrl(lang,' abCd ')).toEqual('https://stubespiel.vercel.app/?r=ABCD&lang='+lang)
 })
 it('limits redirects to valid rooms on our controller',()=>{
@@ -35,6 +37,8 @@ it.each(languages)('offers complete desktop downloads and localized help in %s',
   expect(html).toContain('id="download"')
   for(const item of packages) {
     expect(html).toContain('href="'+downloadBase+item.file+'"')
+    expect(html).toContain(copy.downloadFor[languages.indexOf(lang)].replace('{os}',item.name))
+    expect(html).toContain('data-os="'+item.os+'"')
     expect(html).toContain(copy[item.os][languages.indexOf(lang)])
     expect(readFileSync('../godot/core/updates.gd','utf-8')).toContain('"'+item.file+'"')
   }

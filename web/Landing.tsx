@@ -5,7 +5,7 @@ import { Accordion, AccordionHeader, AccordionItem, AccordionPanel, AccordionTri
 import { Dialog, DialogBackdrop, DialogClose, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from '@ui-sdk/react/dialog'
 import { Button } from '@ui-sdk/react/button'
 import { Input } from '@ui-sdk/react/input'
-import { ArrowRight, ArrowUpRight, Check, Share2, ChevronDown, Download, Globe2, Monitor, QrCode, Smartphone, UsersRound, X } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Check, Share2, ChevronDown, Download, Globe2, QrCode, Smartphone, UsersRound, X } from 'lucide-react'
 import { copy } from './copy'
 import { detectDesktop, type Desktop, downloadBase, packages, site, languages, native, repo, joinUrl } from './config'
 import games from './games.json'
@@ -13,7 +13,7 @@ import games from './games.json'
 const priority = ['eisstock', 'gratwanderung', 'schoggi', 'tschutte', 'hoeher_tiefer', 'schlitteln']
 const sorted = [...priority.map(id => games.find(g => g.id === id)!), ...games.filter(g => !priority.includes(g.id))]
 const topics = ['phones','tilt','first'] as const
-const steps = [['setup', Monitor], ['scan', QrCode], ['choose', Smartphone]] as const
+const steps = ['setup','scan','choose'] as const
 
 function Landscape() {
   return <svg className="hills" aria-hidden="true" viewBox="0 0 1500 290" preserveAspectRatio="none">
@@ -32,12 +32,28 @@ function Landscape() {
   </svg>
 }
 
+function PlatformIcon({os}:{os:Desktop}) {
+  return <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+    {os === 'windows' && <path d="M2 2h9.2v9.2H2zm10.8 0H22v9.2h-9.2zM2 12.8h9.2V22H2zm10.8 0H22V22h-9.2z"/>}
+    {os === 'mac' && <path d="M16.75.9c0 2.67-1.94 5.12-4.56 5.08-.24-2.38 2-4.91 4.56-5.08ZM12 7.18c1.62 0 2.62-1.05 4.63-1.05a5.32 5.32 0 0 1 4.32 2.25c-3.36 2.05-3.14 6.76.56 8.31-1.21 3.17-3.18 6.09-5.08 6.09-1.53 0-2.33-.92-4.12-.92-1.85 0-2.77.94-4.08.94-2.53 0-5.88-5.54-5.88-10.09 0-3.9 2.59-6.57 5.76-6.57 1.56 0 2.83 1.04 3.89 1.04Z"/>}
+    {os === 'linux' && <>
+      <path d="M6.7 8.2C6.7 3.6 8.5 1 12 1s5.3 2.6 5.3 7.2c0 3.3 4.7 6.2 4.7 10l-3.5-1.4c-.5 3.6-3.2 5.2-6.5 5.2s-6-1.6-6.5-5.2L2 18.2c0-3.8 4.7-6.7 4.7-10Z"/>
+      <ellipse cx="12" cy="15.4" rx="4.5" ry="5" fill="white"/>
+      {[10,14].map(x=><g key={x}><ellipse cx={x} cy="7.4" rx="1.6" ry="2.3" fill="white"/><circle cx={x} cy="7.7" r=".85"/></g>)}
+      <path fill="#e89716" d="m9 10 3-1.6 3 1.6-3 2zM3 22l3-4 4 4zm11 0 4-4 3 4z"/>
+    </>}
+  </svg>
+}
+
 function Downloads({lang}:{lang:string}) {
   const t = (key:keyof typeof copy) => copy[key][languages.indexOf(lang)]
-  const [desktop, setDesktop] = useState<Desktop>()
+  const [selected, select] = useState<Desktop>()
   const [feedback, setFeedback] = useState<'copied'|'manual'>()
   const link = site+'/download'
-  useEffect(() => setDesktop(detectDesktop(navigator.userAgent, navigator.maxTouchPoints)), [])
+  useEffect(() => {
+    const system = detectDesktop(navigator.userAgent, navigator.maxTouchPoints)
+    select(current => current ?? system)
+  }, [])
   async function share() {
     setFeedback(undefined)
     if (navigator.share) {
@@ -56,26 +72,41 @@ function Downloads({lang}:{lang:string}) {
     }
   }
   return <section id="download" className="wrap" aria-labelledby="download-title">
-    <h2 id="download-title">{t('getTitle')}</h2>
-    <p>{t('getText')}</p>
-    <button className="share" onClick={share}>
-      {feedback==='copied'?<Check size={19}/>:<Share2 size={19}/>}
-      <span aria-live="polite">{t(feedback==='copied'?'copied':'share')}</span>
-    </button>
-    {feedback==='manual'&&<input readOnly aria-label={t('share')} onFocus={e=>e.target.select()} value={link}/>}
-    <div className="packages">
+    <div className="download-intro">
+      <h2 id="download-title">{t('getTitle')}</h2>
+      <p>{t('getText')}</p>
+      <button className="share" onClick={share}>
+        {feedback==='copied'?<Check size={19}/>:<Share2 size={19}/>}
+        <span aria-live="polite">{t(feedback==='copied'?'copied':'share')}</span>
+      </button>
+      {feedback==='manual'&&<input readOnly aria-label={t('share')} onFocus={e=>e.target.select()} value={link}/>}
+    </div>
+    <fieldset className="packages">
+      <legend className="sr-only">{t('platform')}</legend>
+      {packages.map(({os,name})=><label className="system" key={os}>
+        <input type="radio" name="platform" value={os} checked={(selected ?? 'windows')===os}
+          onChange={()=>select(os)}/>
+        <PlatformIcon os={os}/>{name}
+      </label>)}
       {packages.map(({os, name, detail, file})=>{
         const warning = os==='mac' ? t('macWarning') : os==='windows' ? t('windowsWarning') : ''
-        return <article key={os} data-match={desktop===os}>
-          <div className="system"><h3>{name}</h3>{desktop===os&&<span><Check size={16}/>{t('match')}</span>}</div>
-          <small>{detail}</small>
-          <a className="action" href={downloadBase+file} aria-describedby={os+'-instructions'}><Download/>{t('download')}<span className="sr-only"> {name}</span></a>
-          <div id={os+'-instructions'}><p>{t(os)}</p>{warning&&<small>{warning}</small>}</div>
-        </article>
+        return <div key={os} className="installer" data-os={os}>
+          <div className="file">
+            <a className="action" href={downloadBase+file} aria-describedby={os+'-instructions'}>
+              <Download/>{t('downloadFor').replace('{os}',name)}
+            </a>
+            <small>{detail}</small>
+          </div>
+          <div id={os+'-instructions'}>
+            <p>{t(os)}</p>
+            {warning&&<small>{warning}</small>}
+          </div>
+        </div>
       })}
-    </div>
+    </fieldset>
   </section>
 }
+
 
 export function Landing({lang}:{lang:string}) {
   const i = languages.indexOf(lang)
@@ -86,8 +117,10 @@ export function Landing({lang}:{lang:string}) {
   const [more,expand] = useState(false)
   const target = joinUrl(lang,code)
   const matching = sorted.filter(g => (!group || group>=g.min) && (category==='all' || (category==='moving') === (g.kind==='sport')))
-  const join = <Dialog>
-    <DialogTrigger className="action join"><Smartphone/>{t('join')}</DialogTrigger>
+  const joinDialog = (style:'action join'|'step-link') => <Dialog>
+    <DialogTrigger className={style}>
+      {style==='action join'&&<Smartphone/>}{t('join')}{style==='step-link'&&<ArrowRight size={17}/>}
+    </DialogTrigger>
     <DialogBackdrop className="veil" />
     <DialogContent className="modal">
       <DialogClose className="close" aria-label={t('close')}><X/></DialogClose>
@@ -124,7 +157,7 @@ export function Landing({lang}:{lang:string}) {
           <div className="pitch">
             <h1>{t('sofa')}<br/><em>{t('games')}</em></h1>
             <p>{t('intro')}</p>
-            <div className="actions">{getGame}{join}</div>
+            <div className="actions">{getGame}{joinDialog('action join')}</div>
             <small>{t('cost')} · <span>Windows, macOS, Linux</span></small>
           </div>
           <img src="/sled.webp" width={1344} height={1120} className="scene" alt="" fetchPriority="high" />
@@ -158,15 +191,22 @@ export function Landing({lang}:{lang:string}) {
           expand(!more)
         }}>{more?t('less'):t('more')+' ('+matching.length+')'} <ChevronDown/></Button>}
       </section>
-      <section id="setup">
-        <div className="wrap">
-          <h2>{t('how')}</h2>
-          <ol>{steps.map(([key,Icon],index)=><li key={key}>
-            <div><Icon size={38} /><span>{index+1}</span></div>
-            <h3>{t(key)}</h3><p>{t(key+'Text' as 'setupText'|'scanText'|'chooseText')}</p>
+      <section id="setup" aria-labelledby="how-title">
+        <div className="wrap walkthrough">
+          <h2 id="how-title">{t('how')}</h2>
+          <img src="/setup.webp" width="1560" height="1040" loading="lazy" alt=""/>
+          <ol>{steps.map((key,index)=><li key={key}>
+            <span aria-hidden="true">{index+1}</span>
+            <h3>{t(key)}</h3>
+            <p>{t(`${key}Text`)}</p>
+            {key==='setup'&&<a className="step-link" href="#download">{t('download')}<ArrowRight size={17}/></a>}
+            {key==='scan'&&joinDialog('step-link')}
           </li>)}</ol>
-          <div className="actions">{getGame}{join}</div>
         </div>
+        <svg aria-hidden="true" className="drift" viewBox="0 0 1440 80" preserveAspectRatio="none">
+          <path fill="#c2dbef" d="M0 53 Q320 71 780 25 T1440 35V80H0Z"/>
+          <path fill="var(--sheet)" d="M0 35 C365 8 494 81 900 42 S1260 16 1440 28V80H0Z"/>
+        </svg>
       </section>
       <Downloads lang={lang}/>
       <section className="questions wrap">
