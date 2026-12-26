@@ -33,7 +33,7 @@ def smoke(binary, tmp):
             "--", "--check-webrtc", "--no-net", "--bots=3", "--autostart=gratwanderung", "--quit-after-game")
     finally:
         output = log.read_text(encoding="utf-8") if log.exists() else ""
-        print(output[-2000:])
+        sys.stdout.buffer.write(output[-2000:].encode("utf-8"))
     if (f"[package] WebRTC OK {platform} {version}" not in output
             or "[main] finished gratwanderung" not in output or "SCRIPT ERROR" in output):
         raise RuntimeError("Package did not complete the WebRTC and game checks")
