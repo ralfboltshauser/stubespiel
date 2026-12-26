@@ -49,12 +49,13 @@ with TemporaryDirectory() as folder:
         run("codesign", "--verify", "--strict", package)
         run("hdiutil", "attach", "-readonly", "-nobrowse", "-mountpoint", mount, package)
         try:
-            app = mount / "Stubespiel.app"
+            app = tmp / "Stubespiel.app"
             assert (mount / "Applications").readlink() == Path("/Applications")
-            run("codesign", "--verify", "--deep", "--strict", app)
-            smoke(app / "Contents/MacOS/Stubespiel", tmp)
+            run("ditto", mount / app.name, app)
         finally:
-            run("hdiutil", "detach", mount)
+            run("hdiutil", "detach", "-force", mount)
+        run("codesign", "--verify", "--deep", "--strict", app)
+        smoke(app / "Contents/MacOS/Stubespiel", tmp)
     elif platform == "Linux":
         run("tar", "-xzf", package, "-C", tmp)
         smoke(tmp / "Stubespiel/Stubespiel", tmp)
