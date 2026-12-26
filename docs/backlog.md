@@ -9,8 +9,8 @@
 - [x] Turborepo with the Godot TV, browser controller and Next.js website.
 - [x] Asset inventory, licence notices, generator notes and clean export checks.
 - [x] Illustrated setup, game examples, phone controls and development instructions.
-- [x] Public repository, universal signed Mac build, checksums and release tooling.
-- [x] Five-language website with game filters, Mac setup, code entry and the original controller URL.
+- [x] Public repository, Windows installer, Linux archive, signed universal Mac disk image, checksums and release tooling.
+- [x] Five-language website with game filters, desktop setup, code entry and the original controller URL.
 - [x] Skating practice, 3D tilt guide, touch controls, live sensor and TV indicators and stale-input handling.
 - [x] Lobby update notifications and versioned deployments.
 

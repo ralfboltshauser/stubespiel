@@ -4,13 +4,13 @@
 
 **21 winter party games for one TV and up to ten phones.** Take turns on the ice, draw something ridiculous, or try to convince everyone your answer is the real one. One computer hosts the evening. Everyone else plays in their phone browser.
 
-[Download for Windows, Mac or Linux](https://stubespiel.ralfboltshauser.com/en#download) · [Browse the games](https://stubespiel.ralfboltshauser.com/en#games) · [Enter a TV code](https://stubespiel.vercel.app/?lang=en)
+[Download for Windows, Mac or Linux](https://stubespiel.ralfboltshauser.com/download) · [Browse the games](https://stubespiel.ralfboltshauser.com/en#games) · [Enter a TV code](https://stubespiel.vercel.app/?lang=en)
 
 Deutsch (Schweiz) · English · Français · Italiano · Español
 
 ## Play
 
-1. **On one computer**, [choose your download](https://stubespiel.ralfboltshauser.com/en#download) and open Stubespiel. Use HDMI or screen mirroring for the TV, or gather around the computer.
+1. **On one computer**, [choose your download](https://stubespiel.ralfboltshauser.com/download) and open Stubespiel. Use HDMI or screen mirroring for the TV, or gather around the computer.
 2. **On each phone**, join the same Wi-Fi and scan the QR code on the TV. If the camera struggles, visit [the controller](https://stubespiel.vercel.app) and enter the four letters on screen. Pick a name and picture.
 3. **The first person in** chooses the game and taps **Let’s play!** Try **Ice Stock** for an easy first round. With three or more players, **Doodle Chain** turns one sentence into a trail of increasingly unlikely drawings.
 

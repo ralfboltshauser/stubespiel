@@ -5,8 +5,10 @@ export function proxy(request: NextRequest) {
   const browser = request.headers.get('accept-language')?.split(',').map(s => language(s.trim().split(';')[0])).find(Boolean)
   const lang = language(url.searchParams.get('lang')) || language(request.cookies.get('stube.lang')?.value) || browser || 'de'
   const room = joinUrl(lang, url.searchParams.get('r') ?? '')
-  const response = NextResponse.redirect(room || new URL('/' + lang, url))
+  const target = new URL('/' + lang, url)
+  if (url.pathname === '/download') target.hash = 'download'
+  const response = NextResponse.redirect(room || target)
   response.headers.set('Cache-Control', 'private, no-store')
   return response
 }
-export const config = { matcher: ['/', '/landing'] }
+export const config = { matcher: ['/', '/landing', '/download'] }

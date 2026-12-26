@@ -1,13 +1,13 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Accordion, AccordionHeader, AccordionItem, AccordionPanel, AccordionTrigger } from '@ui-sdk/react/accordion'
 import { Dialog, DialogBackdrop, DialogClose, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from '@ui-sdk/react/dialog'
 import { Button } from '@ui-sdk/react/button'
 import { Input } from '@ui-sdk/react/input'
-import { ArrowRight, ArrowUpRight, ChevronDown, Download, Globe2, Monitor, QrCode, Smartphone, UsersRound, X } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Check, Share2, ChevronDown, Download, Globe2, Monitor, QrCode, Smartphone, UsersRound, X } from 'lucide-react'
 import { copy } from './copy'
-import { download, languages, native, repo, joinUrl } from './config'
+import { detectDesktop, type Desktop, downloadBase, packages, site, languages, native, repo, joinUrl } from './config'
 import games from './games.json'
 
 const priority = ['eisstock', 'gratwanderung', 'schoggi', 'tschutte', 'hoeher_tiefer', 'schlitteln']
@@ -30,6 +30,51 @@ function Landscape() {
     <path fill="#c2dbef" d="M0 200Q271 265 683 227T1500 176V290H0Z"/>
     <path fill="#f5f9ff" d="M0 195C384 206 540 283 949 234S1335 194 1500 204V290H0Z"/>
   </svg>
+}
+
+function Downloads({lang}:{lang:string}) {
+  const t = (key:keyof typeof copy) => copy[key][languages.indexOf(lang)]
+  const [desktop, setDesktop] = useState<Desktop>()
+  const [feedback, setFeedback] = useState<'copied'|'manual'>()
+  const link = site+'/download'
+  useEffect(() => setDesktop(detectDesktop(navigator.userAgent, navigator.maxTouchPoints)), [])
+  async function share() {
+    setFeedback(undefined)
+    if (navigator.share) {
+      try {
+        await navigator.share({title:'Stubespiel',url:link})
+        return
+      } catch (e) {
+        if (e instanceof Error && e.name === 'AbortError') return
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(link)
+      setFeedback('copied')
+    } catch {
+      setFeedback('manual')
+    }
+  }
+  return <section id="download" className="wrap" aria-labelledby="download-title">
+    <h2 id="download-title">{t('getTitle')}</h2>
+    <p>{t('getText')}</p>
+    <button className="share" onClick={share}>
+      {feedback==='copied'?<Check size={19}/>:<Share2 size={19}/>}
+      <span aria-live="polite">{t(feedback==='copied'?'copied':'share')}</span>
+    </button>
+    {feedback==='manual'&&<input readOnly aria-label={t('share')} onFocus={e=>e.target.select()} value={link}/>}
+    <div className="packages">
+      {packages.map(({os, name, detail, file})=>{
+        const warning = os==='mac' ? t('macWarning') : os==='windows' ? t('windowsWarning') : ''
+        return <article key={os} data-match={desktop===os}>
+          <div className="system"><h3>{name}</h3>{desktop===os&&<span><Check size={16}/>{t('match')}</span>}</div>
+          <small>{detail}</small>
+          <a className="action" href={downloadBase+file} aria-describedby={os+'-instructions'}><Download/>{t('download')}<span className="sr-only"> {name}</span></a>
+          <div id={os+'-instructions'}><p>{t(os)}</p>{warning&&<small>{warning}</small>}</div>
+        </article>
+      })}
+    </div>
+  </section>
 }
 
 export function Landing({lang}:{lang:string}) {
@@ -58,18 +103,7 @@ export function Landing({lang}:{lang:string}) {
       </form>
     </DialogContent>
   </Dialog>
-  const getGame = <Dialog>
-    <DialogTrigger className="action get"><Download/>{t('download')}</DialogTrigger>
-    <DialogBackdrop className="veil" />
-    <DialogContent className="modal">
-      <DialogClose className="close" aria-label={t('close')}><X/></DialogClose>
-      <Monitor size={42} />
-      <DialogTitle>{t('macNote')}</DialogTitle>
-      <DialogDescription>{t('install')}</DialogDescription>
-      <a className="action" href={download}><Download/>{t('download')}</a>
-      <a className="guide" href={repo+'#play'}>{t('setupLink')} <ArrowUpRight size={18}/></a>
-    </DialogContent>
-  </Dialog>
+  const getGame = <a className="action get" href="#download"><Download/>{t('download')}</a>
   return <>
     <main>
       <section className="sky">
@@ -91,7 +125,7 @@ export function Landing({lang}:{lang:string}) {
             <h1>{t('sofa')}<br/><em>{t('games')}</em></h1>
             <p>{t('intro')}</p>
             <div className="actions">{getGame}{join}</div>
-            <small>{t('cost')}</small>
+            <small>{t('cost')} · <span>Windows, macOS, Linux</span></small>
           </div>
           <img src="/sled.webp" width={1344} height={1120} className="scene" alt="" fetchPriority="high" />
         </div>
@@ -134,6 +168,7 @@ export function Landing({lang}:{lang:string}) {
           <div className="actions">{getGame}{join}</div>
         </div>
       </section>
+      <Downloads lang={lang}/>
       <section className="questions wrap">
         <h2>{t('help')}</h2>
         <Accordion>{topics.map(key=><AccordionItem key={key} value={key}>

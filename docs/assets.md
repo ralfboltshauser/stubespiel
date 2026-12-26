@@ -21,7 +21,7 @@ The repository contains all runtime assets. A clean checkout needs Godot 4.6.2 a
 
 ## Release checklist
 
-1. The Mac packaging script collects the files below in `Stubespiel.app/Contents/Resources/Licenses` before signing. In Finder, choose **Show Package Contents** to read them. For a separate copy run `python3 scripts/notices.py --mac release/Notices`.
+1. Windows and Linux include a `Licenses` folder next to the executable. The Mac packaging script collects the files below in `Stubespiel.app/Contents/Resources/Licenses` before signing. In Finder, choose **Show Package Contents** to read them. For a separate copy run `python3 scripts/notices.py --desktop release/Notices`.
    - `CREDITS.md` and `docs/assets.md`
    - `godot/addons/godot/LICENSE.txt` and `godot/addons/godot/COPYRIGHT.txt`
    - `godot/addons/kenyoni/qr_code/LICENSE.md`

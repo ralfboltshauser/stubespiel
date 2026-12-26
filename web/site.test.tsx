@@ -2,7 +2,7 @@ import { expect, it } from 'vitest'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { readFileSync } from 'node:fs'
 import { Landing } from './Landing'
-import { languages, joinUrl, language, native } from './config'
+import { packages, detectDesktop, downloadBase, languages, joinUrl, language, native } from './config'
 import { copy } from './copy'
 import catalog from './games.json'
 
@@ -26,5 +26,33 @@ it('includes the full game catalogue, credits, localized titles and imagery',()=
     expect(game.desc).toHaveLength(5)
     expect(readFileSync('public/covers/'+game.id+'.jpg').length).toBeGreaterThan(1000)
     if(game.photo) expect(readFileSync('public/'+game.id+'.webp').length).toBeGreaterThan(1000)
+  }
+})
+
+it.each(languages)('offers complete desktop downloads and localized help in %s', lang => {
+  const html=renderToStaticMarkup(<Landing lang={lang}/>)
+  expect(html).toContain('href="#download"')
+  expect(html).toContain('id="download"')
+  for(const item of packages) {
+    expect(html).toContain('href="'+downloadBase+item.file+'"')
+    expect(html).toContain(copy[item.os][languages.indexOf(lang)])
+    expect(readFileSync('../godot/core/updates.gd','utf-8')).toContain('"'+item.file+'"')
+  }
+})
+it('recommends desktop packages only for matching systems', () => {
+  expect(detectDesktop('Windows NT 10.0; Win64; x64', 2)).toBe('windows')
+  expect(detectDesktop('Macintosh; Intel Mac OS X', 0)).toBe('mac')
+  expect(detectDesktop('X11; Linux x86_64', 0)).toBe('linux')
+  for (const ua of ['Macintosh; Intel Mac OS X','Linux x86_64; Android','iPhone','Linux aarch64','CrOS x86_64','Windows NT 6.0']) {
+    expect(detectDesktop(ua, 5)).toBeUndefined()
+  }
+})
+
+it('sends the shareable download URL to the recipient’s language and keeps the section anchor',async()=>{
+  const {NextRequest} = await import('next/server')
+  const {proxy} = await import('./proxy')
+  for(const lang of languages) {
+    const request = new NextRequest('https://stubespiel.ralfboltshauser.com/download',{headers:{'accept-language':lang}})
+    expect(proxy(request).headers.get('location')).toBe('https://stubespiel.ralfboltshauser.com/'+lang+'#download')
   }
 })
