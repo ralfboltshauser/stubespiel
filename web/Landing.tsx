@@ -7,7 +7,7 @@ import { Button } from '@ui-sdk/react/button'
 import { Input } from '@ui-sdk/react/input'
 import { ArrowRight, ArrowUpRight, Check, Share2, ChevronDown, Download, Globe2, QrCode, Smartphone, UsersRound, X } from 'lucide-react'
 import { copy } from './copy'
-import { detectDesktop, type Desktop, downloadBase, packages, site, languages, native, repo, joinUrl } from './config'
+import { detectDesktop, type Desktop, downloadBase, packages, site, sourceTag, sourceZip, godotEditor, languages, native, repo, joinUrl } from './config'
 import games from './games.json'
 
 const priority = ['eisstock', 'gratwanderung', 'schoggi', 'tschutte', 'hoeher_tiefer', 'schlitteln']
@@ -43,6 +43,37 @@ function PlatformIcon({os}:{os:Desktop}) {
       <path fill="#e89716" d="m9 10 3-1.6 3 1.6-3 2zM3 22l3-4 4 4zm11 0 4-4 3 4z"/>
     </>}
   </svg>
+}
+
+function SourceGuide({lang}:{lang:string}) {
+  const t = (key:keyof typeof copy) => copy[key][languages.indexOf(lang)]
+  useEffect(()=>{
+    const openGuide = () => {
+      const guide = document.getElementById('source')
+      if (location.hash === '#source' && guide instanceof HTMLDetailsElement) {
+        guide.open = true
+        guide.scrollIntoView()
+      }
+    }
+    openGuide()
+    window.addEventListener('hashchange',openGuide)
+    return ()=>window.removeEventListener('hashchange',openGuide)
+  },[])
+  return <details className="source-guide" id="source">
+    <summary>{t('source')}<ChevronDown size={22} aria-hidden="true"/></summary>
+    <ol>
+      <li>
+        <p>{t('sourceStart')}</p>
+        <div>
+          <a href={sourceZip}><Download size={18}/><span>{t('sourceZip')} {sourceTag}</span></a>
+          <a href={godotEditor}>Godot 4.6.2<ArrowUpRight size={17}/></a>
+        </div>
+      </li>
+      <li>{t('sourceImport')} <code>godot/project.godot</code></li>
+      <li>{t('sourcePlay')}</li>
+    </ol>
+    <a href={repo+'/blob/main/docs/build-from-source.md#make-a-standalone-app'}>{t('sourceGuide')}<ArrowUpRight size={18}/></a>
+  </details>
 }
 
 function Downloads({lang}:{lang:string}) {
@@ -104,6 +135,7 @@ function Downloads({lang}:{lang:string}) {
         </div>
       })}
     </fieldset>
+    <SourceGuide lang={lang}/>
   </section>
 }
 

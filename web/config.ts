@@ -1,6 +1,9 @@
 export const site = 'https://stubespiel.ralfboltshauser.com'
 export const controller = 'https://stubespiel.vercel.app/'
 export const repo = 'https://github.com/ralfboltshauser/stubespiel'
+export const sourceTag = 'v1.2.0'
+export const sourceZip = repo + '/archive/refs/tags/' + sourceTag + '.zip'
+export const godotEditor = 'https://godotengine.org/download/archive/4.6.2-stable/'
 export const languages = ['de', 'en', 'fr', 'it', 'es']
 export const native = ['Deutsch', 'English', 'Français', 'Italiano', 'Español']
 export function language(value?: string | null) {

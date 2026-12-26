@@ -12,6 +12,13 @@ if (!app.includes('config/version="'+root.version+'"')) throw Error('Version mis
 const next = version.split('.').map(Number)
 const change = root.version.split('.').map((n,i)=>next[i]-Number(n)).find(Boolean)
 if(!change || change<0) throw Error('Choose a newer version')
+// Keep the source ZIP and clone instructions on the same tag as the downloads.
+const sourceLinks = ['README.md','docs/build-from-source.md','web/config.ts'].map(file => {
+  const text = readFileSync(file,'utf8')
+  if (!text.includes('v'+root.version)) throw Error('Missing source tag in '+file)
+  return [file,text.replaceAll('v'+root.version,'v'+version)]
+})
+for (const [file, text] of sourceLinks) writeFileSync(file,text)
 writeFileSync('godot/project.godot', app.replace('config/version="'+root.version+'"','config/version="'+version+'"'))
 root.version=lock.version=lock.packages[''].version=version
 save('package.json',root)

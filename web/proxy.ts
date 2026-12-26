@@ -6,9 +6,9 @@ export function proxy(request: NextRequest) {
   const lang = language(url.searchParams.get('lang')) || language(request.cookies.get('stube.lang')?.value) || browser || 'de'
   const room = joinUrl(lang, url.searchParams.get('r') ?? '')
   const target = new URL('/' + lang, url)
-  if (url.pathname === '/download') target.hash = 'download'
+  if (url.pathname === '/download' || url.pathname === '/source') target.hash = url.pathname.slice(1)
   const response = NextResponse.redirect(room || target)
   response.headers.set('Cache-Control', 'private, no-store')
   return response
 }
-export const config = { matcher: ['/', '/landing', '/download'] }
+export const config = { matcher: ['/', '/landing', '/download', '/source'] }

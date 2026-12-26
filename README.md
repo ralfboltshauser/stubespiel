@@ -20,7 +20,7 @@ Deutsch (Schweiz) · English · Français · Italiano · Español
 | macOS, Apple silicon and Intel | Open the [disk image](https://github.com/ralfboltshauser/stubespiel/releases/latest/download/Stubespiel-macOS.dmg) and drag Stubespiel into Applications. The app is signed with Developer ID but not notarized, so macOS may block launch. |
 | Linux x86-64 | Extract the [archive](https://github.com/ralfboltshauser/stubespiel/releases/latest/download/Stubespiel-Linux-x86_64.tar.gz), then run `./Stubespiel/Stubespiel`. Keep the folder together. |
 
-The phones need no install or account. An internet connection is required for pairing.
+You can also [run the game from source](docs/build-from-source.md) with the Godot editor. The phones need no install or account. An internet connection is required for pairing.
 
 <p align="center">
   <img src="docs/images/phone-profile.webp" width="27%" alt="Choose a name and a snowman avatar">
@@ -57,7 +57,15 @@ When a newer stable release for your system is available, the TV lobby offers a 
 
 ## Run from source
 
-Install **Godot 4.6.2** in Applications. Double-click `Stubespiel.command` or open `godot/project.godot` in Godot and press F5. The first launch imports the bundled assets. The game uses the hosted controller by default.
+[Step-by-step instructions for Windows, macOS and Linux](docs/build-from-source.md) · [Source ZIP](https://github.com/ralfboltshauser/stubespiel/archive/refs/tags/v1.2.0.zip)
+
+1. Extract the entire source ZIP and open [Godot 4.6.2 Standard](https://godotengine.org/download/archive/4.6.2-stable/).
+2. Click **Import**, select `godot/project.godot` and open the project. Wait for the first import to finish.
+3. Click **Run Project** or press **F5**. Scan the QR code with your phones.
+
+The project bundles the native WebRTC libraries and uses the hosted phone controller. No web development setup is needed to play. To create a standalone app, follow the [export steps](docs/build-from-source.md#make-a-standalone-app).
+
+## Web development
 
 For web development use **Node 24**, npm 11 and Python 3. Install from the repository root.
 

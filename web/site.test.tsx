@@ -52,11 +52,23 @@ it('recommends desktop packages only for matching systems', () => {
   }
 })
 
-it('sends the shareable download URL to the recipient’s language and keeps the section anchor',async()=>{
+it.each(['download','source'])('sends the shareable %s URL to the recipient’s language and keeps the section anchor',async(section)=>{
   const {NextRequest} = await import('next/server')
   const {proxy} = await import('./proxy')
   for(const lang of languages) {
-    const request = new NextRequest('https://stubespiel.ralfboltshauser.com/download',{headers:{'accept-language':lang}})
-    expect(proxy(request).headers.get('location')).toBe('https://stubespiel.ralfboltshauser.com/'+lang+'#download')
+    const request = new NextRequest('https://stubespiel.ralfboltshauser.com/'+section,{headers:{'accept-language':lang}})
+    expect(proxy(request).headers.get('location')).toBe('https://stubespiel.ralfboltshauser.com/'+lang+'#'+section)
   }
+})
+
+it.each(languages)('provides the tagged source and Godot steps in %s', lang=>{
+  const html=renderToStaticMarkup(<Landing lang={lang}/>)
+  const {version}=JSON.parse(readFileSync('../package.json','utf8'))
+  expect(html).toContain(copy.source[languages.indexOf(lang)])
+  expect(html).toContain('id="source"')
+  expect(html).toContain('/archive/refs/tags/v'+version+'.zip')
+  expect(html).toContain('https://godotengine.org/download/archive/4.6.2-stable/')
+  expect(html).toContain('godot/project.godot')
+  expect(html).toContain('F5')
+  expect(html).toContain('docs/build-from-source.md#make-a-standalone-app')
 })
