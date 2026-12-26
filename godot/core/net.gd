@@ -146,7 +146,9 @@ func _poll_box(delta: float) -> void:
 
 func _on_box(result: int, http: int, _h: PackedStringArray, body: PackedByteArray) -> void:
 	_box_busy = false
-	var m = JSON.parse_string(body.get_string_from_utf8()) if result == OK and http == 200 else null
+	# A captive portal or a local dev server may return HTML or JS with HTTP 200.
+	var json := JSON.new()
+	var m = json.data if result == OK and http == 200 and json.parse(body.get_string_from_utf8()) == OK else null
 	var ok: bool = m is Dictionary and m.get("messages") is Array
 	if ok != _box_ok:
 		_box_ok = ok

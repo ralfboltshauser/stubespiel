@@ -18,6 +18,7 @@ case "${1:-}" in
     python3 tests/catalogs.py
     run --fixed-fps 30 -s ../tests/languages.gd -- --no-net --bots=2
     run --fixed-fps 30 -s ../tests/continue.gd -- --no-net --bots=3 --lang=fr
+    run --fixed-fps 30 -s ../tests/polish.gd -- --no-net --bots=10 --lang=en
     run -s ../tests/updates.gd -- --no-net
     run -s ../tests/course.gd -- --no-net
     run -s ../tests/skating_demo.gd -- --no-net

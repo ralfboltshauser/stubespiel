@@ -21,11 +21,17 @@ type Saved = { strokes: Stroke[]; endsAt: number }
 
 export function Draw({ view, draftKey, onSend }: Props) {
   const { t } = useCopy()
-  const saved = useRef(draft.get<Saved>(draftKey)).current
+  const [saved] = useState(() => draft.get<Saved>(draftKey))
   const canvas = useTouchSurface<HTMLCanvasElement>()
+  const paper = useRef<HTMLCanvasElement>(null)
+  const cached = useRef<Stroke[] | null>(null)
   const [strokes, setStrokes] = useState<Stroke[]>(saved?.strokes ?? [])
   // Undo also brings a cleared picture back.
-  const [past, setPast] = useState<Stroke[][]>(() => (saved?.strokes ?? []).map((_, i, all) => all.slice(0, i)))
+  const [past, setPast] = useState<Stroke[][]>(() => {
+    const history = saved?.strokes ?? []
+    const first = Math.max(0, history.length - 64)
+    return history.slice(first).map((_, i) => history.slice(0, first + i))
+  })
   const [color, setColor] = useState(COLORS[0][0])
   const [width, setWidth] = useState(WIDTHS[0][0])
   const [sent, setSent] = useState(false)
@@ -36,20 +42,30 @@ export function Draw({ view, draftKey, onSend }: Props) {
 
   const redraw = () => {
     const el = canvas.current
-    if (!el) return
+    const base = paper.current
+    if (!el || !base) return
     const size = Math.round(el.clientWidth * Math.min(devicePixelRatio || 1, 3))
-    if (el.width !== size) el.width = el.height = size
+    if (!size) return
+    // Finished strokes stay on their own layer during the next stroke.
+    if (base.width !== size || base.height !== size || cached.current !== strokes) {
+      base.width = base.height = size
+      const background = base.getContext('2d')!
+      for (const s of strokes) paint(background, s, size)
+      cached.current = strokes
+    }
+    if (el.width !== size || el.height !== size) el.width = el.height = size
     const ctx = el.getContext('2d')!
-    ctx.fillStyle = '#fffdf8'
-    ctx.fillRect(0, 0, size, size)
-    for (const s of strokes) paint(ctx, s, size)
+    ctx.clearRect(0, 0, size, size)
     if (live.current) paint(ctx, live.current.stroke, size)
   }
   const redrawRef = useRef(redraw)
   redrawRef.current = redraw
   const schedule = () => {
-    cancelAnimationFrame(frame.current)
-    frame.current = requestAnimationFrame(() => redrawRef.current())
+    if (frame.current) return
+    frame.current = requestAnimationFrame(() => {
+      frame.current = 0
+      redrawRef.current()
+    })
   }
   useEffect(() => {
     schedule()
@@ -62,11 +78,12 @@ export function Draw({ view, draftKey, onSend }: Props) {
     return () => {
       seen.disconnect()
       cancelAnimationFrame(frame.current)
+      frame.current = 0
     }
   }, [])
 
   const commit = (next: Stroke[]) => {
-    setPast((p) => [...p, strokes])
+    setPast((p) => [...p.slice(-63), strokes])
     setStrokes(next)
   }
   const add = (e: PointerEvent<HTMLCanvasElement>) => {
@@ -127,6 +144,7 @@ export function Draw({ view, draftKey, onSend }: Props) {
         )}
       </div>
       <div className="paper">
+        <canvas ref={paper} aria-hidden="true" />
         <canvas ref={canvas} onPointerDown={down} onPointerMove={add} onPointerUp={up} onPointerCancel={up} aria-label={t('canvas')} />
       </div>
       <div className="tools">

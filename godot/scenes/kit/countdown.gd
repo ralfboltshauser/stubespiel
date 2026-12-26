@@ -9,6 +9,8 @@ var left := 0.0
 var running := false
 var _label: Label
 var _last := 0
+var _track := StyleBoxFlat.new()
+var _fill := StyleBoxFlat.new()
 
 
 func _init() -> void:
@@ -28,6 +30,7 @@ func start(sec: float) -> void:
 	total = sec
 	left = sec
 	_last = ceili(sec)
+	_label.text = str(_last)
 	running = true
 	create_tween().tween_property(self, "modulate:a", 1.0, 0.3)
 
@@ -42,8 +45,8 @@ func _process(dt: float) -> void:
 		return
 	left = maxf(0.0, left - dt)
 	var s := ceili(left)
-	_label.text = str(s)
 	if s != _last:
+		_label.text = str(s)
 		_last = s
 		if s <= 5 and s > 0:
 			Sfx.play("count", -6.0)
@@ -56,15 +59,9 @@ func _process(dt: float) -> void:
 func _draw() -> void:
 	var h := 16.0
 	var r := Rect2(0, (size.y - h) / 2.0, size.x - 84.0, h)
-	_pill(r, Color(UI.SNOW, 0.18))
+	draw_style_box(_track, r)
 	var k := left / total
 	if k > 0.0:
 		r.size.x = maxf(h, r.size.x * k)
-		_pill(r, UI.HONEY.lerp(UI.EMBER, clampf((6.0 - left) / 3.0, 0.0, 1.0)))
-
-
-func _pill(r: Rect2, c: Color) -> void:
-	var s := StyleBoxFlat.new()
-	s.bg_color = c
-	s.set_corner_radius_all(int(r.size.y / 2.0))
-	draw_style_box(s, r)
+		_fill.bg_color = UI.HONEY.lerp(UI.EMBER, clampf((6.0 - left) / 3.0, 0.0, 1.0))
+		draw_style_box(_fill, r)

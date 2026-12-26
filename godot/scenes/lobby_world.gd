@@ -504,6 +504,7 @@ func sheep(c: Color) -> Node3D:
 	_props.add_child(n)
 	var body := lake.place(lake.mesh_cached("sheep"), Transform3D.IDENTITY, n)
 	body.name = "Body"
+	lake.detach_on_exit(body)
 	var me := body.mesh as ArrayMesh
 	for i in me.get_surface_count():
 		var m: Material

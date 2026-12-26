@@ -34,6 +34,7 @@ var players := {}  # pid -> Dictionary {pid, name, avatar, color, seat, score, l
 var order: Array[String] = []  # pids in seat order
 var _by_link := {}  # link -> pid
 var _view_seq := 0
+var extra_time := false  # chosen by the host for prompt games
 
 
 func _ready() -> void:

@@ -1,7 +1,7 @@
 import { useCopy } from './Language'
 import { Pic } from './views/Pic'
 import { useEffect, useRef, useState } from 'react'
-import { keepAwake, runFx } from './fx'
+import { keepAwake, runFx, playSound, vibrate } from './fx'
 import type { Profile, View } from './net/protocol'
 import { connection, loadProfile, saveProfile, seatedCode, useConnection } from './store'
 import { accentStyle } from './ui'
@@ -26,7 +26,6 @@ export function App() {
   const { phase, code, me, view, lostAt, refused, standing } = useConnection()
   const [profile, setProfile] = useState(loadProfile)
   const [editing, setEditing] = useState(false)
-  const stage = useRef<HTMLElement>(null)
   const veil = useRef<HTMLDivElement>(null)
 
   const join = (c: string, p: Profile) => {
@@ -43,7 +42,7 @@ export function App() {
     const c = codeFromUrl()
     // Scanning is joining. Without a name the TV gives one, and the lobby asks for it.
     if (c.length === 4 && connection.snapshot().phase === 'idle') connection.join(c, profile)
-    return connection.onFx((fx) => runFx(fx, stage.current, veil.current))
+    return connection.onFx((fx) => runFx(fx, veil.current))
   }, [])
 
   const playing = phase === 'online' || phase === 'reconnecting'
@@ -95,12 +94,13 @@ export function App() {
         </button>
         <div className="bar-right">
           {standing && standing.place > 0 && <Score standing={standing} />}
-          <Status lost={phase === 'reconnecting'} since={lostAt} />
+          {phase === 'online' && <span className="status" role="status" aria-label={t('connected')} />}
           <SoundButton />
           <FullButton />
         </div>
       </header>
-      <main className="stage" ref={stage}>
+      {phase === 'reconnecting' && <Status since={lostAt} />}
+      <main className="stage">
         {editing ? (
           <ProfileForm
             initial={profile}
@@ -131,12 +131,19 @@ const cheers = (view: View) => (view.kind === 'wait' && !view.secret) || view.ki
 function Screen({ view, code }: { view: View; code: string }) {
   const { t } = useCopy()
   const draftKey = `${code}-${view.v}`
-  const send = (value: unknown) => connection.input(view.v, value)
+  const send = (value: unknown) => {
+    connection.input(view.v, value)
+    if (['choice', 'text', 'draw', 'number'].includes(view.kind)) vibrate(22)
+  }
   const title = view.title && <h2 className="title">{view.title}</h2>
   const body = () => {
     switch (view.kind) {
       case 'lobby':
-        return <Lobby key="lobby" view={view} onStart={(id) => send({ start: id })} onPeek={(id) => send({ peek: id })} onCeremony={() => send({ ceremony: true })} />
+        return <Lobby key="lobby" view={view} onStart={(id, extraTime) => {
+          playSound('join')
+          vibrate(35)
+          send({ start: id, extraTime })
+        }} onPeek={(id) => send({ peek: id })} onCeremony={() => send({ ceremony: true })} />
       case 'wait':
         return <Wait key="wait" view={view} />
       case 'result':
@@ -165,18 +172,16 @@ function Screen({ view, code }: { view: View; code: string }) {
   )
 }
 
-function Status({ lost, since }: { lost: boolean; since: number }) {
+function Status({ since }: { since: number }) {
   const { t } = useCopy()
   const [, tick] = useState(0)
   useEffect(() => {
-    if (!lost) return
     const id = setInterval(() => tick((n) => n + 1), 1000)
     return () => clearInterval(id)
-  }, [lost])
+  }, [])
   // A short hiccup deserves no words.
   const waited = Date.now() - since
-  if (!lost || waited < 900)
-    return <span className="status" role="status" aria-label={lost ? t('connecting') : t('connected')} data-lost={lost || undefined} />
+  if (waited < 900) return null
   return (
     <span className="status words" role="status" data-lost>
       <span>{t('reconnect')}</span>

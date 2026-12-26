@@ -1,7 +1,7 @@
 {
   "name": "stubespiel",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "packageManager": "npm@11.6.2",
   "engines": {
     "node": ">=22.13"

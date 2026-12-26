@@ -14,7 +14,7 @@ Deutsch (Schweiz) · English · Français · Italiano · Español
 2. **On each phone**, join the same Wi-Fi and scan the QR code on the TV. If the camera struggles, visit [the controller](https://stubespiel.vercel.app) and enter the four letters on screen. Pick a name and picture.
 3. **The first person in** chooses the game and taps **Let’s play!** Try **Ice Stock** for an easy first round. With three or more players, **Doodle Chain** turns one sentence into a trail of increasingly unlikely drawings.
 
-The universal Mac app supports Apple silicon and Intel. The first release is signed with Developer ID. Apple notarization is pending, so macOS may block it. If it does, you can [run the project in Godot](#run-from-source). The phones need no install or account. An internet connection is required for pairing.
+The universal Mac app supports Apple silicon and Intel. The app is signed with Developer ID. Apple notarization is pending, so macOS may block it. If it does, you can [run the project in Godot](#run-from-source). The phones need no install or account. An internet connection is required for pairing.
 
 <p align="center">
   <img src="docs/images/phone-profile.webp" width="27%" alt="Choose a name and a snowman avatar">
@@ -38,6 +38,8 @@ Change the room language on the TV or the first phone between games. The QR code
 
 ### If someone needs a hand
 
+- **More time to answer**. Pick a party game on the host phone and turn on **Extra time to answer** for 50% longer prompts. The round still moves on as soon as everyone answers.
+- **Phone feedback**. Tap the speaker to set phone sounds and vibration independently of TV volume. Touch controls are remembered on this phone. Vibration depends on the device and browser.
 - **Motion controls**. Allow motion access when asked, hold the phone securely and make small movements. Leave space around you. If the phone stays still on screen, choose touch controls. You can play seated.
 - **Skating**. Hold the phone flat like a tray. Lower one edge slightly. During practice, check both arrows. The first dot is your movement and the second shows what the TV received. If the second one stops responding, check Wi-Fi and reopen the controller.
 - **No connection**. Keep the TV app open, turn off guest Wi-Fi isolation if you control the network, or use a shared private network. Scan the current code again. The TV hosts the game and needs to stay awake.
@@ -66,7 +68,7 @@ npm run dev
 
 The website opens at `http://localhost:3000/en`. The controller uses port 5173. For a local controller, pass `-- --controller=https://your-test-host` to the game. Use HTTPS for phone sensors. Plain Vite handles the UI. Vercel serves the backup signalling function.
 
-Run `npm run check` for the Turborepo build and test suite. Set `GODOT` to the binary path if necessary. All automated Godot checks run headless. Run `bash tests/party.sh gratwanderung` to test reconnects and different group sizes. Use `-- --no-net --bots=4 --lang=fr --autostart=eisstock --quit-after-game` for a local game without phones.
+Run `npm run check` for the Turborepo build and test suite. Set `GODOT` to the binary path if necessary. All automated Godot checks run headless. Run `bash tests/party.sh` for all 21 games or `bash tests/party.sh gratwanderung` for skating alone. See the [playtest checklist and performance results](docs/polish.md). Use `-- --no-net --bots=4 --lang=fr --autostart=eisstock --quit-after-game` for a local game without phones.
 
 ### Contributing
 

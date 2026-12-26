@@ -16,7 +16,7 @@ The repository contains all runtime assets. A clean checkout needs Godot 4.6.2 a
 | `godot/assets/sfx/`, `godot/assets/winter/audio/` | Short effects and ambience | VSCO 2 CE, Freesound and BigSoundBank |
 | `godot/games/rueckwaerts/` | 21 cards and 42 Ogg Vorbis files | One forward and one reversed recording per card |
 | `godot/games/*/*.json`, `godot/i18n/` | Prompts, facts, source links, translations | Shared German source decks and language-specific text |
-| `controller/public/` | Covers, faces, eight MP3 effects, app icons | Web versions of project assets |
+| `controller/public/` | Covers, faces, nine MP3 effects, app icons | Web versions of project assets |
 | `web/public/` | Covers, screenshots, icons, fonts and the sled illustration | Project assets, including captures from `docs/images/` |
 
 ## Release checklist

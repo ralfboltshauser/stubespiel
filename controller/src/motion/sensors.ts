@@ -19,13 +19,17 @@ const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(naviga
 
 let status: MotionStatus = 'unsupported'
 let byTouch = false
+try { byTouch = localStorage.getItem('stube.touch') === '1' } catch { /* no storage */ }
 const listeners = new Set<() => void>()
 const samples = new Set<(s: Sample) => void>()
-const normalizer = new Normalizer()
+let normalizer = new Normalizer()
 let sign: 1 | -1 = isIOS ? -1 : 1
 let signVotes = 0
 let raw: Vec | null = null
 let running = false
+let listening = false
+let probing = false
+let probeTimer: ReturnType<typeof setTimeout> | undefined
 
 function setStatus(s: MotionStatus) {
   if (s === status) return
@@ -41,6 +45,7 @@ function onMotion(e: DeviceMotionEvent) {
   if (!Number.isFinite(Math.hypot(g.x, g.y, g.z)) || (g.x === 0 && g.y === 0 && g.z === 0)) return
   setStatus('active')
   raw = [g.x, g.y, g.z]
+  if (!samples.size || byTouch || (typeof document !== 'undefined' && document.hidden)) return
   const a = e.acceleration
   const r = e.rotationRate
   const s = normalizer.feed({
@@ -62,13 +67,35 @@ function onOrientation(e: DeviceOrientationEvent) {
   window.removeEventListener('deviceorientation', onOrientation)
 }
 
+/** Probe briefly, then release the hardware until a game actually needs it. */
+function syncSensors() {
+  const needed = running && !byTouch && !globalThis.document?.hidden && (probing || samples.size > 0)
+  if (listening === needed) return
+  listening = needed
+  if (!needed) {
+    window.removeEventListener('devicemotion', onMotion)
+    window.removeEventListener('deviceorientation', onOrientation)
+    clearTimeout(probeTimer)
+    raw = null
+    return
+  }
+  normalizer = new Normalizer()
+  window.addEventListener('devicemotion', onMotion)
+  if (Math.abs(signVotes) < 12) window.addEventListener('deviceorientation', onOrientation)
+  if (probing) probeTimer = setTimeout(() => {
+    probing = false
+    if (status === 'waiting') setStatus('unsupported')
+    syncSensors()
+  }, 2000)
+}
+
 function start() {
   if (running) return
   running = true
+  probing = true
   setStatus('waiting')
-  window.addEventListener('devicemotion', onMotion)
-  window.addEventListener('deviceorientation', onOrientation)
-  setTimeout(() => status === 'waiting' && setStatus('unsupported'), 2000)
+  globalThis.document?.addEventListener('visibilitychange', syncSensors)
+  syncSensors()
 }
 
 export function initSensors() {
@@ -93,12 +120,18 @@ export async function askForMotion() {
 
 export function preferTouch(on: boolean) {
   byTouch = on
+  syncSensors()
+  try { localStorage.setItem('stube.touch', on ? '1' : '') } catch { /* session only */ }
   listeners.forEach((fn) => fn())
 }
 
 export function onSample(fn: (s: Sample) => void): () => void {
   samples.add(fn)
-  return () => void samples.delete(fn)
+  syncSensors()
+  return () => {
+    samples.delete(fn)
+    syncSensors()
+  }
 }
 
 const subscribe = (fn: () => void) => {

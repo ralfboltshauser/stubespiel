@@ -1,6 +1,7 @@
 import { useCopy } from '../Language'
 import { useEffect, useRef, useState } from 'react'
-import { phoneQuiet, playSound, setPhoneQuiet } from '../fx'
+import { phoneQuiet, playSound, setPhoneQuiet, phoneHaptics, setPhoneHaptics, supportsHaptics } from '../fx'
+import { askForMotion, preferTouch, useMotionStatus, usePrefersTouch } from '../motion/sensors'
 import type { TvSound } from '../net/protocol'
 import { connection, useConnection } from '../store'
 
@@ -9,6 +10,9 @@ export function SoundButton() {
   const { t } = useCopy()
   const { sound } = useConnection()
   const [quiet, setQuiet] = useState(phoneQuiet)
+  const [buzz, setBuzz] = useState(phoneHaptics)
+  const touch = usePrefersTouch()
+  const motion = useMotionStatus()
   const dialog = useRef<HTMLDialogElement>(null)
   if (!sound) return null
   const off = sound.music + sound.fx === 0
@@ -28,6 +32,7 @@ export function SoundButton() {
           <h2 id="sound-title">{t('tvSound')}</h2>
           <Slider label={t('music')} emoji="🎄" kind="music" sound={sound} />
           <Slider label={t('effects')} emoji="🔔" kind="fx" sound={sound} />
+          <h2>{t('thisPhone')}</h2>
           <label className="switch">
             <span>{t('phoneSound')}</span>
             <input
@@ -41,6 +46,24 @@ export function SoundButton() {
               }}
             />
           </label>
+          {supportsHaptics() && (
+            <label className="switch">
+              <span>{t('vibration')}</span>
+              <input type="checkbox" role="switch" checked={buzz} onChange={(e) => {
+                setPhoneHaptics(e.target.checked)
+                setBuzz(e.target.checked)
+              }} />
+            </label>
+          )}
+          {motion !== 'unsupported' && motion !== 'denied' && (
+            <label className="switch">
+              <span>{t('useTouch')}</span>
+              <input type="checkbox" role="switch" checked={touch} onChange={(e) => {
+                preferTouch(e.target.checked)
+                if (!e.target.checked && motion === 'ask') void askForMotion()
+              }} />
+            </label>
+          )}
           <button className="btn" onClick={() => dialog.current?.close()}>
             {t('done')}
           </button>

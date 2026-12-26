@@ -1,6 +1,6 @@
 import { useCopy } from '../Language'
 import { Pic } from './Pic'
-import { useEffect, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { vibrate } from '../fx'
 import type { ResultView, Standing, WaitView } from '../net/protocol'
 
@@ -41,18 +41,20 @@ export function Result({ view }: { view: ResultView }) {
 /** Counts up to the points just won. */
 function Count({ to }: { to: number }) {
   const { show } = useCopy()
-  const [n, setN] = useState(0)
-  useEffect(() => {
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return setN(to)
+  const number = useRef<HTMLSpanElement>(null)
+  useLayoutEffect(() => {
+    if (!number.current || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const node = number.current
+    node.textContent = show(0)
     const start = performance.now()
     let id = requestAnimationFrame(function step(now) {
       const k = Math.min(1, Math.max(0, (now - start) / 600))
-      setN(Math.round(to * (1 - (1 - k) ** 3)))
+      node.textContent = show(Math.round(to * (1 - (1 - k) ** 3)))
       if (k < 1) id = requestAnimationFrame(step)
     })
     return () => cancelAnimationFrame(id)
-  }, [to])
-  return <>{show(n)}</>
+  }, [to, show])
+  return <><span ref={number} aria-hidden="true">{show(to)}</span><span className="sr-only">{show(to)}</span></>
 }
 
 const PAPER = ['#f6bd4b', '#f0663f', '#58c58d', '#3f8de8', '#ef7fb0', '#f7f3ea']

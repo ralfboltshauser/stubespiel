@@ -24,6 +24,7 @@ var clock := 0.0  # seconds played
 
 var _asked: Array = []
 var _since := 0.0
+var _pace := 1.0
 var _got := {}
 var _views := {}
 var _took := {}  # pid -> seconds until the answer came
@@ -198,7 +199,7 @@ func put(node: Control, at: Vector2, delay := -1.0) -> Control:
 
 ## Title card with the one rule of the game.
 func intro(emoji: String, title: String, rule: String, sec := 7.0) -> void:
-	show_all({"kind": "wait", "title": title, "text": Locale.t("Schau auf den Fernseher"), "emoji": emoji})
+	show_all({"kind": "wait", "title": title, "text": rule, "emoji": emoji})
 	new_page()
 	cover(Rect2(150, 150, 525, 600), 0.1)
 	put(UI.fit_label(title, Vector2(1060, 190), 150), Vector2(735, 140), 0.25)
@@ -211,21 +212,27 @@ func intro(emoji: String, title: String, rule: String, sec := 7.0) -> void:
 		all.setup(world, players, 830, 1040.0, false)
 		put(all, Vector2.ZERO)
 	Sfx.play("reveal")
-	await pause(sec)
+	await pause(sec * (1.5 if Room.extra_time else 1.0))
 
 
 ## Ask everyone in pids and wait until all who are online have answered or the
 ## time is up. Somebody who ignored two questions in a row (phone in the pocket)
 ## may still answer, but the others no longer wait for them. view_of(pid) builds the phone view. Returns pid -> value.
-func collect(pids: Array, view_of: Callable, sec: float) -> Dictionary:
+func collect(pids: Array, view_of: Callable, sec: float, grace := 0.0) -> Dictionary:
 	_asked = pids.duplicate()
 	_got = {}
 	_took = {}
 	_views = {}
 	_since = clock
 	_collecting = true
+	_pace = 1.5 if Room.extra_time else 1.0
 	for pid in _asked:
-		_views[pid] = show(pid, view_of.call(pid))
+		var view: Dictionary = view_of.call(pid)
+		if view.kind == "draw":
+			view.seconds = roundi(view.seconds * _pace)
+		_views[pid] = show(pid, view)
+	# Keep transport grace and audio capture lengths fixed.
+	sec = (sec - grace) * _pace + grace
 	bar.start(sec if Room.count_online() > 0 else minf(sec, 20.0))
 	_check.call_deferred()
 	await _collected
@@ -253,7 +260,7 @@ func on_input(pid: String, value: Variant, view: Dictionary) -> void:
 		_views[pid] = show(pid, view)
 		return
 	_got[pid] = v
-	_took[pid] = clock - _since
+	_took[pid] = (clock - _since) / _pace
 	_missed[pid] = 0
 	on_answer(pid, v)
 	_check()

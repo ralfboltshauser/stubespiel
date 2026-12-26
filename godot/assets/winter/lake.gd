@@ -639,6 +639,20 @@ func string_lights(points: Array[Vector3], sag := 0.35, spacing := 0.42, parent:
 		_multi(me, xfs, false, parent)
 
 
+## The dummy renderer inspects overrides after their materials are released.
+## Detach these meshes before the scene frees them in headless simulations.
+func detach_on_exit(body: MeshInstance3D) -> void:
+	if DisplayServer.get_name() == "headless":
+		body.tree_exiting.connect(func():
+			# Reparenting a skater also exits the tree. Keep its mesh intact.
+			var node: Node = body
+			while node:
+				if node.is_queued_for_deletion():
+					body.mesh = null
+					return
+				node = node.get_parent())
+
+
 ## A snowman in a player's colour. Returns the node; hop() makes it cheer.
 func snowman(pos: Vector3, yaw: float, color: Color, scale_ := 1.0, striped := false) -> Node3D:
 	var n := Node3D.new()
@@ -646,6 +660,7 @@ func snowman(pos: Vector3, yaw: float, color: Color, scale_ := 1.0, striped := f
 	add_child(n)
 	var body := place(mesh_cached("snowman"), Transform3D.IDENTITY, n)
 	body.name = "Body"
+	detach_on_exit(body)
 	var me := body.mesh
 	var warm := shader_mat("knit", {"color": color.darkened(0.12), "stripes": 1.0 if striped else 0.0})
 	var pale := shader_mat("knit", {"color": Color(0.93, 0.91, 0.86)})

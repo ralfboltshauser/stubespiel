@@ -346,6 +346,8 @@ func _on_input(pid: String, value: Variant, view: Dictionary) -> void:
 	elif value.has("ceremony"):
 		hold_ceremony()
 	elif value.has("start"):
+		if value.get("extraTime") is bool and not _spinning:
+			Room.extra_time = value.extraTime
 		if str(value.start) == "?":
 			surprise()
 		else:
@@ -374,11 +376,15 @@ func _refresh_phones() -> void:
 			"new": g.get("new", false), "kind": g.kind,
 			"won": " & ".join(played.get(g.id, []).map(func(p): return Room.name_of(p))), "played": played.has(g.id)})
 	var c := chef()
+	var here := Room.count_online()
 	for pid in Room.order:
 		var is_chef := pid == c
 		var cur: Dictionary = Room.p(pid).get("view", {})
-		var view := {"kind": "lobby", "chef": is_chef, "games": games, "here": Room.count_online(), "ceremony": _rounds >= 2,
+		var view := {"kind": "lobby", "chef": is_chef, "lang": Locale.code, "here": here, "ceremony": _rounds >= 2,
 			"titles": Room.p(pid).badges.map(func(b): return {"emoji": b.emoji, "title": b.title})}
+		if is_chef:
+			view["games"] = games
+			view["extraTime"] = Room.extra_time
 		var same := cur.duplicate()
 		same.erase("v")
 		if same != view:

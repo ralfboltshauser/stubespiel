@@ -1,18 +1,19 @@
 import { useCopy, LanguageSelect } from '../Language'
-import { useState } from 'react'
-import { askForMotion, useMotionStatus } from '../motion/sensors'
+import { playSound, vibrate } from '../fx'
+import { useEffect, useState } from 'react'
+import { askForMotion, useMotionStatus, preferTouch, usePrefersTouch } from '../motion/sensors'
 import type { LobbyView } from '../net/protocol'
-import { useInterval, useSettling } from '../ui'
+import { useSettling } from '../ui'
 
 const categories = ['all', 'new', 'party', 'sport'] as const
-let askedLater = false
 
-export function Lobby({ view, onStart, onPeek, onCeremony }: { view: LobbyView; onPeek: (id: string) => void; onStart: (id: string) => void; onCeremony: () => void }) {
+export function Lobby({ view, onStart, onPeek, onCeremony }: { view: LobbyView; onPeek: (id: string) => void; onStart: (id: string, extraTime?: boolean) => void; onCeremony: () => void }) {
   const { t } = useCopy()
   const motion = useMotionStatus()
-  const [later, setLater] = useState(askedLater)
+  const touch = usePrefersTouch()
   const [category, setCategory] = useState<(typeof categories)[number]>('all')
   const [picked, setPicked] = useState('')
+  const [extra, setExtra] = useState(view.extraTime ?? false)
   const [started, setStarted] = useState(false)
   const settling = useSettling()
   const games = view.games ?? []
@@ -24,20 +25,30 @@ export function Lobby({ view, onStart, onPeek, onCeremony }: { view: LobbyView; 
   })
   const here = view.here ?? 8
   const missing = (g: { min?: number }) => Math.max(0, (g.min ?? 1) - here)
+  const starter = category === 'all' && !games.some((g) => g.played) ? filtered.find((g) => g.id === 'eisstock') : null
+  if (starter) filtered.unshift(...filtered.splice(filtered.indexOf(starter), 1))
   const chosen = games.find((g) => g.id === picked)
   const game = chosen && !missing(chosen) ? chosen : undefined
   // The TV lifts the cover of the game under the finger.
   const choose = (id: string) => {
+    if (id && id !== picked) {
+      playSound('tick')
+      vibrate(12)
+    }
     setPicked(id)
     onPeek(id)
   }
   const ready = picked === '?' || !!game
 
   // The host may refuse (too few players); then the button comes back.
-  const [since, setSince] = useState(0)
-  useInterval(() => started && Date.now() - since > 3000 && setStarted(false), 500)
+  useEffect(() => {
+    if (!started) return
+    const id = setTimeout(() => setStarted(false), 3000)
+    return () => clearTimeout(id)
+  }, [started])
+  useEffect(() => setExtra(view.extraTime ?? false), [view.extraTime, view.chef])
 
-  if (motion === 'ask' && !later)
+  if (motion === 'ask' && !touch)
     return (
       <div className="center pop">
         {view.chef && <LanguageSelect room />}
@@ -46,7 +57,7 @@ export function Lobby({ view, onStart, onPeek, onCeremony }: { view: LobbyView; 
         <p className="sub">{t('motionHint')}</p>
         <div className="actions">
           <button className="btn" onClick={askForMotion}>{t('enableMotion')}</button>
-          <button className="btn quiet" onClick={() => setLater((askedLater = true))}>{t('later')}</button>
+          <button className="btn quiet" onClick={() => preferTouch(true)}>{t('useTouch')}</button>
         </div>
       </div>
     )
@@ -102,6 +113,7 @@ export function Lobby({ view, onStart, onPeek, onCeremony }: { view: LobbyView; 
           <button key={g.id} className="game" role="radio" disabled={missing(g) > 0} aria-checked={g.id === picked && !missing(g)} onClick={() => choose(g.id)}>
             <Cover id={g.id} emoji={g.emoji} />
             <span>
+              {g === starter && <small className="starter">{t('easyFirst')}</small>}
               <b>{g.title}</b>
               {missing(g) > 0 ? (
                 <small>{missing(g) === 1 ? t('missingOne') : t('missing', missing(g))}</small>
@@ -117,13 +129,18 @@ export function Lobby({ view, onStart, onPeek, onCeremony }: { view: LobbyView; 
           </button>
         ))}
       </div>
+      {view.extraTime != null && (game?.kind === 'party' || game?.id === 'schoggi' || picked === '?') && (
+        <label className="switch pace">
+          <span>{t('extraTime')} <b>+50%</b></span>
+          <input type="checkbox" role="switch" checked={extra} onChange={(e) => setExtra(e.target.checked)} />
+        </label>
+      )}
       <button
         className="btn"
         disabled={!ready || started}
         onClick={() => {
           setStarted(true)
-          setSince(Date.now())
-          onStart(picked)
+          onStart(picked, extra)
         }}
       >
         {started ? t('starting') : ready ? t('go') : t('pickGame')}
@@ -141,5 +158,5 @@ export function Lobby({ view, onStart, onPeek, onCeremony }: { view: LobbyView; 
 function Cover({ id, emoji = '🎲' }: { id: string; emoji?: string }) {
   const [missing, setMissing] = useState(false)
   if (missing) return <span className="game-emoji" aria-hidden="true">{emoji}</span>
-  return <img className="cover" src={`/covers/${id}.jpg`} alt="" width={68} height={68} onError={() => setMissing(true)} />
+  return <img className="cover" loading="lazy" decoding="async" src={`/covers/${id}.jpg`} alt="" width={68} height={68} onError={() => setMissing(true)} />
 }

@@ -55,9 +55,16 @@ var seal: Node3D
 var _t := 0.0
 var _rod_mat: StandardMaterial3D
 var _line_mat: StandardMaterial3D
+const SEGMENTS := 16
+const SIDES := 7
+var _circle := PackedVector2Array()
+var _vertices := PackedVector3Array()
+var _normals := PackedVector3Array()
+var _strip := PackedInt32Array()
 
 
 func setup(colors: Array) -> void:
+	_build_strip()
 	lake = Lake.new()
 	add_child(lake)
 	var n := colors.size()
@@ -202,6 +209,7 @@ func make(kind: String) -> Node3D:
 				mi.set_surface_override_material(i, lake.shader_mat("fish", p))
 	n.add_child(mi)
 	mi.name = "Mesh"
+	lake.detach_on_exit(mi)
 	if kind == "schaf":
 		Props.mask(lake, mi)
 	add_child(n)
@@ -302,32 +310,42 @@ func animate(d: float) -> void:
 	_draw_fish()
 
 
+## All rods share the same topology. An initial duplicate fixes winding,
+## then two degenerate vertices connect consecutive strips without a seam.
+func _build_strip() -> void:
+	_vertices.resize((SEGMENTS + 1) * SIDES)
+	_normals.resize(_vertices.size())
+	for k in SIDES:
+		_circle.append(Vector2.from_angle(TAU * k / SIDES))
+	_strip.append(SIDES)
+	for i in SEGMENTS:
+		if i > 0:
+			_strip.append(_strip[-1])
+			_strip.append((i + 1) * SIDES)
+		for k in SIDES + 1:
+			_strip.append((i + 1) * SIDES + k % SIDES)
+			_strip.append(i * SIDES + k % SIDES)
+
+
 func _draw_rod(s: Spot) -> void:
 	var im := s.line
 	im.clear_surfaces()
-	im.surface_begin(Mesh.PRIMITIVE_TRIANGLES, _rod_mat)      # one mesh, rebuilt each frame
-	const N := 16
-	const K := 7
-	var rings := []
-	for i in N + 1:
-		var t := float(i) / N
-		var p := rod_point(s, t)
+	im.surface_begin(Mesh.PRIMITIVE_TRIANGLE_STRIP, _rod_mat)
+	for i in SEGMENTS + 1:
+		var t := float(i) / SEGMENTS
+		var centre := rod_point(s, t)
 		var dir := (rod_point(s, minf(1.0, t + 0.02)) - rod_point(s, maxf(0.0, t - 0.02))).normalized()
 		var a := dir.cross(Vector3(0, 0, 1)).normalized()
 		var b := dir.cross(a)
 		var r := lerpf(0.026, 0.010, t) if t > 0.16 else 0.040
-		var ring := []
-		for k in K:
-			var an := TAU * k / K
-			var nn := a * cos(an) + b * sin(an)
-			ring.append([p + nn * r, nn])
-		rings.append(ring)
-	for i in N:
-		for k in K:
-			var q := [rings[i][k], rings[i][(k + 1) % K], rings[i + 1][(k + 1) % K], rings[i + 1][k]]
-			for j in [0, 2, 1, 0, 3, 2]:
-				im.surface_set_normal(q[j][1])
-				im.surface_add_vertex(q[j][0])
+		for k in SIDES:
+			var index := i * SIDES + k
+			var normal := a * _circle[k].x + b * _circle[k].y
+			_normals[index] = normal
+			_vertices[index] = centre + normal * r
+	for index in _strip:
+		im.surface_set_normal(_normals[index])
+		im.surface_add_vertex(_vertices[index])
 	im.surface_end()
 	var tip := rod_point(s, 1.0)
 	var end := s.float_.position + Vector3(0, 0.26, 0)

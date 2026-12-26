@@ -263,6 +263,10 @@ button {
   background: #1c2b49;
   color: var(--snow);
 }
+.sound {
+  max-height: calc(100% - 32px - env(safe-area-inset-bottom) - env(safe-area-inset-top));
+  overflow-y: auto;
+}
 .sound[open] {
   animation: sound-in 0.28s var(--out);
 }
@@ -277,13 +281,18 @@ button {
 }
 .sound-body {
   display: grid;
-  gap: 20px;
+  gap: 10px;
   padding: 22px 20px 20px;
 }
 .sound h2 {
   margin: 0;
   font: 600 24px Fredoka, sans-serif;
 }
+.sound h2:not(:first-child) {
+  padding-top: 14px;
+  border-top: 1px solid #ffffff26;
+}
+.sound .switch { font-size: 17px; }
 .volume > span {
   display: flex;
   gap: 8px;
@@ -443,7 +452,7 @@ button {
   text-underline-offset: 4px;
   font-size: 17px;
 }
-.switch {
+.link.switch {
   align-self: center;
   margin-bottom: -8px;
 }
@@ -950,6 +959,7 @@ input[type='range']::-webkit-slider-thumb {
   container-type: size;
 }
 .paper canvas {
+  grid-area: 1 / 1;
   width: min(100cqw, 100cqh);
   height: min(100cqw, 100cqh);
   border-radius: 20px;
@@ -957,6 +967,7 @@ input[type='range']::-webkit-slider-thumb {
   touch-action: none;
   cursor: crosshair;
 }
+.paper canvas + canvas { background: transparent; }
 .tools {
   display: flex;
   flex-direction: column;
@@ -1733,3 +1744,36 @@ input[type='range']::-webkit-slider-thumb {
     width: 14px;
   }
 }
+
+.status.words {
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  min-height: 44px;
+  padding: 0 12px;
+  background: var(--honey);
+  color: var(--ink);
+}
+.status.words::after { display: none; }
+.status.words .link { color: inherit; text-decoration: underline; }
+.game .starter {
+  display: block;
+  margin: 0 0 2px;
+  color: var(--honey);
+  font-weight: 800;
+}
+.game[aria-checked='true'] .starter { color: #674100; }
+.switch.pace { flex: none; gap: 8px; font-size: 17px; }
+.pace b { color: var(--honey); white-space: nowrap; }
+@media (max-width: 380px) {
+  .bar { padding-inline: 8px; gap: 6px; }
+  .bar-right { gap: 3px; }
+  .chip { padding-inline: 8px; gap: 4px; }
+  .score { gap: 3px; padding-inline: 6px; font-size: 15px; }
+  .game { padding-inline: 12px; gap: 10px; }
+}
+@media (max-height: 670px) {
+  .fill:has(.games) { gap: 7px; }
+}
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }

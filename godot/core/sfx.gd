@@ -32,6 +32,9 @@ const SILENT := -60.0
 
 var levels := DEFAULTS.duplicate()
 var _cache := {}
+# Leave two voices for reveals and celebrations even when ten people cheer.
+const MAX_VOICES := 12
+var _voices: Array[AudioStreamPlayer] = []
 var _music: AudioStreamPlayer
 var _list := ""
 var _spot := {}  # playlist -> {index, at}
@@ -83,19 +86,40 @@ func _apply() -> void:
 
 
 func play(sound: String, volume_db := 0.0, pitch := 1.0) -> void:
+	if levels.fx == 0:
+		return
 	var stream := _stream("res://assets/sfx/%s.ogg" % sound)
 	if stream == null:
 		return
+	var important := sound in ["fanfare", "drumroll", "finale", "lead", "reveal", "count"]
+	var limit := MAX_VOICES if important else MAX_VOICES - 2
+	var voice: AudioStreamPlayer
+	var copies := 0
+	for i in mini(limit, _voices.size()):
+		var candidate := _voices[i]
+		if not candidate.playing:
+			if voice == null:
+				voice = candidate
+		elif candidate.stream == stream:
+			copies += 1
+	if not important and copies >= 3:
+		return
+	if voice == null:
+		if _voices.size() >= limit:
+			if not important:
+				return
+			voice = _voices[0]
+		else:
+			voice = AudioStreamPlayer.new()
+			voice.bus = "Effects"
+			add_child(voice)
+			_voices.append(voice)
 	if sound in ["fanfare", "drumroll"]:
 		duck(stream.get_length())
-	var a := AudioStreamPlayer.new()
-	a.stream = stream
-	a.volume_db = volume_db
-	a.pitch_scale = pitch
-	a.bus = "Effects"
-	a.finished.connect(a.queue_free)
-	add_child(a)
-	a.play()
+	voice.stream = stream
+	voice.volume_db = volume_db - 3.0 * copies
+	voice.pitch_scale = pitch
+	voice.play()
 
 
 ## Music steps back for a big moment.

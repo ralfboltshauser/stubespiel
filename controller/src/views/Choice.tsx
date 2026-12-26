@@ -1,3 +1,4 @@
+import { useConnection } from '../store'
 import { useCopy } from '../Language'
 import { Pic } from './Pic'
 import { useState } from 'react'
@@ -7,6 +8,7 @@ import { accentStyle, Prompt, useSettling } from '../ui'
 export function Choice({ view, onSend }: { view: ChoiceView; onSend: (id: Option['id']) => void }) {
   const { t } = useCopy()
   const [picked, setPicked] = useState<Option['id'] | null>(null)
+  const { pendingView } = useConnection()
   const settling = useSettling()
   return (
     <div className="fill pop">
@@ -29,7 +31,7 @@ export function Choice({ view, onSend }: { view: ChoiceView; onSend: (id: Option
           </button>
         ))}
       </div>
-      <p className="sub foot" role="status">{picked != null ? `${t('sent')} ${t('watch')}` : '\u00a0'}</p>
+      <p className="sub foot" role="status">{picked == null ? '\u00a0' : pendingView === view.v ? t('sendingToTV') : `${t('sent')} ${t('watch')}`}</p>
     </div>
   )
 }

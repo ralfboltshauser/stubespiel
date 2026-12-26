@@ -54,7 +54,7 @@ Every view may carry `title` (small heading) and `accent` (#rrggbb).
 
 | kind | fields | input value |
 |---|---|---|
-| `lobby` | `chef` (bool: this phone may pick the game), `games: [{id,title,emoji,desc,min,new,kind,played,won}]` (`won`: names of the last winners), `here` (players online), `ceremony` (bool: enough played for the awards), `titles: [{emoji,title}]` | chef only: `{language: "fr"}`, `{start: id}`, `{start: "?"}` (draw a game), `{ceremony: true}`, `{peek: id}` (finger on a game: the TV lifts its cover) |
+| `lobby` | `chef` (bool: this phone may pick the game), `games: [{id,title,emoji,desc,min,new,kind,played,won}]` (`games` only on the host phone since 1.1, `won` names the last winners), `extraTime` (optional host boolean), `here` (players online), `ceremony` (bool: enough played for the awards), `titles: [{emoji,title}]` | chef only: `{language: "fr"}`, `{start: id, extraTime?: boolean}`, `{start: "?"}` (draw a game), `{ceremony: true}`, `{peek: id}` (finger on a game: the TV lifts its cover) |
 | `wait` | `text`, `emoji?`, `sub?`, `secret?` (no cheering: it would give the player away) | none |
 | `text` | `prompt`, `placeholder?`, `max?` (default 60), `button?`, `drawing?: {strokes}` (shown above the field, same format as `draw`) | string |
 | `choice` | `prompt`, `options: [{id,label,emoji?,color?}]`, `style?: "list"\|"big"\|"grid"` | option `id` |
@@ -111,3 +111,10 @@ arrow demonstration. Each ride starts with a separate `run` view for shaking.
   transmission. The TV centres after 250 ms without a fresh sample.
 - Older controllers can still steer with untagged packets. They receive no
   skating receipts.
+
+
+### Delivery and timing in 1.1
+
+An answer on the ordered channel stays pending until the phone receives a later pong or a replacement view. A pong proves delivery, not that a particular guess scored. After reconnecting, resend only if the TV still requests the same view. Lobby commands are transient. Motion samples use the separate fast channel and stop while the page is hidden.
+
+Only a host with an `extraTime` field in the lobby sees the switch. Older hosts and phones can continue to use `{start: id}`. The flag scales introduction and answer windows by 1.5 for shared prompt games. Speed bonuses use the same scale. Recording lengths, four seconds of drawing grace and sports physics stay fixed.

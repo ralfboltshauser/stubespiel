@@ -5,7 +5,7 @@ export type Option = { id: string | number; label: string; emoji?: string; color
 export type MotionMode = 'swing' | 'sweep' | 'tilt' | 'yank' | 'steady' | 'cup' | 'stick' | 'run' | 'balance'
 
 type Base = { v: number; title?: string; accent?: string }
-export type LobbyView = Base & { kind: 'lobby'; chef?: boolean; games?: GameInfo[]; here?: number; ceremony?: boolean; titles?: { emoji: string; title: string }[] }
+export type LobbyView = Base & { kind: 'lobby'; extraTime?: boolean; chef?: boolean; games?: GameInfo[]; here?: number; ceremony?: boolean; titles?: { emoji: string; title: string }[] }
 export type WaitView = Base & { kind: 'wait'; text?: string; emoji?: string; sub?: string; secret?: boolean }
 export type TextView = Base & { kind: 'text'; prompt: string; placeholder?: string; max?: number; button?: string; drawing?: { strokes: Stroke[] } }
 export type ChoiceView = Base & { kind: 'choice'; prompt: string; options: Option[]; style?: 'list' | 'big' | 'grid' }

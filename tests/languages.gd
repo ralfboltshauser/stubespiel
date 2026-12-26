@@ -39,6 +39,9 @@ func run() -> void:
 		check(locale.code == lang and net.join_url().ends_with("&lang=" + lang), "Room or QR language: " + lang)
 		check(room.p(guest).view.v != previous, "Stale view after changing language")
 		for pid in room.order:
+			if pid != host:
+				check(not room.p(pid).view.has("games") and room.p(pid).view.lang == lang, "Guest received a catalogue or stale locale")
+				continue
 			var games: Array = room.p(pid).view.games
 			var sled := games.filter(func(g): return g.id == "schlitteln")
 			check(games.size() == 21 and sled.size() == 1 and sled[0].title == names[lang], "Wrong phone catalog: " + lang)

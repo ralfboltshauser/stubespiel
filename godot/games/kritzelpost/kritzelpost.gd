@@ -120,7 +120,7 @@ func _step(s: int, steps: int, seats: Array) -> int:
 	else:
 		_phase = "work"
 	var sec := SENTENCE_SEC if s == 0 else (DRAW_SEC + GRACE_SEC if draws > 0 else DESCRIBE_SEC)
-	var got: Dictionary = (await collect(seats, _work_view, sec)).duplicate()
+	var got: Dictionary = (await collect(seats, _work_view, sec, GRACE_SEC if draws > 0 else 0.0)).duplicate()
 	_phase = ""
 	for pid in seats:
 		var letter: Dictionary = _task[pid]

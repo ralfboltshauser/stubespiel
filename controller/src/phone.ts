@@ -35,7 +35,7 @@ export function holdPage(): () => void {
 
 type OldDocument = Document & { webkitFullscreenEnabled?: boolean; webkitFullscreenElement?: Element | null; webkitExitFullscreen?: () => void }
 type OldElement = HTMLElement & { webkitRequestFullscreen?: () => void }
-const doc = document as OldDocument
+const doc = globalThis.document as OldDocument
 
 /** Opened from the home screen: there is no browser around the page. */
 export const standalone = () => matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || (navigator as { standalone?: boolean }).standalone === true

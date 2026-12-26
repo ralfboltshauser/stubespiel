@@ -12,7 +12,7 @@ vi.mock('./store', () => ({
   useConnection: () => link.snapshot(),
   AVATARS: ['kuh'],
 }))
-vi.mock('./motion/sensors', () => ({ useMotionStatus: () => 'unsupported' }))
+vi.mock('./motion/sensors', () => ({ useMotionStatus: () => 'unsupported', usePrefersTouch: () => false }))
 
 beforeEach(() => {
   vi.stubGlobal('location', { search: '' })

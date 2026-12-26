@@ -52,6 +52,7 @@ export type Snapshot = {
   /** volumes of the TV; null while unknown */
   sound: TvSound | null
   standing: Standing | null
+  pendingView: number | null
   /** the handshake server does not let us in (overloaded, blocked, or no internet) */
   refused: boolean
   /** ms timestamp when the link was lost, for "taking a while" hints */
@@ -229,7 +230,7 @@ class Attempt {
 }
 
 export class Connection {
-  private snap: Snapshot = { phase: 'idle', code: '', me: null, view: null, sound: null, standing: null, refused: false, lostAt: 0 }
+  private snap: Snapshot = { phase: 'idle', pendingView: null, code: '', me: null, view: null, sound: null, standing: null, refused: false, lostAt: 0 }
   private listeners = new Set<() => void>()
   private fxListeners = new Set<(fx: Fx) => void>()
   private attempt: Attempt | null = null
@@ -285,14 +286,15 @@ export class Connection {
     this.tries = 0
     this.unacked = null
     this.tabs?.postMessage({ claim: this.tabId })
-    this.set({ phase: 'connecting', code: code.toUpperCase(), me: null, view: null, refused: false, lostAt: Date.now() })
+    this.set({ phase: 'connecting', code: code.toUpperCase(), me: null, view: null, sound: null, standing: null, pendingView: null, refused: false, lostAt: Date.now() })
     this.connect()
   }
 
   /** Back to the join screen. */
   leave() {
     this.stop()
-    this.set({ phase: 'idle', me: null, view: null })
+    this.unacked = null
+    this.set({ phase: 'idle', me: null, view: null, pendingView: null, standing: null, sound: null })
   }
 
   rename(profile: Profile) {
@@ -314,7 +316,15 @@ export class Connection {
 
   /** The answer to the current view. Survives a dropped link: it is sent again. */
   input(v: number, value: unknown, n = rand()) {
+    // Stale lobby commands must never start a game after a reconnect.
+    const view = this.snap.view
+    if (!view || view.v !== v) return
+    if (view.kind === 'lobby') {
+      this.send({ t: 'input', v, value, n })
+      return
+    }
     this.unacked = { v, value, n, at: ++this.clock }
+    this.set({ pendingView: v })
     this.send({ t: 'input', v, value, n })
     this.ping()
   }
@@ -325,6 +335,7 @@ export class Connection {
   }
 
   motion(data: Record<string, number>) {
+    if (!this.seated || document.hidden) return
     const ch = this.attempt?.fast
     // Skip samples rather than queue them on a slow link.
     if (ch?.readyState === 'open' && ch.bufferedAmount < 2000) ch.send(JSON.stringify({ t: 'motion', ...data }))
@@ -468,7 +479,7 @@ export class Connection {
         if (open && open.v !== m.view.v) this.unacked = null
         // The link broke right after answering: the TV still shows the question.
         else if (open) this.input(open.v, open.value, open.n)
-        this.set({ view: m.view })
+        this.set({ view: m.view, pendingView: this.unacked?.v ?? null })
         break
       }
       case 'sound':
@@ -481,7 +492,10 @@ export class Connection {
         this.fxListeners.forEach((fn) => fn(m))
         break
       case 'pong':
-        if (this.unacked && m.at > this.unacked.at) this.unacked = null
+        if (this.unacked && m.at > this.unacked.at) {
+          this.unacked = null
+          this.set({ pendingView: null })
+        }
         break
       case 'full':
       case 'kicked':

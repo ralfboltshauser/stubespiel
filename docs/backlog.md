@@ -1,5 +1,9 @@
 # Release status
 
+## Shipped in 1.1.0
+
+- [x] [Living-room checklist](polish.md) with controller feedback, extra response time, performance measurements and multiplayer regression tests.
+
 ## Shipped in 1.0.0
 
 - [x] Turborepo with the Godot TV, browser controller and Next.js website.

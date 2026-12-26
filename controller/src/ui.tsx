@@ -1,3 +1,4 @@
+import { useConnection } from './store'
 import { useCopy } from './Language'
 import { type CSSProperties, type ReactNode, useEffect, useRef, useState } from 'react'
 
@@ -26,6 +27,11 @@ export function Prompt({ children }: { children: ReactNode }) {
 
 export function Sent({ emoji = '✓', text }: { emoji?: string; text?: string }) {
   const { t } = useCopy()
+  const { pendingView } = useConnection()
+  if (pendingView != null) return <div className="center" role="status">
+    <div className="dots" aria-hidden="true"><i /><i /><i /></div>
+    <h1 className="prompt">{t('sendingToTV')}</h1>
+  </div>
   return (
     <div className="center pop" role="status">
       <div className="tick">{emoji}</div>

@@ -317,39 +317,57 @@ function HoldAndSwing({ onThrow }: ThrowProps) {
 function HoldToCharge({ view, onThrow }: ThrowProps) {
   const { t } = useCopy()
   const [since, setSince] = useState(0)
-  const [power, setPower] = useState(0)
+  const gauge = useRef<HTMLElement>(null)
+  const pointer = useRef<number | null>(null)
   const from = useRef(0)
   const button = useTouchSurface<HTMLButtonElement>()
   const ideal = view.rink?.ideal ?? 0.6
-  useInterval(() => {
-    if (since) setPower(charge(performance.now() - since))
-  }, 16)
   const cancel = () => {
+    pointer.current = null
     setSince(0)
-    setPower(0)
+    if (gauge.current) gauge.current.style.transform = 'scaleX(0)'
   }
+  useEffect(() => {
+    if (!since) return
+    let inZone = false
+    let frame = requestAnimationFrame(function step(now) {
+      const value = charge(Math.max(0, now - since))
+      if (gauge.current) gauge.current.style.transform = `scaleX(${value})`
+      const near = Math.abs(value - ideal) <= 0.1
+      if (near && !inZone) vibrate(15)
+      inZone = near
+      frame = requestAnimationFrame(step)
+    })
+    document.addEventListener('visibilitychange', cancel)
+    return () => {
+      cancelAnimationFrame(frame)
+      document.removeEventListener('visibilitychange', cancel)
+    }
+  }, [since, ideal])
   return (
     <div className="throwbox">
       <div className="charge" aria-hidden="true">
         <u style={{ left: `${(ideal - 0.1) * 100}%`, width: '20%' }} />
-        <i style={{ transform: `scaleX(${power})` }} />
+        <i ref={gauge} style={{ transform: 'scaleX(0)' }} />
       </div>
       <button
         ref={button}
         className="btn hold"
         data-armed={!!since || undefined}
         onPointerDown={(e) => {
+          if (pointer.current != null) return
+          pointer.current = e.pointerId
           e.currentTarget.setPointerCapture?.(e.pointerId)
           from.current = e.clientX
           setSince(performance.now())
         }}
         onPointerUp={(e) => {
-          if (!since) return
+          if (!since || pointer.current !== e.pointerId) return
           const p = charge(performance.now() - since)
           cancel()
           if (p >= 0.08) onThrow({ power: p, angle: 0, spin: slideCurl(e.clientX - from.current) })
         }}
-        onPointerCancel={cancel}
+        onPointerCancel={(e) => { if (pointer.current === e.pointerId) cancel() }}
       >
         {since ? t('release') : t('power')}
       </button>
@@ -633,7 +651,12 @@ function Skating({ view, sensors }: ModeProps) {
       connection.motion(packet)
     }
     const next = signal.status(now, !!packet)
-    if (next.x !== status.x || next.tv !== status.tv || next.sensor !== status.sensor ||
+    controls.ref.current?.style.setProperty('--received', String(next.x ?? 0))
+    if (practice && ((next.left && !status.left) || (next.right && !status.right))) {
+      vibrate(35)
+      playSound('tick')
+    }
+    if (next.tv !== status.tv || next.sensor !== status.sensor ||
         next.cue !== status.cue || next.left !== status.left || next.right !== status.right) setStatus(next)
   })
   const label = (state: typeof status.tv) => state === 'missing' ? t('skateMissing') : t('skateWaiting')
@@ -660,7 +683,7 @@ function Skating({ view, sensors }: ModeProps) {
           <div role="status">
             {status.tv === 'live' ? <b>✓ {t('skateReceived')}</b> : <><b>TV</b><span>{label(status.tv)}</span></>}
           </div>
-          <div className="skate-track" style={{ '--local': status.x } as CSSProperties}>
+          <div className="skate-track" style={{ '--local': 'var(--received, 0)' } as CSSProperties}>
             {status.tv === 'live' && <i />}
           </div>
         </div>

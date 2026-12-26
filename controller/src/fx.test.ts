@@ -1,0 +1,75 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+
+describe('phone feedback', () => {
+  const pulse = vi.fn()
+  const saved = new Map<string, string>()
+  beforeEach(() => {
+    vi.resetModules()
+    vi.useFakeTimers()
+    pulse.mockReset()
+    saved.clear()
+    vi.stubGlobal('navigator', { vibrate: pulse, userAgent: 'Android' })
+    vi.stubGlobal('document', Object.assign(new EventTarget(), { hidden: false }))
+    vi.stubGlobal('window', new EventTarget())
+    vi.stubGlobal('matchMedia', () => ({ matches: true }))
+    vi.stubGlobal('localStorage', { getItem: (k: string) => saved.get(k), setItem: (k: string, v: string) => saved.set(k, v) })
+  })
+  afterEach(() => {
+    vi.useRealTimers()
+    vi.unstubAllGlobals()
+  })
+  it('gives distinct taps and impacts, limits bursts, and remembers opt-out', async () => {
+    const fx = await import('./fx')
+    fx.vibrate(12)
+    fx.vibrate(12)
+    vi.advanceTimersByTime(110)
+    fx.vibrate(500)
+    expect(pulse.mock.calls).toEqual([[12], [[35, 55, 50]]])
+    fx.setPhoneHaptics(false)
+    vi.advanceTimersByTime(100)
+    fx.vibrate(120)
+    expect(pulse).toHaveBeenLastCalledWith(0)
+    vi.resetModules()
+    expect((await import('./fx')).phoneHaptics()).toBe(false)
+  })
+  it('leaves an edge cue even without vibration and never moves the screen', async () => {
+    vi.stubGlobal('navigator', { userAgent: 'mobile' })
+    const fx = await import('./fx')
+    const animate = vi.fn()
+    const veil = { style: {}, animate } as unknown as HTMLElement
+    fx.runFx({ t: 'fx', kind: 'vibrate' }, veil)
+    fx.runFx({ t: 'fx', kind: 'flash' }, veil)
+    expect(animate).toHaveBeenCalledTimes(1)
+    expect(animate.mock.calls[0][0]).toEqual([{ opacity: 0.48 }, { opacity: 0 }])
+    expect(veil.style.boxShadow).toContain('inset')
+    vi.advanceTimersByTime(500)
+    Object.assign(document, { hidden: true })
+    fx.runFx({ t: 'fx', kind: 'flash' }, veil)
+    expect(animate).toHaveBeenCalledTimes(1)
+  })
+  it('unlocks on interaction, plays throws once and immediately silences active sounds', async () => {
+    const start = vi.fn()
+    const stop = vi.fn()
+    const fetch = vi.fn(async () => ({ ok: true, arrayBuffer: async () => new ArrayBuffer(1) }))
+    vi.stubGlobal('fetch', fetch)
+    vi.stubGlobal('AudioContext', class {
+      state = 'running'
+      async decodeAudioData() { return {} }
+      createBufferSource() { return { connect: (g: unknown) => g, start, stop } }
+      createGain() { return { gain: {}, connect: vi.fn() } }
+    })
+    const fx = await import('./fx')
+    fx.unlockAudioOnTap()
+    expect(fetch).not.toHaveBeenCalled()
+    window.dispatchEvent(new Event('pointerup'))
+    await vi.advanceTimersByTimeAsync(10)
+    expect(fetch).toHaveBeenCalledWith('/sfx/whoosh.mp3')
+    fx.playSound('whoosh')
+    fx.playSound('whoosh')
+    fx.setPhoneQuiet(true)
+    expect(stop).toHaveBeenCalledTimes(1)
+    vi.advanceTimersByTime(150)
+    fx.playSound('whoosh')
+    expect(start).toHaveBeenCalledTimes(1)
+  })
+})
