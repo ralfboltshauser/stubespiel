@@ -1,9 +1,13 @@
 extends RefCounted
-## Only suggest a stable version with the expected Mac artifact. Never run code
+## Only suggest a stable version with the expected desktop package. Never run code
 ## from the response or follow URLs supplied by release authors or mirrors.
 const API := "https://api.github.com/repos/ralfboltshauser/stubespiel/releases/latest"
 const RELEASE := "https://github.com/ralfboltshauser/stubespiel/releases/tag/v"
-const ZIP := "Stubespiel-macOS.zip"
+const PACKAGES := {
+	"macOS": "Stubespiel-macOS.dmg",
+	"Windows": "Stubespiel-Windows-Setup.exe",
+	"Linux": "Stubespiel-Linux-x86_64.tar.gz",
+}
 
 
 static func newer(current: String, tag: String) -> bool:
@@ -18,13 +22,13 @@ static func newer(current: String, tag: String) -> bool:
 	return false
 
 
-static func available(current: String, response: Variant) -> String:
-	if not response is Dictionary or response.get("prerelease", true) or response.get("draft", true):
+static func available(current: String, response: Variant, platform := OS.get_name()) -> String:
+	if not PACKAGES.has(platform) or not response is Dictionary or response.get("prerelease", true) or response.get("draft", true):
 		return ""
 	var tag := str(response.get("tag_name", ""))
 	if not newer(current, tag) or not response.get("assets") is Array:
 		return ""
 	for asset in response.assets:
-		if asset is Dictionary and asset.get("name") == ZIP and asset.get("state") == "uploaded":
+		if asset is Dictionary and asset.get("name") == PACKAGES[platform] and asset.get("state") == "uploaded":
 			return tag.substr(1)
 	return ""

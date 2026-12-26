@@ -7,7 +7,7 @@ version=$(node -p 'require("./package.json").version')
 grep -Fqx "config/version=\"$version\"" godot/project.godot || { echo "TV and package versions differ"; exit 1; }
 identity=${SIGN_IDENTITY:-$(security find-identity -v -p codesigning | awk '/Developer ID Application:/ {print $2; exit}')}
 [[ -n "$identity" ]] || { echo "No Developer ID Application identity found"; exit 1; }
-out="$PWD/release"
+out="${MAC_OUTPUT:-$PWD/release}"
 mkdir -p "$out"
 work=$(mktemp -d "$out/build.XXXXXXXX")
 trap 'rm -rf "$work"' EXIT
@@ -35,6 +35,19 @@ if [[ -n "${NOTARY_PROFILE:-}" ]]; then
 else
   echo "Developer ID signed only. Set NOTARY_PROFILE to notarize and staple." >&2
 fi
+mkdir "$work/disk"
+ditto "$app" "$work/disk/Stubespiel.app"
+ln -s /Applications "$work/disk/Applications"
+dmg="$work/Stubespiel-macOS.dmg"
+hdiutil create -quiet -volname Stubespiel -srcfolder "$work/disk" -format UDZO "$dmg"
+codesign --force --timestamp --sign "$identity" "$dmg"
+codesign --verify --strict "$dmg"
+if [[ -n "${NOTARY_PROFILE:-}" ]]; then
+  xcrun notarytool submit "$dmg" --keychain-profile "$NOTARY_PROFILE" --wait
+  xcrun stapler staple "$dmg"
+  xcrun stapler validate "$dmg"
+fi
+mv "$dmg" "$out/"
 mv "$work/build.zip" "$zip"
-(cd "$out" && shasum -a 256 Stubespiel-macOS.zip > SHA256SUMS)
+(cd "$out" && shasum -a 256 Stubespiel-macOS.zip Stubespiel-macOS.dmg > SHA256SUMS)
 echo "$zip"

@@ -2,19 +2,25 @@
 
 # Stubespiel
 
-**21 winter party games for one TV and up to ten phones.** Take turns on the ice, draw something ridiculous, or try to convince everyone your answer is the real one. One Mac hosts the evening. Everyone else plays in their phone browser.
+**21 winter party games for one TV and up to ten phones.** Take turns on the ice, draw something ridiculous, or try to convince everyone your answer is the real one. One computer hosts the evening. Everyone else plays in their phone browser.
 
-[Get the Mac app](https://github.com/ralfboltshauser/stubespiel/releases/latest) · [Browse the games](https://stubespiel.ralfboltshauser.com/en#games) · [Enter a TV code](https://stubespiel.vercel.app/?lang=en)
+[Download for Windows, Mac or Linux](https://stubespiel.ralfboltshauser.com/en#download) · [Browse the games](https://stubespiel.ralfboltshauser.com/en#games) · [Enter a TV code](https://stubespiel.vercel.app/?lang=en)
 
 Deutsch (Schweiz) · English · Français · Italiano · Español
 
 ## Play
 
-1. **On the Mac**, download and unzip [Stubespiel for macOS](https://github.com/ralfboltshauser/stubespiel/releases/latest/download/Stubespiel-macOS.zip). Move the app into Applications and open it. Use HDMI or screen mirroring for the TV. You can also just gather around the Mac.
+1. **On one computer**, [choose your download](https://stubespiel.ralfboltshauser.com/en#download) and open Stubespiel. Use HDMI or screen mirroring for the TV, or gather around the computer.
 2. **On each phone**, join the same Wi-Fi and scan the QR code on the TV. If the camera struggles, visit [the controller](https://stubespiel.vercel.app) and enter the four letters on screen. Pick a name and picture.
 3. **The first person in** chooses the game and taps **Let’s play!** Try **Ice Stock** for an easy first round. With three or more players, **Doodle Chain** turns one sentence into a trail of increasingly unlikely drawings.
 
-The universal Mac app supports Apple silicon and Intel. The app is signed with Developer ID. Apple notarization is pending, so macOS may block it. If it does, you can [run the project in Godot](#run-from-source). The phones need no install or account. An internet connection is required for pairing.
+| System | Download and start |
+| --- | --- |
+| Windows x64 | Run [Setup](https://github.com/ralfboltshauser/stubespiel/releases/latest/download/Stubespiel-Windows-Setup.exe), then open Stubespiel from Start. Windows may warn about the unsigned installer. |
+| macOS, Apple silicon and Intel | Open the [disk image](https://github.com/ralfboltshauser/stubespiel/releases/latest/download/Stubespiel-macOS.dmg) and drag Stubespiel into Applications. The app is signed with Developer ID but not notarized, so macOS may block launch. |
+| Linux x86-64 | Extract the [archive](https://github.com/ralfboltshauser/stubespiel/releases/latest/download/Stubespiel-Linux-x86_64.tar.gz), then run `./Stubespiel/Stubespiel`. Keep the folder together. |
+
+The phones need no install or account. An internet connection is required for pairing.
 
 <p align="center">
   <img src="docs/images/phone-profile.webp" width="27%" alt="Choose a name and a snowman avatar">
@@ -47,7 +53,7 @@ Change the room language on the TV or the first phone between games. The QR code
 
 ### Updates
 
-When a newer stable Mac release is available, the TV lobby offers a link to the release notes and download. Finish your evening first. Quit the app, unzip the new copy and replace the old one. The app never installs code in the background. Refresh the browser for new phone controls.
+When a newer stable release for your system is available, the TV lobby offers a link to the release notes and download. Finish your evening first. Quit the app, install the new version. The app never installs code in the background. Refresh the browser for new phone controls.
 
 ## Run from source
 

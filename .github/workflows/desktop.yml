@@ -1,0 +1,47 @@
+name: Verify desktop packages
+run-name: Verify ${{ inputs.tag }} • ${{ inputs.checksum }}
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        required: true
+        type: string
+      checksum:
+        description: SHA-256 of the release checksum manifest
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  smoke:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-15
+            asset: Stubespiel-macOS.dmg
+          - os: ubuntu-latest
+            asset: Stubespiel-Linux-x86_64.tar.gz
+          - os: windows-latest
+            asset: Stubespiel-Windows-Setup.exe
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Download the staged package
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          ASSET: ${{ matrix.asset }}
+        run: gh release download "$TAG" --pattern "$ASSET" --pattern SHA256SUMS --dir release
+      - name: Verify checksums, install, check WebRTC and finish a game
+        env:
+          CHECKSUM: ${{ inputs.checksum }}
+        shell: bash
+        run: python tests/desktop.py "$CHECKSUM"

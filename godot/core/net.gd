@@ -46,6 +46,14 @@ var _ws_state := WebSocketPeer.STATE_CLOSED
 
 
 func _ready() -> void:
+	if "--check-webrtc" in OS.get_cmdline_user_args():
+		var peer := WebRTCPeerConnection.new()
+		if peer.initialize({}) != OK or not peer.create_data_channel("game", {"negotiated": true, "id": 1}):
+			push_error("Native WebRTC unavailable")
+			get_tree().quit(1)
+			return
+		peer.close()
+		print("[package] WebRTC OK ", OS.get_name(), " ", ProjectSettings.get_setting("application/config/version"))
 	if "--no-net" in OS.get_cmdline_user_args():
 		set_process(false)
 		return

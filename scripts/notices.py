@@ -1,4 +1,4 @@
-"""Refresh browser notices after npm ci, or collect desktop notices with --mac DIR."""
+"""Refresh browser notices after npm ci, or collect desktop notices with --desktop DIR."""
 import argparse
 import json
 import shutil
@@ -65,10 +65,10 @@ def browser(app):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mac", type=Path, metavar="DIR")
+    parser.add_argument("--desktop", "--mac", type=Path, metavar="DIR")
     args = parser.parse_args()
-    if args.mac:
-        desktop(args.mac)
+    if args.desktop:
+        desktop(args.desktop)
     else:
         browser("controller")
         browser("web")
